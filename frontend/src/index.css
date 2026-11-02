@@ -8,6 +8,8 @@ button { cursor: pointer; }
 button:disabled { cursor: default; opacity: .55; }
 a { color: inherit; text-underline-offset: 4px; }
 button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #b84d31; outline-offset: 5px; }
+/* O foco de leitura não desenha uma moldura ao redor da página inteira. */
+#main-content:focus { outline: none; }
 h1, h2, h3, h4, p, figure { margin: 0; }
 p { line-height: 1.65; }
 button, a, input { -webkit-tap-highlight-color: transparent; }
