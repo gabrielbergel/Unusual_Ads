@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "country_slug": "armenia",
+  "country": "Armenia",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/armenia",
+  "collected_at": "2026-10-27T22:13:57.159896+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-14T00:00:00+00:00",
+    "updated_at": "2026-03-01T17:29:01+00:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of Armenia.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/armenia"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Armenia",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-14T00:00:00+00:00",
+        "updated_at": "2026-03-01T17:29:01+00:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about entering Armenia across the land border from Iran (‘Entry requirements’ page)",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Armenia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#areas-wherefcdoadvises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "Armenia-Azerbaijan border",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#armenia-azerbaijan-border",
+          "text": "The border with Azerbaijan remains closed. FCDO advises against all travel to within 5km of the entire eastern border between Armenia and Azerbaijan, due to tensions between the 2 countries."
+        },
+        {
+          "heading": "M16/H26 road between Ijevan and Noyemberyan",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#m16h26-road-between-ijevan-and-noyemberyan",
+          "text": "FCDO advises against all travel along the M16/H26 road between the towns of Ijevan and Noyemberyan, due to border tensions.\nFind out more about why FCDO advises against travel ."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#about-fcdo-travel-advice-",
+          "text": "FCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nArmenia-Azerbaijan border\nThe border with Azerbaijan remains closed. FCDO advises against all travel to within 5km of the entire eastern border between Armenia and Azerbaijan, due to tensions between the 2 countries.\nM16/H26 road between Ijevan and Noyemberyan\nFCDO advises against all travel along the M16/H26 road between the towns of Ijevan and Noyemberyan, due to border tensions.\nFind out more about why FCDO advises against travel .\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "62fba72a331d3e9d438da3d4082d7aade854afaff678125dc7de6d23c9485389",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:13:55.650930+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Armenia",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-14T00:00:00+00:00",
+        "updated_at": "2026-03-01T17:29:01+00:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Armenia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
+          "text": "This guide also has safety advice for regions of Armenia ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Armenia",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#terrorism-in-armenia",
+          "text": "Although there’s no recent history of terrorism in Armenia, attacks cannot be ruled out.\nAttacks could be indiscriminate including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#political-situation",
+          "text": "Although a ceasefire exists, the eastern border between Armenia and Azerbaijan is closed and tensions remain. See regional risks for details about FCDO ’s warning against all travel."
+        },
+        {
+          "heading": "Protests",
+          "level": 3,
+          "parent_heading": "Political situation",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#protests",
+          "text": "Protests sometimes take place in central Yerevan and other major cities. These are usually organised by opposition political parties or activist groups highlighting topical social and political issues. Although protests tend to be peaceful and usually pass off without incident, avoid large crowds and demonstrations, follow the advice and instructions of the local authorities, monitor the media and remain vigilant."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#protecting-your-belongings",
+          "text": "Crime levels are low. There are occasional incidents of pickpocketing, bag-snatching, theft from cars and burglary involving foreign nationals. To help protect your belongings:\n- leave spare cash, passports and valuables in a safe place\n- carry a copy of the photo page of your passport rather than the original document\n- when using ATMs check no one is watching or following you\n- take particular care if using an ATM after dark"
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#illegal-drugs",
+          "text": "If you possess, use or smuggle illegal drugs, including cannabis, you can get heavy fines and a long jail sentence, including when transiting through the airport. The penalty for smuggling drugs is a prison sentence of between 4 and 10 years.\nIt is illegal to use, possess or trade marijuana, cannabidiol (CBD), or tetrahydrocannabinol (THC) products. You can be prosecuted for having these substances even when they are prescribed for medical purposes.\nAirports in Armenia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Using cameras and binoculars in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#using-cameras-and-binoculars-in-secure-areas",
+          "text": "It is illegal to photograph sites such as military bases, equipment and installations. These are considered sensitive areas and visitors have been detained and questioned for attempting to photograph them."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity has been legal since 2003 but many Armenians still view same-sex couples with disapproval. LGBT+ people in Armenia tend to be discreet about their sexuality. Local LGBT+ groups occasionally suffer from verbal and physical harassment. Physical contact between members of the same sex, such as holding hands and kissing, are common signs of friendship in Armenian culture, and not necessarily an indicator of sexual orientation.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Disorderly behaviour",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#disorderly-behaviour",
+          "text": "Armenian society does not tolerate drinking to excess as this leads to disorderly behaviour, particularly during the late evening and through the night. British nationals have been arrested for drunken behaviour."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#taxis",
+          "text": "If you hail taxis on the street you risk being scammed for high fares. There have also been occasional reports of taxi drivers sexually harassing single female passengers. You can download the GG taxi app on your phone when you arrive. GG is considered a reputable taxi app service in Armenia."
+        },
+        {
+          "heading": "Public transport",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#public-transport",
+          "text": "Public transport is often overcrowded, particularly in Yerevan. Yerevan buses are modern, but local buses in the regions may be old and poorly maintained.\nIf you travel on the cross-border train service between Armenia and Georgia, secure your valuables, do not leave the compartment unattended, and lock the door from the inside."
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Armenia, see information on driving abroad and check the rules of the road in the RAC’s Armenia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both a 1968 International Driving Permit ( IDP ) and your UK driving licence to drive in Armenia. You cannot buy an IDP outside the UK, so get one before you travel."
+        },
+        {
+          "heading": "Road safety",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#road-safety",
+          "text": "The standard of driving is poor. Be prepared for drivers who drive recklessly and ignore traffic laws. Roads are in a poor state, particularly in the coldest months, from November to February. If possible avoid driving outside of cities and towns in the dark because of the poor condition of the roads and lack of lighting.\nIf you are walking, be careful when crossing roads and use subways where available."
+        },
+        {
+          "heading": "Air travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#air-travel",
+          "text": "The UK Air Safety List ( ASL ) lists all known airlines in Armenia that do not meet international safety standards and are banned from operating commercial air services to, from, and within the UK. Check ASL when considering which airlines to fly with. The list is maintained by the Department for Transport, based on advice from the UK Civil Aviation Authority .\nThe UK has placed sanctions on Aeroflot, Rossiya Airlines and Ural Airlines, which operate out of Russia and fly to Armenia. It is illegal under UK law for any British national or British company to buy tickets from these airlines."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": ""
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security#earthquakes",
+          "text": "There is a risk of earthquakes. The last serious earthquake was in 1988 in the Lori region in the north. It killed between 25,000 and 50,000 people, injured thousands and left several cities in ruins.\nThe US Federal Emergency Management Agency has advice about what to do before, during and after an earthquake ."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Armenia .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Armenia\nAlthough there’s no recent history of terrorism in Armenia, attacks cannot be ruled out.\nAttacks could be indiscriminate including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nPolitical situation\nAlthough a ceasefire exists, the eastern border between Armenia and Azerbaijan is closed and tensions remain. See regional risks for details about FCDO ’s warning against all travel.\nProtests\nProtests sometimes take place in central Yerevan and other major cities. These are usually organised by opposition political parties or activist groups highlighting topical social and political issues. Although protests tend to be peaceful and usually pass off without incident, avoid large crowds and demonstrations, follow the advice and instructions of the local authorities, monitor the media and remain vigilant.\nCrime\nProtecting your belongings\nCrime levels are low. There are occasional incidents of pickpocketing, bag-snatching, theft from cars and burglary involving foreign nationals. To help protect your belongings:\n- leave spare cash, passports and valuables in a safe place\n- carry a copy of the photo page of your passport rather than the original document\n- when using ATMs check no one is watching or following you\n- take particular care if using an ATM after dark\nLaws and cultural differences\nIllegal drugs\nIf you possess, use or smuggle illegal drugs, including cannabis, you can get heavy fines and a long jail sentence, including when transiting through the airport. The penalty for smuggling drugs is a prison sentence of between 4 and 10 years.\nIt is illegal to use, possess or trade marijuana, cannabidiol (CBD), or tetrahydrocannabinol (THC) products. You can be prosecuted for having these substances even when they are prescribed for medical purposes.\nAirports in Armenia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nUsing cameras and binoculars in secure areas\nIt is illegal to photograph sites such as military bases, equipment and installations. These are considered sensitive areas and visitors have been detained and questioned for attempting to photograph them.\nLGBT+ travellers\nSame-sex sexual activity has been legal since 2003 but many Armenians still view same-sex couples with disapproval. LGBT+ people in Armenia tend to be discreet about their sexuality. Local LGBT+ groups occasionally suffer from verbal and physical harassment. Physical contact between members of the same sex, such as holding hands and kissing, are common signs of friendship in Armenian culture, and not necessarily an indicator of sexual orientation.\nRead more advice for LGBT+ travellers .\nDisorderly behaviour\nArmenian society does not tolerate drinking to excess as this leads to disorderly behaviour, particularly during the late evening and through the night. British nationals have been arrested for drunken behaviour.\nTransport risks\nTaxis\nIf you hail taxis on the street you risk being scammed for high fares. There have also been occasional reports of taxi drivers sexually harassing single female passengers. You can download the GG taxi app on your phone when you arrive. GG is considered a reputable taxi app service in Armenia.\nPublic transport\nPublic transport is often overcrowded, particularly in Yerevan. Yerevan buses are modern, but local buses in the regions may be old and poorly maintained.\nIf you travel on the cross-border train service between Armenia and Georgia, secure your valuables, do not leave the compartment unattended, and lock the door from the inside.\nRoad travel\nIf you are planning to drive in Armenia, see information on driving abroad and check the rules of the road in the RAC’s Armenia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both a 1968 International Driving Permit ( IDP ) and your UK driving licence to drive in Armenia. You cannot buy an IDP outside the UK, so get one before you travel.\nRoad safety\nThe standard of driving is poor. Be prepared for drivers who drive recklessly and ignore traffic laws. Roads are in a poor state, particularly in the coldest months, from November to February. If possible avoid driving outside of cities and towns in the dark because of the poor condition of the roads and lack of lighting.\nIf you are walking, be careful when crossing roads and use subways where available.\nAir travel\nThe UK Air Safety List ( ASL ) lists all known airlines in Armenia that do not meet international safety standards and are banned from operating commercial air services to, from, and within the UK. Check ASL when considering which airlines to fly with. The list is maintained by the Department for Transport, based on advice from the UK Civil Aviation Authority .\nThe UK has placed sanctions on Aeroflot, Rossiya Airlines and Ural Airlines, which operate out of Russia and fly to Armenia. It is illegal under UK law for any British national or British company to buy tickets from these airlines.\nExtreme weather and natural disasters\nEarthquakes\nThere is a risk of earthquakes. The last serious earthquake was in 1988 in the Lori region in the north. It killed between 25,000 and 50,000 people, injured thousands and left several cities in ruins.\nThe US Federal Emergency Management Agency has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "869aa9474c3181df87ca403aab43a25c8fd5877d87d0cb088117c409fd036c42",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:13:56.379319+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Armenia",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-14T00:00:00+00:00",
+        "updated_at": "2026-03-01T17:29:01+00:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Armenia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks",
+          "text": "This section has safety advice for regions of Armenia. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "Armenia-Azerbaijan border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks#armenia-azerbaijan-border",
+          "text": "The border with Azerbaijan remains closed. FCDO advises against all travel to within 5km of the entire eastern border between Armenia and Azerbaijan. This is due to tensions between the 2 countries as a result of the conflict. Consular support is severely limited within this area."
+        },
+        {
+          "heading": "M16/H26 road between Ijevan and Noyemberyan",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks#m16h26-road-between-ijevan-and-noyemberyan",
+          "text": "FCDO advises against all travel along the M16/H26 road between the towns of Ijevan and Noyemberyan. This is due to tensions between Armenia and Azerbaijan as a result of the conflict."
+        },
+        {
+          "heading": "Armenia-Turkey border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks#armenia-turkey-border",
+          "text": "The land border with Turkey is closed, although there are scheduled direct flights between Yerevan and Istanbul."
+        },
+        {
+          "heading": "South Caucasus",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks#south-caucasus",
+          "text": "Travelling in the South Caucasus can be unpredictable and infrastructure is sometimes in a poor state of repair. Plan your travel carefully."
+        }
+      ],
+      "text": "This section has safety advice for regions of Armenia. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nArmenia-Azerbaijan border\nThe border with Azerbaijan remains closed. FCDO advises against all travel to within 5km of the entire eastern border between Armenia and Azerbaijan. This is due to tensions between the 2 countries as a result of the conflict. Consular support is severely limited within this area.\nM16/H26 road between Ijevan and Noyemberyan\nFCDO advises against all travel along the M16/H26 road between the towns of Ijevan and Noyemberyan. This is due to tensions between Armenia and Azerbaijan as a result of the conflict.\nArmenia-Turkey border\nThe land border with Turkey is closed, although there are scheduled direct flights between Yerevan and Istanbul.\nSouth Caucasus\nTravelling in the South Caucasus can be unpredictable and infrastructure is sometimes in a poor state of repair. Plan your travel carefully.",
+      "text_sha256": "ab98c20320ddc37ddb5b1449dc7fb0f8b4d8dfab6340661c81c4041dcd91ebf2",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:13:57.159875+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

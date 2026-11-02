@@ -1,0 +1,1144 @@
+{
+  "ukraine": {
+    "code": "ua",
+    "name": "Ucrânia",
+    "english": "Ukraine",
+    "region": "Europe",
+    "bbox": [
+      19.9723,
+      43.0746,
+      42.2879,
+      54.5131
+    ],
+    "center": [
+      48.794,
+      31.13
+    ]
+  },
+  "spain": {
+    "code": "es",
+    "name": "Espanha",
+    "english": "Spain",
+    "region": "Europe",
+    "bbox": [
+      -20.8585,
+      24.9485,
+      7.02,
+      46.4625
+    ],
+    "center": [
+      35.705,
+      -6.919
+    ]
+  },
+  "portugal": {
+    "code": "pt",
+    "name": "Portugal",
+    "english": "Portugal",
+    "region": "Europe",
+    "bbox": [
+      -10.0956,
+      36.3896,
+      -5.5967,
+      42.7532
+    ],
+    "center": [
+      39.571,
+      -7.846
+    ],
+    "contour_note": "Enquadramento continental; as ilhas não aparecem neste contorno."
+  },
+  "lebanon": {
+    "code": "lb",
+    "name": "Líbano",
+    "english": "Lebanon",
+    "region": "Asia",
+    "bbox": [
+      34.9162,
+      32.8833,
+      36.7773,
+      34.8711
+    ],
+    "center": [
+      33.877,
+      35.847
+    ]
+  },
+  "japan": {
+    "code": "jp",
+    "name": "Japão",
+    "english": "Japan",
+    "region": "Asia",
+    "bbox": [
+      121.0214,
+      21.6077,
+      148.4914,
+      48.1679
+    ],
+    "center": [
+      34.888,
+      134.756
+    ]
+  },
+  "brazil": {
+    "code": "br",
+    "name": "Brasil",
+    "english": "Brazil",
+    "region": "South America",
+    "bbox": [
+      -78.7056,
+      -38.4458,
+      -30.1019,
+      9.9615
+    ],
+    "center": [
+      -14.242,
+      -54.404
+    ]
+  },
+  "angola": {
+    "code": "ao",
+    "name": "Angola",
+    "english": "Angola",
+    "region": "Africa",
+    "bbox": [
+      10.1122,
+      -19.6506,
+      25.6776,
+      -2.798
+    ],
+    "center": [
+      -11.224,
+      17.895
+    ]
+  },
+  "andorra": {
+    "code": "ad",
+    "name": "Andorra",
+    "english": "Andorra",
+    "region": "Europe",
+    "bbox": [
+      1.3758,
+      42.3954,
+      1.7793,
+      42.6818
+    ],
+    "center": [
+      42.539,
+      1.578
+    ]
+  },
+  "algeria": {
+    "code": "dz",
+    "name": "Argélia",
+    "english": "Algeria",
+    "region": "Africa",
+    "bbox": [
+      -11.1615,
+      16.5085,
+      14.446,
+      39.5705
+    ],
+    "center": [
+      28.04,
+      1.642
+    ]
+  },
+  "albania": {
+    "code": "al",
+    "name": "Albânia",
+    "english": "Albania",
+    "region": "Europe",
+    "bbox": [
+      18.9213,
+      39.2942,
+      21.3904,
+      43.0073
+    ],
+    "center": [
+      41.151,
+      20.156
+    ]
+  },
+  "afghanistan": {
+    "code": "af",
+    "name": "Afeganistão",
+    "english": "Afghanistan",
+    "region": "Asia",
+    "bbox": [
+      58.7571,
+      27.6633,
+      76.62,
+      40.1851
+    ],
+    "center": [
+      33.924,
+      67.689
+    ]
+  },
+  "france": {
+    "code": "fr",
+    "name": "França",
+    "english": "France",
+    "region": "Europe",
+    "bbox": [
+      -6.4808,
+      40.2194,
+      11.2747,
+      52.2626
+    ],
+    "center": [
+      46.241,
+      2.397
+    ],
+    "contour_note": "Contorno da França continental e da Córsega; territórios ultramarinos não aparecem."
+  },
+  "italy": {
+    "code": "it",
+    "name": "Itália",
+    "english": "Italy",
+    "region": "Europe",
+    "bbox": [
+      5.2048,
+      35.4405,
+      19.9088,
+      48.3294
+    ],
+    "center": [
+      41.885,
+      12.557
+    ]
+  },
+  "germany": {
+    "code": "de",
+    "name": "Alemanha",
+    "english": "Germany",
+    "region": "Europe",
+    "bbox": [
+      4.7584,
+      46.3452,
+      16.1157,
+      55.9923
+    ],
+    "center": [
+      51.169,
+      10.437
+    ]
+  },
+  "turkey": {
+    "code": "tr",
+    "name": "Turquia",
+    "english": "Turkey",
+    "region": "Asia",
+    "bbox": [
+      23.3712,
+      35.08,
+      47.115,
+      42.8447
+    ],
+    "center": [
+      38.962,
+      35.243
+    ]
+  },
+  "usa": {
+    "code": "us",
+    "name": "Estados Unidos",
+    "english": "United States of America",
+    "region": "North America",
+    "bbox": [
+      -131.6367,
+      17.6156,
+      -60.0603,
+      56.2964
+    ],
+    "center": [
+      36.956,
+      -95.848
+    ],
+    "contour_note": "Contorno dos Estados Unidos contíguos; Alasca e Havaí não aparecem."
+  },
+  "canada": {
+    "code": "ca",
+    "name": "Canadá",
+    "english": "Canada",
+    "region": "North America",
+    "bbox": [
+      -151.604,
+      36.7019,
+      -42.0518,
+      85
+    ],
+    "center": [
+      62.395,
+      -96.828
+    ]
+  },
+  "mexico": {
+    "code": "mx",
+    "name": "México",
+    "english": "Mexico",
+    "region": "North America",
+    "bbox": [
+      -122.206,
+      12.365,
+      -82.8917,
+      34.8957
+    ],
+    "center": [
+      23.63,
+      -102.549
+    ]
+  },
+  "argentina": {
+    "code": "ar",
+    "name": "Argentina",
+    "english": "Argentina",
+    "region": "South America",
+    "bbox": [
+      -75.9652,
+      -59.0197,
+      -51.2796,
+      -17.815
+    ],
+    "center": [
+      -38.417,
+      -63.622
+    ]
+  },
+  "chile": {
+    "code": "cl",
+    "name": "Chile",
+    "english": "Chile",
+    "region": "South America",
+    "bbox": [
+      -114.5939,
+      -60.498,
+      -61.276,
+      -12.8998
+    ],
+    "center": [
+      -36.699,
+      -87.935
+    ]
+  },
+  "uruguay": {
+    "code": "uy",
+    "name": "Uruguai",
+    "english": "Uruguay",
+    "region": "South America",
+    "bbox": [
+      -59.0756,
+      -35.5126,
+      -52.4881,
+      -29.5213
+    ],
+    "center": [
+      -32.517,
+      -55.782
+    ]
+  },
+  "peru": {
+    "code": "pe",
+    "name": "Peru",
+    "english": "Peru",
+    "region": "South America",
+    "bbox": [
+      -82.8548,
+      -20.5421,
+      -67.1671,
+      2.1547
+    ],
+    "center": [
+      -9.194,
+      -75.011
+    ]
+  },
+  "colombia": {
+    "code": "co",
+    "name": "Colômbia",
+    "english": "Colombia",
+    "region": "South America",
+    "bbox": [
+      -80.4834,
+      -6.2364,
+      -65.4181,
+      14.4348
+    ],
+    "center": [
+      4.099,
+      -72.951
+    ]
+  },
+  "china": {
+    "code": "cn",
+    "name": "China",
+    "english": "China",
+    "region": "Asia",
+    "bbox": [
+      66.2699,
+      13.9778,
+      142.0897,
+      57.7961
+    ],
+    "center": [
+      35.887,
+      104.18
+    ]
+  },
+  "south-korea": {
+    "code": "kr",
+    "name": "Coreia do Sul",
+    "english": "South Korea",
+    "region": "Asia",
+    "bbox": [
+      125.4163,
+      32.5509,
+      131.5255,
+      39.2741
+    ],
+    "center": [
+      35.912,
+      128.471
+    ]
+  },
+  "india": {
+    "code": "in",
+    "name": "Índia",
+    "english": "India",
+    "region": "Asia",
+    "bbox": [
+      64.6636,
+      3.299,
+      100.845,
+      38.9456
+    ],
+    "center": [
+      21.122,
+      82.754
+    ]
+  },
+  "thailand": {
+    "code": "th",
+    "name": "Tailândia",
+    "english": "Thailand",
+    "region": "Asia",
+    "bbox": [
+      96.3819,
+      3.8623,
+      106.6331,
+      22.1989
+    ],
+    "center": [
+      13.031,
+      101.507
+    ]
+  },
+  "australia": {
+    "code": "au",
+    "name": "Austrália",
+    "english": "Australia",
+    "region": "Oceania",
+    "bbox": [
+      107.3821,
+      -60.1129,
+      164.485,
+      -4.6881
+    ],
+    "center": [
+      -32.4,
+      135.934
+    ]
+  },
+  "egypt": {
+    "code": "eg",
+    "name": "Egito",
+    "english": "Egypt",
+    "region": "Africa",
+    "bbox": [
+      23.243,
+      20.8357,
+      38.3316,
+      32.8142
+    ],
+    "center": [
+      26.825,
+      30.787
+    ]
+  },
+  "south-africa": {
+    "code": "za",
+    "name": "África do Sul",
+    "english": "South Africa",
+    "region": "Africa",
+    "bbox": [
+      13.8747,
+      -49.9409,
+      40.4605,
+      -19.1683
+    ],
+    "center": [
+      -34.555,
+      27.168
+    ]
+  },
+  "armenia": {
+    "code": "am",
+    "name": "Armênia",
+    "english": "Armenia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      43.062,
+      38.5784,
+      46.9622,
+      41.5816
+    ],
+    "center": [
+      40.187,
+      44.515
+    ]
+  },
+  "austria": {
+    "code": "at",
+    "name": "Áustria",
+    "english": "Austria",
+    "region": "Europe (project scope)",
+    "bbox": [
+      8.6092,
+      46.0875,
+      18.0622,
+      49.3133
+    ],
+    "center": [
+      48.208,
+      16.374
+    ]
+  },
+  "azerbaijan": {
+    "code": "az",
+    "name": "Azerbaijão",
+    "english": "Azerbaijan",
+    "region": "Europe (project scope)",
+    "bbox": [
+      44.0965,
+      37.9797,
+      51.0376,
+      42.31
+    ],
+    "center": [
+      40.409,
+      49.867
+    ]
+  },
+  "belgium": {
+    "code": "be",
+    "name": "Bélgica",
+    "english": "Belgium",
+    "region": "Europe (project scope)",
+    "bbox": [
+      2.0642,
+      49.2733,
+      6.8252,
+      51.7287
+    ],
+    "center": [
+      50.85,
+      4.352
+    ]
+  },
+  "bosnia-and-herzegovina": {
+    "code": "ba",
+    "name": "Bósnia e Herzegovina",
+    "english": "Bosnia and Herzegovina",
+    "region": "Europe (project scope)",
+    "bbox": [
+      15.275,
+      42.2337,
+      20.0454,
+      45.6026
+    ],
+    "center": [
+      43.856,
+      18.413
+    ]
+  },
+  "bulgaria": {
+    "code": "bg",
+    "name": "Bulgária",
+    "english": "Bulgaria",
+    "region": "Europe (project scope)",
+    "bbox": [
+      21.5951,
+      40.8842,
+      29.3343,
+      44.5971
+    ],
+    "center": [
+      42.698,
+      23.322
+    ]
+  },
+  "croatia": {
+    "code": "hr",
+    "name": "Croácia",
+    "english": "Croatia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      12.8111,
+      41.9407,
+      20.107,
+      47.0268
+    ],
+    "center": [
+      45.815,
+      15.982
+    ]
+  },
+  "cyprus": {
+    "code": "cy",
+    "name": "Chipre",
+    "english": "Cyprus",
+    "region": "Europe (project scope)",
+    "bbox": [
+      32.0911,
+      34.496,
+      34.2601,
+      35.2562
+    ],
+    "center": [
+      35.185,
+      33.382
+    ]
+  },
+  "czechia": {
+    "code": "cz",
+    "name": "Tchéquia",
+    "english": "Czechia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      11.2806,
+      48.2808,
+      19.6413,
+      51.3332
+    ],
+    "center": [
+      50.075,
+      14.438
+    ]
+  },
+  "denmark": {
+    "code": "dk",
+    "name": "Dinamarca",
+    "english": "Denmark",
+    "region": "Europe (project scope)",
+    "bbox": [
+      7.2796,
+      54.2559,
+      15.979,
+      58.1099
+    ],
+    "center": [
+      55.676,
+      12.568
+    ]
+  },
+  "estonia": {
+    "code": "ee",
+    "name": "Estônia",
+    "english": "Estonia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      21.0989,
+      57.2719,
+      28.9067,
+      59.8926
+    ],
+    "center": [
+      59.437,
+      24.753
+    ]
+  },
+  "finland": {
+    "code": "fi",
+    "name": "Finlândia",
+    "english": "Finland",
+    "region": "Europe (project scope)",
+    "bbox": [
+      19.3124,
+      58.5862,
+      32.8462,
+      71.2947
+    ],
+    "center": [
+      60.169,
+      24.938
+    ]
+  },
+  "georgia": {
+    "code": "ge",
+    "name": "Geórgia",
+    "english": "Georgia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      39.175,
+      40.7703,
+      47.4759,
+      43.8697
+    ],
+    "center": [
+      41.715,
+      44.827
+    ]
+  },
+  "greece": {
+    "code": "gr",
+    "name": "Grécia",
+    "english": "Greece",
+    "region": "Europe (project scope)",
+    "bbox": [
+      18.6162,
+      34.1174,
+      29.2621,
+      42.5609
+    ],
+    "center": [
+      37.984,
+      23.728
+    ]
+  },
+  "hungary": {
+    "code": "hu",
+    "name": "Hungria",
+    "english": "Hungary",
+    "region": "Europe (project scope)",
+    "bbox": [
+      15.279,
+      45.417,
+      23.6907,
+      48.8895
+    ],
+    "center": [
+      47.498,
+      19.04
+    ]
+  },
+  "iceland": {
+    "code": "is",
+    "name": "Islândia",
+    "english": "Iceland",
+    "region": "Europe (project scope)",
+    "bbox": [
+      -25.786,
+      63.0324,
+      -12.2458,
+      66.9004
+    ],
+    "center": [
+      64.147,
+      -21.943
+    ]
+  },
+  "ireland": {
+    "code": "ie",
+    "name": "Irlanda",
+    "english": "Ireland",
+    "region": "Europe (project scope)",
+    "bbox": [
+      -10.9138,
+      51.0067,
+      -5.5039,
+      55.8329
+    ],
+    "center": [
+      53.35,
+      -6.26
+    ]
+  },
+  "latvia": {
+    "code": "lv",
+    "name": "Letônia",
+    "english": "Latvia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      20.1525,
+      55.38,
+      29.0645,
+      58.3509
+    ],
+    "center": [
+      56.949,
+      24.105
+    ]
+  },
+  "liechtenstein": {
+    "code": "li",
+    "name": "Liechtenstein",
+    "english": "Liechtenstein",
+    "region": "Europe (project scope)",
+    "bbox": [
+      9.4595,
+      47.0318,
+      9.6305,
+      47.2964
+    ],
+    "center": [
+      47.141,
+      9.521
+    ]
+  },
+  "lithuania": {
+    "code": "lt",
+    "name": "Lituânia",
+    "english": "Lithuania",
+    "region": "Europe (project scope)",
+    "bbox": [
+      20.1947,
+      53.5908,
+      27.4808,
+      56.7134
+    ],
+    "center": [
+      54.687,
+      25.279
+    ]
+  },
+  "luxembourg": {
+    "code": "lu",
+    "name": "Luxemburgo",
+    "english": "Luxembourg",
+    "region": "Europe (project scope)",
+    "bbox": [
+      5.6327,
+      49.3589,
+      6.586,
+      50.2538
+    ],
+    "center": [
+      49.612,
+      6.132
+    ]
+  },
+  "malta": {
+    "code": "mt",
+    "name": "Malta",
+    "english": "Malta",
+    "region": "Europe (project scope)",
+    "bbox": [
+      14.1341,
+      35.7895,
+      14.6125,
+      36.1064
+    ],
+    "center": [
+      35.899,
+      14.514
+    ]
+  },
+  "moldova": {
+    "code": "md",
+    "name": "Moldávia",
+    "english": "Moldova",
+    "region": "Europe (project scope)",
+    "bbox": [
+      26.1975,
+      45.0872,
+      30.5525,
+      48.841
+    ],
+    "center": [
+      47.011,
+      28.863
+    ]
+  },
+  "monaco": {
+    "code": "mc",
+    "name": "Mônaco",
+    "english": "Monaco",
+    "region": "Europe (project scope)",
+    "bbox": [
+      7.3577,
+      43.7117,
+      7.4587,
+      43.7909
+    ],
+    "center": [
+      43.738,
+      7.425
+    ]
+  },
+  "montenegro": {
+    "code": "me",
+    "name": "Montenegro",
+    "english": "Montenegro",
+    "region": "Europe (project scope)",
+    "bbox": [
+      18.207,
+      41.6683,
+      20.577,
+      43.7431
+    ],
+    "center": [
+      42.43,
+      19.259
+    ]
+  },
+  "netherlands": {
+    "code": "nl",
+    "name": "Países Baixos",
+    "english": "Netherlands",
+    "region": "Europe (project scope)",
+    "bbox": [
+      2.8884,
+      50.4054,
+      7.6589,
+      53.9705
+    ],
+    "center": [
+      52.367,
+      4.904
+    ],
+    "contour_note": "Enquadramento europeu dos Países Baixos; territórios caribenhos não aparecem neste contorno."
+  },
+  "north-macedonia": {
+    "code": "mk",
+    "name": "Macedônia do Norte",
+    "english": "North Macedonia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      20.1418,
+      40.6689,
+      23.3125,
+      42.5391
+    ],
+    "center": [
+      41.998,
+      21.426
+    ]
+  },
+  "norway": {
+    "code": "no",
+    "name": "Noruega",
+    "english": "Norway",
+    "region": "Europe (project scope)",
+    "bbox": [
+      -13.906,
+      56.4421,
+      35.7678,
+      72.7565
+    ],
+    "center": [
+      59.914,
+      10.752
+    ],
+    "contour_note": "Enquadramento da Noruega continental; Svalbard e Jan Mayen não aparecem neste contorno."
+  },
+  "poland": {
+    "code": "pl",
+    "name": "Polônia",
+    "english": "Poland",
+    "region": "Europe (project scope)",
+    "bbox": [
+      12.9314,
+      48.3227,
+      25.303,
+      55.5363
+    ],
+    "center": [
+      52.23,
+      21.012
+    ]
+  },
+  "romania": {
+    "code": "ro",
+    "name": "Romênia",
+    "english": "Romania",
+    "region": "Europe (project scope)",
+    "bbox": [
+      19.1061,
+      43.1197,
+      30.8415,
+      48.8146
+    ],
+    "center": [
+      44.427,
+      26.103
+    ]
+  },
+  "san-marino": {
+    "code": "sm",
+    "name": "San Marino",
+    "english": "San Marino",
+    "region": "Europe (project scope)",
+    "bbox": [
+      12.3769,
+      43.8741,
+      12.5346,
+      44.0097
+    ],
+    "center": [
+      43.936,
+      12.447
+    ]
+  },
+  "serbia": {
+    "code": "rs",
+    "name": "Sérvia",
+    "english": "Serbia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      18.3425,
+      41.7709,
+      23.4734,
+      46.6404
+    ],
+    "center": [
+      44.787,
+      20.449
+    ]
+  },
+  "slovakia": {
+    "code": "sk",
+    "name": "Eslováquia",
+    "english": "Slovakia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      16.1816,
+      47.5433,
+      23.2198,
+      49.8178
+    ],
+    "center": [
+      48.148,
+      17.107
+    ]
+  },
+  "slovenia": {
+    "code": "si",
+    "name": "Eslovênia",
+    "english": "Slovenia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      13.0017,
+      45.2562,
+      16.8928,
+      47.0355
+    ],
+    "center": [
+      46.057,
+      14.505
+    ]
+  },
+  "sweden": {
+    "code": "se",
+    "name": "Suécia",
+    "english": "Sweden",
+    "region": "Europe (project scope)",
+    "bbox": [
+      9.5862,
+      53.7035,
+      25.7165,
+      70.6797
+    ],
+    "center": [
+      59.329,
+      18.069
+    ]
+  },
+  "switzerland": {
+    "code": "ch",
+    "name": "Suíça",
+    "english": "Switzerland",
+    "region": "Europe (project scope)",
+    "bbox": [
+      5.4319,
+      45.5966,
+      10.9927,
+      48.0091
+    ],
+    "center": [
+      46.948,
+      7.447
+    ]
+  },
+  "united-kingdom": {
+    "code": "gb",
+    "name": "Reino Unido",
+    "english": "United Kingdom",
+    "region": "Europe (project scope)",
+    "bbox": [
+      -9.3318,
+      48.7241,
+      2.9336,
+      62.1291
+    ],
+    "center": [
+      51.507,
+      -0.128
+    ]
+  },
+  "belarus": {
+    "code": "by",
+    "name": "Bielorrússia",
+    "english": "Belarus",
+    "region": "Europe (project scope)",
+    "bbox": [
+      22.0309,
+      50.6793,
+      33.8545,
+      56.7315
+    ],
+    "center": [
+      53.9,
+      27.566
+    ]
+  },
+  "russia": {
+    "code": "ru",
+    "name": "Rússia",
+    "english": "Russia",
+    "region": "Europe (project scope)",
+    "bbox": [
+      18,
+      40,
+      65,
+      77
+    ],
+    "center": [
+      55.756,
+      37.617
+    ],
+    "contour_note": "Contorno do país inteiro, incluindo a parte asiática; mapa geográfico centralizado no setor ocidental. O antimeridiano foi ajustado apenas para desenhar o contorno."
+  },
+  "kosovo": {
+    "code": "xk",
+    "name": "Kosovo",
+    "english": "Kosovo",
+    "region": "Europe (project scope)",
+    "bbox": [
+      19.8227,
+      41.6849,
+      21.9597,
+      43.43
+    ],
+    "center": [
+      42.663,
+      21.165
+    ]
+  },
+  "vatican-city": {
+    "code": "va",
+    "name": "Vaticano",
+    "english": "Vatican City",
+    "region": "Europe (project scope)",
+    "bbox": [
+      12.4075,
+      41.8776,
+      12.4592,
+      41.9262
+    ],
+    "center": [
+      41.902,
+      12.453
+    ]
+  }
+}

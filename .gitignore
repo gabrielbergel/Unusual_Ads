@@ -1,0 +1,29 @@
+# Dependências e arquivos gerados
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.log
+.pytest_cache/
+# Credenciais locais
+.env
+.env.*
+!.env.example
+# Arquivos locais do editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Resumos gerados localmente
+backend/data/ai_cache/
+
+# Arquivos de credenciais e cópias compactadas
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.rar

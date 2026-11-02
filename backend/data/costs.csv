@@ -1,0 +1,30 @@
+country,daily_cost_usd,tier
+Afghanistan,20,Very Cheap
+Albania,45,Cheap
+Algeria,30,Very Cheap
+Andorra,120,Expensive
+Angola,100,Expensive
+Argentina,35,Cheap
+Australia,150,Very Expensive
+Brazil,55,Moderate
+Canada,130,Very Expensive
+China,60,Moderate
+Colombia,35,Cheap
+Egypt,30,Very Cheap
+France,140,Very Expensive
+Germany,120,Expensive
+India,25,Very Cheap
+Indonesia,30,Very Cheap
+Italy,130,Expensive
+Japan,100,Expensive
+Mexico,50,Moderate
+Morocco,45,Cheap
+Portugal,90,Moderate
+Russia,60,Moderate
+South Africa,70,Moderate
+Spain,100,Expensive
+Thailand,40,Cheap
+Turkey,45,Cheap
+United Kingdom,160,Very Expensive
+United States,200,Very Expensive
+Vietnam,30,Very Cheap

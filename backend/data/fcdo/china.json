@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "country_slug": "china",
+  "country": "China",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/china",
+  "collected_at": "2026-10-11T16:35:50.682514+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-25T00:00:00+00:00",
+    "updated_at": "2026-08-27T23:02:55+01:00",
+    "still_current_at": "2026-10-11"
+  },
+  "official_warnings": [],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "China",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/china",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-25T00:00:00+00:00",
+        "updated_at": "2026-08-27T23:02:55+01:00",
+        "still_current_at": "2026-10-11"
+      },
+      "latest_update": "\"Updated information on Warnings and insurance\"",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china",
+          "text": "This travel advice covers mainland China. See travel advice for the Special Administrative Regions, Hong Kong and Macao ."
+        },
+        {
+          "heading": "Flash floods along the Nepal-China border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#flash-floods-along-the-nepal-china-border",
+          "text": "On 26 August 2026, heavy flooding and landslides have caused widespread damage in Gyirong County in Shigatse, Tibet, near the Nepal border. Buildings, roads, other transport and communications infrastructure have been severely damaged.\nThe Chinese authorities and emergency services are responding. The authorities have warned of the risk of further flooding. The situation may change rapidly. Stay away from affected areas where possible. If you are travelling in the region, follow the advice of the Chinese government and local authorities and be alert to the changing situation.\nIf you are affected and need assistance from the UK government, call:\nFrom China: +86 (0) 10 5192 4000\nFrom the UK: +44 (0)20 7008 5000"
+        },
+        {
+          "heading": "Typhoons",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#typhoons",
+          "text": "The typhoon season in China normally runs from May to November, affecting southern and eastern coastal regions. Air travel and other forms of transport can be affected. Monitor the progress of approaching storms on the Japan Meteorological Agency and the China Meteorological Administration websites.\nSee guidance on tropical cyclones for advice about what to do if you are caught in a typhoon."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "This travel advice covers mainland China. See travel advice for the Special Administrative Regions, Hong Kong and Macao .\nFlash floods along the Nepal-China border\nOn 26 August 2026, heavy flooding and landslides have caused widespread damage in Gyirong County in Shigatse, Tibet, near the Nepal border. Buildings, roads, other transport and communications infrastructure have been severely damaged.\nThe Chinese authorities and emergency services are responding. The authorities have warned of the risk of further flooding. The situation may change rapidly. Stay away from affected areas where possible. If you are travelling in the region, follow the advice of the Chinese government and local authorities and be alert to the changing situation.\nIf you are affected and need assistance from the UK government, call:\nFrom China: +86 (0) 10 5192 4000\nFrom the UK: +44 (0)20 7008 5000\nTyphoons\nThe typhoon season in China normally runs from May to November, affecting southern and eastern coastal regions. Air travel and other forms of transport can be affected. Monitor the progress of approaching storms on the Japan Meteorological Agency and the China Meteorological Administration websites.\nSee guidance on tropical cyclones for advice about what to do if you are caught in a typhoon.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "717222c7ecdedf6b098a3576c6e1582009262fa10e00889c5bc5ca47fb227574",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/china/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:35:49.105341+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "China",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-25T00:00:00+00:00",
+        "updated_at": "2026-08-27T23:02:55+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security",
+          "text": "This guide also has safety advice for regions of China ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in China",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#terrorism-in-china",
+          "text": "Terrorist attacks in China cannot be ruled out.\nAlthough foreigners have not been specifically targeted, attacks may happen in places visited by foreigners. Take particular care during national holidays and at public transport hubs, and always follow the advice of the local authorities."
+        },
+        {
+          "heading": "Risks under Chinese national security laws",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#risks-under-chinese-national-security-laws",
+          "text": "Chinese national security laws have broad scope, and you can be arrested without having intended to break the law. See advice in the Laws and cultural differences section below for more information."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#political-situation",
+          "text": "China is ruled by a single political party. Though China is open to foreign visitors, be aware of political and cultural sensitivities.\nAvoid any demonstrations or large gatherings. The Chinese authorities enforce public order strictly, and you may face arrest, detention and deportation. Foreign journalists have been intimidated, assaulted or detained for trying to report on demonstrations.\nYou may risk becoming a target when there is an anti-foreign feeling or attitude in China. Keep informed of developments and follow the advice of the local authorities. During periods of tension, the authorities may block:\n- news reporting\n- access to text-messaging\n- the internet\n- international telephone lines\nPosting, publishing or supporting political statements critical of China or the Chinese authorities could be viewed as illegal."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#crime",
+          "text": "Serious crime against foreign nationals is relatively rare, but incidents can happen. Take care of your belongings at major tourist sites and other busy places, particularly where foreign nationals gather.\nIndiscriminate attacks using vehicles as a weapon, and knife attacks, have occurred in public places including at schools, supermarkets and hospitals. Although rare, there have been isolated violent attacks that have impacted foreign nationals.\nPenalties for fighting and physical altercations can range from fines to short term detentions to longer-term criminal detentions, regardless of who was initially responsible. Compensation claims by injured parties are commonplace, again regardless of who was initially responsible."
+        },
+        {
+          "heading": "Drink spiking and sexual assault",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#drink-spiking-and-sexual-assault",
+          "text": "Do not leave drinks unattended or accept drinks from strangers. Personal attacks and sexual assaults are rare, but they can happen, including through drinks being spiked. Women, travelling alone or with female friends, could be at higher risk."
+        },
+        {
+          "heading": "Scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#scams",
+          "text": "Beware of scams in popular tourist areas. A common example is the ‘tea tasting’ or ‘massage’ scam. Friendly strangers may invite you to visit a bar, to drink tea or have a massage, and the establishment then demands a large fee. This can be followed by threats, violence or credit card fraud.\nDue to the prominence of QR code usage in China, travellers are recommended to familiarise themselves with the risks of QR code phishing ."
+        },
+        {
+          "heading": "Commercial disputes",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#commercial-disputes",
+          "text": "Before entering a commercial contract in China, take legal advice, both in the UK and in China. Contracts agreed in the UK are not always recognised by Chinese courts.\nIf you’re involved in or connected to a business or civil dispute, the Chinese authorities may impose an exit ban, which means you cannot leave China until the matter is resolved. British nationals have been detained against their will, intimidated and forced to pay money.\nViolence is rare, but it can be threatened. Report any threats of violence to the Chinese police."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#personal-id",
+          "text": "Always carry your passport with you. Police carry out random checks, especially during periods of heightened security and major sporting or political events. They do not accept printed copies. Failure to produce your ID can lead to a fine or detention."
+        },
+        {
+          "heading": "National security laws",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#national-security-laws",
+          "text": "There is a risk of detention for alleged breaking of national security laws\nChina’s authorities have detained foreign nationals who break national security laws. Both ‘national security’ and ‘national interest’ appear regularly in Chinese legislation and have broad scope. You may be detained without having intended to break the law. Activity that happened outside of mainland China – including online activity – could fall under the scope of mainland legislation. There is a risk of arbitrary detention, including of British nationals.\nIf you’re detained on grounds of national security, you may be held for up to 6 months before formal arrest and denied legal representation before charges are brought.\nYou may be at greater risk of surveillance, harassment or detention while in China if you are currently or have previously been linked to:\n- foreign governments\n- media outlets\n- NGOs\nThis list is not exhaustive and may change over time. This is particularly relevant when travelling to areas with large ethnic minority populations, including but not limited to Xinjiang. See Regional risks for more information."
+        },
+        {
+          "heading": "Travelling to sensitive areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#travelling-to-sensitive-areas",
+          "text": "All foreign nationals travelling to or around ‘sensitive’ areas might attract more attention from the authorities, including when:\n- taking photographs\n- engaging with political groups or charities\n- engaging with ethnic minority populations\nSensitivities can change over time and may heighten around particular dates or events.\nThere are restricted military areas, where foreigners can be detained, fined or deported if found without prior authorisation. Signs typically indicate where these areas are, but it may not always be clear."
+        },
+        {
+          "heading": "Religious activities and materials",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#religious-activities-and-materials",
+          "text": "The Chinese authorities formally recognise five religions: Buddhism, Catholicism, Islam, Protestantism and Taoism. Only officially registered religious organisations are permitted to carry out religious activities. Even officially registered organisations must observe restrictions on some religious activities, including preaching and distributing religious materials.\nUpdated religious legislation (Chinese language only) entered into force on 1 May 2025, setting out rules that foreigners must abide by when practicing religion in China. The paragraph below summarises some of the key information included in the link, but local legal advice should be sought for full and further detail.\nForeigners may participate in religious activity that complies with Chinese law in registered temples, churches, or other approved temporary locations. Foreign nationals may invite Chinese religious professionals to hold baptisms, weddings, funerals, dojos, pujas, and other religious ceremonies for them. Foreigners wanting to hold religious activities or events in approved locations must meet the specific requirements and use the correct application procedures. One of these requirements (Article 10) is that Chinese religious professionals should preside over religious activity. Another (Article 16), is that group religious activities held by foreigners in China are limited to participation by foreigners in China. Collective religious events involving Chinese citizens are prohibited unless officially approved by the Chinese government. There are also rules for foreign religious professionals visiting China to give lectures or sermons, and those bringing in religious materials.\nThe Falun Gong movement and others that the authorities consider as ‘cults’ are banned in China."
+        },
+        {
+          "heading": "Criminal proceedings",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#criminal-proceedings-",
+          "text": "Chinese laws and procedures relating to the arrest, detention and trial of criminal suspects are different from in the UK. For example:\n- if you’re detained, only your legal representatives and consular staff from the British Embassy are allowed to visit you until your sentence is passed\n- there is no trial by jury, the presiding judge or judges will reach a verdict and then pass sentence if they find the accused guilty\n- if a case goes to trial, the conviction rate is 99%\n- if an offence does not meet the threshold for criminal proceedings, the police still have the right to sentence someone for up to 15 days administrative detention without trial\nThe granting of bail is rare, and the criminal process can often last at least a year before a verdict is passed. If bail is granted the accused will not be permitted to leave China.\nIf you’re suspected of a crime, the Chinese authorities can stop you from leaving China by:\n- withholding your passport\n- applying an exit ban\n- detaining you for up to 37 days without charge\nThe thresholds for detention and prosecution in China differ from those in Hong Kong.\nYou can be convicted in China of a crime committed against the Chinese State or a Chinese citizen, even if that crime was committed outside of China."
+        },
+        {
+          "heading": "Exit bans",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#exit-bans",
+          "text": "Foreign nationals can be subject to exit bans. Exit bans can:\n- be put on people involved in commercial or private disputes to stop them from leaving mainland China\n- relate to investigations into an individual, their family or an employer\n- be used in criminal and civil matters, including business disputes\nAn exit ban can last for months or years or until a legal process is complete. You may not be aware you are subject to an exit ban until you try to leave mainland China."
+        },
+        {
+          "heading": "Money",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#money",
+          "text": "Cashless payments through smartphone apps such as WeChat or Alipay are almost universal.\nOutside major cities, credit cards are not always accepted and ATMs are limited. It is not possible to exchange Scottish or Northern Irish banknotes.\nCounterfeit banknotes (especially 100 renminbi notes) are common, including from ATMs. Banks will not replace them. Check notes carefully before accepting them."
+        },
+        {
+          "heading": "Illegal drugs penalties and prison sentences",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#illegal-drugs-penalties-and-prison-sentences",
+          "text": "Possession, trafficking and manufacture of any illegal drugs, including cannabis, are serious offences in China. The Chinese authorities have a zero-tolerance policy and those caught face heavy fines, lengthy prison sentences, or the death penalty.\nAirports in China have security equipment and procedures in place for scanning and detecting illegal items, including cannabis. This is also used to scan all the baggage of transiting passengers.\nThe Chinese authorities can randomly test foreign nationals for drugs, including on entry to the country. Police can also raid homes as well as nightclubs and bars. If you’re in a bar that’s raided, you will be subject to on-the-spot testing and immigration checks. This may involve:\n- being kept at the location, or another location, for several hours\n- giving hair and urine samples\n- passport and visa checks\nIf you test positive, the Chinese authorities can prosecute you regardless of where or when you took drugs. Testing positive for drugs, or being found in breach of your visa conditions, can lead to heavy fines, detention and deportation."
+        },
+        {
+          "heading": "Internet access",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#internet-access",
+          "text": "The Chinese authorities control internet access. Internet access can be limited around key political events and dates. Some services are permanently blocked, including:\n- Google\n- Facebook\n- YouTube\n- X\nOther websites may sometimes be blocked.\nChina’s cybersecurity laws state that online products and services (for example, VPNs) need to be licensed by the Chinese government. See the Ministry of Industry and Information Technology (in Mandarin). Make sure you stay informed and follow Chinese law."
+        },
+        {
+          "heading": "Drone regulations",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#drone-regulations",
+          "text": "The import, possession and use of drones and drone components are strictly regulated. Contact the Civil Aviation Administration of China before travel for the latest rules regarding registration and use."
+        },
+        {
+          "heading": "Building safety",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#building-safety",
+          "text": "Fire protection standards in Chinese accommodation are not always the same as in the UK. You should:\n- check fire precautions, including access to fire exits\n- make sure your accommodation has a working fire alarm\n- regularly check fire exits are not blocked\nMake sure your accommodation has a working carbon monoxide alarm. People have died of carbon monoxide poisoning due to incorrectly installed gas equipment.\nEnergy UK has advice on how to stay safe and the symptoms to look out for ."
+        },
+        {
+          "heading": "Teaching in China",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#teaching-in-china-",
+          "text": "Thoroughly research the school or university that is hiring you in China and make sure you’re confident they are following the law."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#lgbt-travellers",
+          "text": "Same-sex relationships are legal in China, but public attitudes are less tolerant than in the UK. Showing affection in public may receive negative attention. There’s no Chinese law guaranteeing freedom from discrimination on the grounds of sexual orientation.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Hiking",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#hiking",
+          "text": "Do not hike alone in isolated areas, including on the Great Wall, due to unpredictable weather conditions and the chance of injuries. Even when hiking in a group, leave your itinerary, mobile number and expected time of return at your hotel or with a third party."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#road-travel",
+          "text": "You must have a Chinese driving licence and valid insurance to drive in China. There are harsh penalties for driving without these, including fines and detention.\nDrive with caution in China. Accidents are common due to:\n- the poor quality of roads\n- high volumes of traffic\n- low driving standards\nIf you’re involved in a serious traffic accident, call the police. Do not move your vehicle until they arrive but make sure you and your passengers are in a safe place. If there are injuries, you may be held legally responsible for medical costs. You will also be held responsible if you hit a pedestrian.\nThere are harsh penalties including fines, detention and imprisonment for driving under the influence of alcohol, even at very low levels."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#rail-travel",
+          "text": "You must show your passport to buy a ticket and to board a train in China.\nTrans-Mongolian Express trains (Beijing-Moscow via Ulaanbaatar) are known for smuggling. Petty theft on overnight trains is common. Search your compartment and lock the cabin door before the train leaves."
+        },
+        {
+          "heading": "Sea travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#sea-travel",
+          "text": "Mariners should avoid the disputed territory between China and other countries in the East China Sea and the South China Sea. There have been incidents of piracy and armed robbery against ships in the area. ReCAAP Information Sharing Centre has further information about piracy and armed robbery."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#taxis",
+          "text": "Avoid travelling in unmarked or unmetered taxis, as there have been incidents of sexual assault and robbery against foreign nationals. In marked taxis, make sure someone knows where you are and try to take a note of the taxi’s number.\nDisputes over taxi fares can quickly escalate. Any physical altercation could lead to detention regardless of who is to blame. Insist on paying the metered fare and ask for a receipt. The receipt should have the taxi number on it."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#earthquakes",
+          "text": "China is in an active seismic zone and can experience major earthquakes. Learn what to do before, during and after an earthquake from the US Federal Emergency Management Agency."
+        },
+        {
+          "heading": "Typhoons",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#typhoons",
+          "text": "The typhoon season in China normally runs from May to November, affecting southern and eastern coastal regions. Air travel and other forms of transport can be affected. You should monitor the progress of approaching storms on the Japan Meteorological Agency and the China Meteorological Administration websites.\nSee guidance on tropical cyclones for advice about what to do if you are caught in a typhoon."
+        },
+        {
+          "heading": "Flooding",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security#flooding",
+          "text": "Flooding and storms are common between May and November. You should monitor local weather reports and follow the advice and instructions of local authorities, including any evacuation orders."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of China .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in China\nTerrorist attacks in China cannot be ruled out.\nAlthough foreigners have not been specifically targeted, attacks may happen in places visited by foreigners. Take particular care during national holidays and at public transport hubs, and always follow the advice of the local authorities.\nRisks under Chinese national security laws\nChinese national security laws have broad scope, and you can be arrested without having intended to break the law. See advice in the Laws and cultural differences section below for more information.\nPolitical situation\nChina is ruled by a single political party. Though China is open to foreign visitors, be aware of political and cultural sensitivities.\nAvoid any demonstrations or large gatherings. The Chinese authorities enforce public order strictly, and you may face arrest, detention and deportation. Foreign journalists have been intimidated, assaulted or detained for trying to report on demonstrations.\nYou may risk becoming a target when there is an anti-foreign feeling or attitude in China. Keep informed of developments and follow the advice of the local authorities. During periods of tension, the authorities may block:\n- news reporting\n- access to text-messaging\n- the internet\n- international telephone lines\nPosting, publishing or supporting political statements critical of China or the Chinese authorities could be viewed as illegal.\nCrime\nSerious crime against foreign nationals is relatively rare, but incidents can happen. Take care of your belongings at major tourist sites and other busy places, particularly where foreign nationals gather.\nIndiscriminate attacks using vehicles as a weapon, and knife attacks, have occurred in public places including at schools, supermarkets and hospitals. Although rare, there have been isolated violent attacks that have impacted foreign nationals.\nPenalties for fighting and physical altercations can range from fines to short term detentions to longer-term criminal detentions, regardless of who was initially responsible. Compensation claims by injured parties are commonplace, again regardless of who was initially responsible.\nDrink spiking and sexual assault\nDo not leave drinks unattended or accept drinks from strangers. Personal attacks and sexual assaults are rare, but they can happen, including through drinks being spiked. Women, travelling alone or with female friends, could be at higher risk.\nScams\nBeware of scams in popular tourist areas. A common example is the ‘tea tasting’ or ‘massage’ scam. Friendly strangers may invite you to visit a bar, to drink tea or have a massage, and the establishment then demands a large fee. This can be followed by threats, violence or credit card fraud.\nDue to the prominence of QR code usage in China, travellers are recommended to familiarise themselves with the risks of QR code phishing .\nCommercial disputes\nBefore entering a commercial contract in China, take legal advice, both in the UK and in China. Contracts agreed in the UK are not always recognised by Chinese courts.\nIf you’re involved in or connected to a business or civil dispute, the Chinese authorities may impose an exit ban, which means you cannot leave China until the matter is resolved. British nationals have been detained against their will, intimidated and forced to pay money.\nViolence is rare, but it can be threatened. Report any threats of violence to the Chinese police.\nLaws and cultural differences\nPersonal ID\nAlways carry your passport with you. Police carry out random checks, especially during periods of heightened security and major sporting or political events. They do not accept printed copies. Failure to produce your ID can lead to a fine or detention.\nNational security laws\nThere is a risk of detention for alleged breaking of national security laws\nChina’s authorities have detained foreign nationals who break national security laws. Both ‘national security’ and ‘national interest’ appear regularly in Chinese legislation and have broad scope. You may be detained without having intended to break the law. Activity that happened outside of mainland China – including online activity – could fall under the scope of mainland legislation. There is a risk of arbitrary detention, including of British nationals.\nIf you’re detained on grounds of national security, you may be held for up to 6 months before formal arrest and denied legal representation before charges are brought.\nYou may be at greater risk of surveillance, harassment or detention while in China if you are currently or have previously been linked to:\n- foreign governments\n- media outlets\n- NGOs\nThis list is not exhaustive and may change over time. This is particularly relevant when travelling to areas with large ethnic minority populations, including but not limited to Xinjiang. See Regional risks for more information.\nTravelling to sensitive areas\nAll foreign nationals travelling to or around ‘sensitive’ areas might attract more attention from the authorities, including when:\n- taking photographs\n- engaging with political groups or charities\n- engaging with ethnic minority populations\nSensitivities can change over time and may heighten around particular dates or events.\nThere are restricted military areas, where foreigners can be detained, fined or deported if found without prior authorisation. Signs typically indicate where these areas are, but it may not always be clear.\nReligious activities and materials\nThe Chinese authorities formally recognise five religions: Buddhism, Catholicism, Islam, Protestantism and Taoism. Only officially registered religious organisations are permitted to carry out religious activities. Even officially registered organisations must observe restrictions on some religious activities, including preaching and distributing religious materials.\nUpdated religious legislation (Chinese language only) entered into force on 1 May 2025, setting out rules that foreigners must abide by when practicing religion in China. The paragraph below summarises some of the key information included in the link, but local legal advice should be sought for full and further detail.\nForeigners may participate in religious activity that complies with Chinese law in registered temples, churches, or other approved temporary locations. Foreign nationals may invite Chinese religious professionals to hold baptisms, weddings, funerals, dojos, pujas, and other religious ceremonies for them. Foreigners wanting to hold religious activities or events in approved locations must meet the specific requirements and use the correct application procedures. One of these requirements (Article 10) is that Chinese religious professionals should preside over religious activity. Another (Article 16), is that group religious activities held by foreigners in China are limited to participation by foreigners in China. Collective religious events involving Chinese citizens are prohibited unless officially approved by the Chinese government. There are also rules for foreign religious professionals visiting China to give lectures or sermons, and those bringing in religious materials.\nThe Falun Gong movement and others that the authorities consider as ‘cults’ are banned in China.\nCriminal proceedings\nChinese laws and procedures relating to the arrest, detention and trial of criminal suspects are different from in the UK. For example:\n- if you’re detained, only your legal representatives and consular staff from the British Embassy are allowed to visit you until your sentence is passed\n- there is no trial by jury, the presiding judge or judges will reach a verdict and then pass sentence if they find the accused guilty\n- if a case goes to trial, the conviction rate is 99%\n- if an offence does not meet the threshold for criminal proceedings, the police still have the right to sentence someone for up to 15 days administrative detention without trial\nThe granting of bail is rare, and the criminal process can often last at least a year before a verdict is passed. If bail is granted the accused will not be permitted to leave China.\nIf you’re suspected of a crime, the Chinese authorities can stop you from leaving China by:\n- withholding your passport\n- applying an exit ban\n- detaining you for up to 37 days without charge\nThe thresholds for detention and prosecution in China differ from those in Hong Kong.\nYou can be convicted in China of a crime committed against the Chinese State or a Chinese citizen, even if that crime was committed outside of China.\nExit bans\nForeign nationals can be subject to exit bans. Exit bans can:\n- be put on people involved in commercial or private disputes to stop them from leaving mainland China\n- relate to investigations into an individual, their family or an employer\n- be used in criminal and civil matters, including business disputes\nAn exit ban can last for months or years or until a legal process is complete. You may not be aware you are subject to an exit ban until you try to leave mainland China.\nMoney\nCashless payments through smartphone apps such as WeChat or Alipay are almost universal.\nOutside major cities, credit cards are not always accepted and ATMs are limited. It is not possible to exchange Scottish or Northern Irish banknotes.\nCounterfeit banknotes (especially 100 renminbi notes) are common, including from ATMs. Banks will not replace them. Check notes carefully before accepting them.\nIllegal drugs penalties and prison sentences\nPossession, trafficking and manufacture of any illegal drugs, including cannabis, are serious offences in China. The Chinese authorities have a zero-tolerance policy and those caught face heavy fines, lengthy prison sentences, or the death penalty.\nAirports in China have security equipment and procedures in place for scanning and detecting illegal items, including cannabis. This is also used to scan all the baggage of transiting passengers.\nThe Chinese authorities can randomly test foreign nationals for drugs, including on entry to the country. Police can also raid homes as well as nightclubs and bars. If you’re in a bar that’s raided, you will be subject to on-the-spot testing and immigration checks. This may involve:\n- being kept at the location, or another location, for several hours\n- giving hair and urine samples\n- passport and visa checks\nIf you test positive, the Chinese authorities can prosecute you regardless of where or when you took drugs. Testing positive for drugs, or being found in breach of your visa conditions, can lead to heavy fines, detention and deportation.\nInternet access\nThe Chinese authorities control internet access. Internet access can be limited around key political events and dates. Some services are permanently blocked, including:\n- Google\n- Facebook\n- YouTube\n- X\nOther websites may sometimes be blocked.\nChina’s cybersecurity laws state that online products and services (for example, VPNs) need to be licensed by the Chinese government. See the Ministry of Industry and Information Technology (in Mandarin). Make sure you stay informed and follow Chinese law.\nDrone regulations\nThe import, possession and use of drones and drone components are strictly regulated. Contact the Civil Aviation Administration of China before travel for the latest rules regarding registration and use.\nBuilding safety\nFire protection standards in Chinese accommodation are not always the same as in the UK. You should:\n- check fire precautions, including access to fire exits\n- make sure your accommodation has a working fire alarm\n- regularly check fire exits are not blocked\nMake sure your accommodation has a working carbon monoxide alarm. People have died of carbon monoxide poisoning due to incorrectly installed gas equipment.\nEnergy UK has advice on how to stay safe and the symptoms to look out for .\nTeaching in China\nThoroughly research the school or university that is hiring you in China and make sure you’re confident they are following the law.\nLGBT+ travellers\nSame-sex relationships are legal in China, but public attitudes are less tolerant than in the UK. Showing affection in public may receive negative attention. There’s no Chinese law guaranteeing freedom from discrimination on the grounds of sexual orientation.\nRead more advice for LGBT+ travellers .\nOutdoor activities and adventure tourism\nHiking\nDo not hike alone in isolated areas, including on the Great Wall, due to unpredictable weather conditions and the chance of injuries. Even when hiking in a group, leave your itinerary, mobile number and expected time of return at your hotel or with a third party.\nTransport risks\nRoad travel\nYou must have a Chinese driving licence and valid insurance to drive in China. There are harsh penalties for driving without these, including fines and detention.\nDrive with caution in China. Accidents are common due to:\n- the poor quality of roads\n- high volumes of traffic\n- low driving standards\nIf you’re involved in a serious traffic accident, call the police. Do not move your vehicle until they arrive but make sure you and your passengers are in a safe place. If there are injuries, you may be held legally responsible for medical costs. You will also be held responsible if you hit a pedestrian.\nThere are harsh penalties including fines, detention and imprisonment for driving under the influence of alcohol, even at very low levels.\nRail travel\nYou must show your passport to buy a ticket and to board a train in China.\nTrans-Mongolian Express trains (Beijing-Moscow via Ulaanbaatar) are known for smuggling. Petty theft on overnight trains is common. Search your compartment and lock the cabin door before the train leaves.\nSea travel\nMariners should avoid the disputed territory between China and other countries in the East China Sea and the South China Sea. There have been incidents of piracy and armed robbery against ships in the area. ReCAAP Information Sharing Centre has further information about piracy and armed robbery.\nTaxis\nAvoid travelling in unmarked or unmetered taxis, as there have been incidents of sexual assault and robbery against foreign nationals. In marked taxis, make sure someone knows where you are and try to take a note of the taxi’s number.\nDisputes over taxi fares can quickly escalate. Any physical altercation could lead to detention regardless of who is to blame. Insist on paying the metered fare and ask for a receipt. The receipt should have the taxi number on it.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nChina is in an active seismic zone and can experience major earthquakes. Learn what to do before, during and after an earthquake from the US Federal Emergency Management Agency.\nTyphoons\nThe typhoon season in China normally runs from May to November, affecting southern and eastern coastal regions. Air travel and other forms of transport can be affected. You should monitor the progress of approaching storms on the Japan Meteorological Agency and the China Meteorological Administration websites.\nSee guidance on tropical cyclones for advice about what to do if you are caught in a typhoon.\nFlooding\nFlooding and storms are common between May and November. You should monitor local weather reports and follow the advice and instructions of local authorities, including any evacuation orders.",
+      "text_sha256": "79084cf9c948788815546c14698a85263e505bb4c775a097ccabe3e1b3df9da3",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/china/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:35:49.965570+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "China",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-25T00:00:00+00:00",
+        "updated_at": "2026-08-27T23:02:55+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+          "text": "This section has safety advice for regions of China. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "Tibet and the Tibet Autonomous Region ( TAR )",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks#tibet-and-the-tibet-autonomous-region-tar",
+          "text": "You must get a permit to travel to Tibet and the Tibet Autonomous Region ( TAR ) through a specialist travel agent in China. You must also travel on an organised tour. The Chinese authorities sometimes stop issuing permits without notice or restrict travel to Tibetan Autonomous Prefectures (TAPs) in neighbouring provinces, even if you have a permit. Check with tour operators or travel agents and other media for information.\nOnce in Tibet, avoid large public gatherings. Political and ethnic tensions have historically generated violent protests. Security measures will be tight. Unauthorised gatherings may be dispersed by force. Do not film or take photographs of public security forces or any altercations.\nLocal authorities will react negatively if you’re found carrying letters or packages from Tibetan nationals to be posted in other countries.\nYou must ask before you take photographs in Buddhist monasteries.\nThe ability of the British Embassy to help British nationals in the TAR is limited."
+        },
+        {
+          "heading": "Xinjiang Uyghur Autonomous Region",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks#xinjiang-uyghur-autonomous-region",
+          "text": "Violent unrest in Xinjiang has resulted in deaths. There are allegations that police use lethal force to disperse protests.\nThe Chinese authorities have a significant security presence throughout Xinjiang, both as a visible demonstration of state control and to respond quickly and harshly to any unexpected demonstrations or outbreaks of violence.\nThere have been widespread arbitrary arrests and extra-judicial detentions in Xinjiang, mainly affecting the local population, particularly Uyghurs and other ethnic minorities. You may be at increased risk if:\n- you’re of Turkic descent\n- you have lived previously in Xinjiang\n- your appearance or practices are perceived to be Muslim\n- you publicly participate in Islamic religious practices\n- you’re a foreign national\nExpect airport-style security measures, including passport and security checks, at shopping centres, markets and parks. You may need to give the security forces your phone number, have your photograph taken and explain why you are travelling. Organisations monitoring facilities in Xinjiang are at risk of harassment and detention.\nAlways carry your passport and avoid all protests and large crowds. Do not photograph or film protests, large crowds, security officials or installations, or anything of a military nature. Mosques and other religious sites are also considered ‘sensitive’ by the authorities.\nThe ability of the British Embassy to help British nationals in Xinjiang Uyghur Autonomous Region is limited."
+        },
+        {
+          "heading": "China-Myanmar border",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks#china-myanmar-border",
+          "text": "There is continuing violence on the Myanmar side of the China-Myanmar border, which has occasionally spilled over into China."
+        }
+      ],
+      "text": "This section has safety advice for regions of China. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nTibet and the Tibet Autonomous Region ( TAR )\nYou must get a permit to travel to Tibet and the Tibet Autonomous Region ( TAR ) through a specialist travel agent in China. You must also travel on an organised tour. The Chinese authorities sometimes stop issuing permits without notice or restrict travel to Tibetan Autonomous Prefectures (TAPs) in neighbouring provinces, even if you have a permit. Check with tour operators or travel agents and other media for information.\nOnce in Tibet, avoid large public gatherings. Political and ethnic tensions have historically generated violent protests. Security measures will be tight. Unauthorised gatherings may be dispersed by force. Do not film or take photographs of public security forces or any altercations.\nLocal authorities will react negatively if you’re found carrying letters or packages from Tibetan nationals to be posted in other countries.\nYou must ask before you take photographs in Buddhist monasteries.\nThe ability of the British Embassy to help British nationals in the TAR is limited.\nXinjiang Uyghur Autonomous Region\nViolent unrest in Xinjiang has resulted in deaths. There are allegations that police use lethal force to disperse protests.\nThe Chinese authorities have a significant security presence throughout Xinjiang, both as a visible demonstration of state control and to respond quickly and harshly to any unexpected demonstrations or outbreaks of violence.\nThere have been widespread arbitrary arrests and extra-judicial detentions in Xinjiang, mainly affecting the local population, particularly Uyghurs and other ethnic minorities. You may be at increased risk if:\n- you’re of Turkic descent\n- you have lived previously in Xinjiang\n- your appearance or practices are perceived to be Muslim\n- you publicly participate in Islamic religious practices\n- you’re a foreign national\nExpect airport-style security measures, including passport and security checks, at shopping centres, markets and parks. You may need to give the security forces your phone number, have your photograph taken and explain why you are travelling. Organisations monitoring facilities in Xinjiang are at risk of harassment and detention.\nAlways carry your passport and avoid all protests and large crowds. Do not photograph or film protests, large crowds, security officials or installations, or anything of a military nature. Mosques and other religious sites are also considered ‘sensitive’ by the authorities.\nThe ability of the British Embassy to help British nationals in Xinjiang Uyghur Autonomous Region is limited.\nChina-Myanmar border\nThere is continuing violence on the Myanmar side of the China-Myanmar border, which has occasionally spilled over into China.",
+      "text_sha256": "ac0d32e3569b121c508a2d8733fa478bd2120f997d7e09cd32ad2e7426044373",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/china/safety-and-security"
+      },
+      "collected_at": "2026-10-11T16:35:50.682497+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

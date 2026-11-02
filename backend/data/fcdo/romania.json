@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "country_slug": "romania",
+  "country": "Romania",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/romania",
+  "collected_at": "2026-10-27T22:17:05.928009+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-14T00:00:00+00:00",
+    "updated_at": "2026-09-18T14:15:40+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Romania",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/romania",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-14T00:00:00+00:00",
+        "updated_at": "2026-09-18T14:15:40+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about drones crossing into Romanian airspace (‘Safety and security’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "addc8e8680868ab918a5ae0d1baa82e0828b884ab8e38584eecc2504a63c2e8c",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:05.193900+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Romania",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-14T00:00:00+00:00",
+        "updated_at": "2026-09-18T14:15:40+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Romania",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#terrorism-in-romania",
+          "text": "Although there’s no recent history of terrorism in Romania, attacks cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals."
+        },
+        {
+          "heading": "Political situation and demonstrations",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#political-situation-and-demonstrations",
+          "text": "There is widespread military activity in neighbouring Ukraine. See Ukraine travel advice .\nThere have been cases of drones crossing into Romanian airspace and territorial waters, and occasionally, drones carrying explosives have landed or washed ashore in Romania. If you encounter drone activity follow guidance from local authorities, including the RO-Alert mobile phone alert system, and do not approach any military debris."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#protecting-your-belongings",
+          "text": "Be alert to petty theft in large towns, especially Bucharest. Thieves use distraction techniques and can carry out organised attacks in groups. Take care of your passport, money and personal belongings, particularly:\n- near money exchanges and hotels\n- on public transport, especially to the airport\n- in main railway stations\n- inside airport terminals\nCriminals have copied credit or debit cards in some bars and restaurants.\nUse a hotel safe for valuables where possible and carry a copy of your passport."
+        },
+        {
+          "heading": "Drink spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#drink-spiking",
+          "text": "There is a risk of drink spiking in bars and clubs. Be careful not to take drinks from strangers or leave your drinks unattended."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Romania have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nIncreasing numbers of people, including foreign visitors, have been arrested and received lengthy sentences for drug offences at music festivals in Romania."
+        },
+        {
+          "heading": "Using cameras in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#using-cameras-in-secure-areas",
+          "text": "Most airports and military bases have signs banning photography. If you’re not sure if photography is allowed, ask permission."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#lgbt-travellers",
+          "text": "Same-sex relationships are legal in Romania. There are active LGBT+ communities and events in Romania, though the majority of LGBT+ people are not open. Find information on LGBT+ issues in Romania and read more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Romania, see information on driving abroad and check the rules of the road in the RAC’s Romania guide . The guide lists driving regulations and other legal requirements you need to be aware of, such as:\n- carrying a first aid kit, fire extinguisher, red warning triangle and a fluorescent jacket\n- using winter tyres (or snow chains for certain vehicles) whenever snow, ice or sleet is on the road – common practice is for this to be between November and March\nYou can use a UK photocard driving licence to drive in Romania. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, minimum age and holding an IDP .\nCheck if you need a UK sticker to drive your car outside the UK .\nDrink-driving is a serious offence in Romania. If you are tested and found to have any alcohol in your system, you may get a fine and possible imprisonment.\nThere is also guidance on driving if you’re living in Romania ."
+        },
+        {
+          "heading": "Driving conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#driving-conditions",
+          "text": "Road conditions are variable and roads can be in a bad state of repair. Driving standards can be poor. Look out for:\n- double-parked cars\n- people suddenly braking or swerving to avoid potholes\n- horse-drawn carts, livestock and stray dogs in rural areas"
+        },
+        {
+          "heading": "Accidents and vehicle damage",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#accidents-and-vehicle-damage",
+          "text": "You must get a report at the scene of an accident in Romania. If your vehicle is damaged before you arrive in the country, ask a Romanian customs officer or police officer to write a report on the damage. Doing this will help you avoid problems when you leave Romania."
+        },
+        {
+          "heading": "Toll roads",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#toll-roads",
+          "text": "You must pay a road toll ‘rovinieta’ to use the national roads. Buy a vignette at border points and at most petrol stations. If you do not purchase the vignette, you may get a heavy fine."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#taxis",
+          "text": "Most taxis in Bucharest should list prices on the side of the vehicle and display a company name. Taxi drivers sometimes overcharge foreign visitors. Taxi apps such as Uber and Bolt are generally reliable."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou may receive alerts on your mobile phone from the Romanian government in the event of extreme weather, a natural disaster or other emergency. These are in Romanian and English, and you should follow the authorities’ instructions."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security#earthquakes",
+          "text": "Romania is in a seismically active area and tremors happen regularly. The last major earthquake was in 1977. The US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Romania\nAlthough there’s no recent history of terrorism in Romania, attacks cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals.\nPolitical situation and demonstrations\nThere is widespread military activity in neighbouring Ukraine. See Ukraine travel advice .\nThere have been cases of drones crossing into Romanian airspace and territorial waters, and occasionally, drones carrying explosives have landed or washed ashore in Romania. If you encounter drone activity follow guidance from local authorities, including the RO-Alert mobile phone alert system, and do not approach any military debris.\nCrime\nProtecting your belongings\nBe alert to petty theft in large towns, especially Bucharest. Thieves use distraction techniques and can carry out organised attacks in groups. Take care of your passport, money and personal belongings, particularly:\n- near money exchanges and hotels\n- on public transport, especially to the airport\n- in main railway stations\n- inside airport terminals\nCriminals have copied credit or debit cards in some bars and restaurants.\nUse a hotel safe for valuables where possible and carry a copy of your passport.\nDrink spiking\nThere is a risk of drink spiking in bars and clubs. Be careful not to take drinks from strangers or leave your drinks unattended.\nLaws and cultural differences\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Romania have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nIncreasing numbers of people, including foreign visitors, have been arrested and received lengthy sentences for drug offences at music festivals in Romania.\nUsing cameras in secure areas\nMost airports and military bases have signs banning photography. If you’re not sure if photography is allowed, ask permission.\nLGBT+ travellers\nSame-sex relationships are legal in Romania. There are active LGBT+ communities and events in Romania, though the majority of LGBT+ people are not open. Find information on LGBT+ issues in Romania and read more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Romania, see information on driving abroad and check the rules of the road in the RAC’s Romania guide . The guide lists driving regulations and other legal requirements you need to be aware of, such as:\n- carrying a first aid kit, fire extinguisher, red warning triangle and a fluorescent jacket\n- using winter tyres (or snow chains for certain vehicles) whenever snow, ice or sleet is on the road – common practice is for this to be between November and March\nYou can use a UK photocard driving licence to drive in Romania. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, minimum age and holding an IDP .\nCheck if you need a UK sticker to drive your car outside the UK .\nDrink-driving is a serious offence in Romania. If you are tested and found to have any alcohol in your system, you may get a fine and possible imprisonment.\nThere is also guidance on driving if you’re living in Romania .\nDriving conditions\nRoad conditions are variable and roads can be in a bad state of repair. Driving standards can be poor. Look out for:\n- double-parked cars\n- people suddenly braking or swerving to avoid potholes\n- horse-drawn carts, livestock and stray dogs in rural areas\nAccidents and vehicle damage\nYou must get a report at the scene of an accident in Romania. If your vehicle is damaged before you arrive in the country, ask a Romanian customs officer or police officer to write a report on the damage. Doing this will help you avoid problems when you leave Romania.\nToll roads\nYou must pay a road toll ‘rovinieta’ to use the national roads. Buy a vignette at border points and at most petrol stations. If you do not purchase the vignette, you may get a heavy fine.\nTaxis\nMost taxis in Bucharest should list prices on the side of the vehicle and display a company name. Taxi drivers sometimes overcharge foreign visitors. Taxi apps such as Uber and Bolt are generally reliable.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou may receive alerts on your mobile phone from the Romanian government in the event of extreme weather, a natural disaster or other emergency. These are in Romanian and English, and you should follow the authorities’ instructions.\nEarthquakes\nRomania is in a seismically active area and tremors happen regularly. The last major earthquake was in 1977. The US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "c52eceae04beeac04af14f5102968eba1319d9744f20c836ef8ce7d9a45294b9",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:17:05.927993+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

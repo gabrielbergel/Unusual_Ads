@@ -1,0 +1,444 @@
+{
+  "crime": {
+    "pt": [
+      "criminalidade",
+      "crime",
+      "crimes"
+    ],
+    "en": [
+      "crime",
+      "criminal"
+    ]
+  },
+  "protests": {
+    "pt": [
+      "manifestacao",
+      "manifestacoes",
+      "protesto",
+      "protestos",
+      "greve",
+      "greves",
+      "tumulto",
+      "tumultos"
+    ],
+    "en": [
+      "protest",
+      "protests",
+      "demonstration",
+      "demonstrations",
+      "strike",
+      "strikes",
+      "unrest",
+      "rioting"
+    ]
+  },
+  "conflict": {
+    "pt": [
+      "guerra",
+      "guerras",
+      "conflito",
+      "conflitos",
+      "combate",
+      "bombardeio",
+      "bombardeios",
+      "militar",
+      "invasao"
+    ],
+    "en": [
+      "war",
+      "conflict",
+      "military",
+      "invasion",
+      "shelling",
+      "airstrike",
+      "hostilities",
+      "landmines",
+      "unexploded ordnance"
+    ]
+  },
+  "border": {
+    "pt": [
+      "fronteira",
+      "fronteiras",
+      "travessia"
+    ],
+    "en": [
+      "border",
+      "borders",
+      "crossing"
+    ]
+  },
+  "terrorism": {
+    "pt": [
+      "terrorismo",
+      "terrorista",
+      "terroristas",
+      "atentado",
+      "atentados"
+    ],
+    "en": [
+      "terrorism",
+      "terrorist",
+      "attack",
+      "attacks"
+    ]
+  },
+  "rail": {
+    "pt": [
+      "trem",
+      "trens",
+      "ferrovia",
+      "ferrovias",
+      "ferroviario",
+      "metro"
+    ],
+    "en": [
+      "train",
+      "trains",
+      "rail",
+      "railway",
+      "metro",
+      "subway"
+    ]
+  },
+  "road": {
+    "pt": [
+      "dirigir",
+      "direcao",
+      "transito",
+      "estrada",
+      "estradas",
+      "rodovia",
+      "rodovias",
+      "carro",
+      "carros"
+    ],
+    "en": [
+      "driving",
+      "drive",
+      "road",
+      "roads",
+      "traffic",
+      "car",
+      "vehicle"
+    ]
+  },
+  "taxi": {
+    "pt": [
+      "taxi",
+      "taxis",
+      "uber"
+    ],
+    "en": [
+      "taxi",
+      "taxis",
+      "cab",
+      "rideshare"
+    ]
+  },
+  "scam": {
+    "pt": [
+      "golpe",
+      "golpes",
+      "fraude",
+      "fraudes",
+      "cartao clonado",
+      "cartoes clonados"
+    ],
+    "en": [
+      "scam",
+      "scams",
+      "fraud",
+      "fraudulent",
+      "credit card",
+      "atm"
+    ]
+  },
+  "drink_spiking": {
+    "pt": [
+      "bebida adulterada",
+      "bebidas adulteradas",
+      "adulteracao de bebida",
+      "boa noite cinderela",
+      "dopagem"
+    ],
+    "en": [
+      "drink spiking",
+      "spiking",
+      "drugged",
+      "drinks",
+      "methanol"
+    ]
+  },
+  "kidnap": {
+    "pt": [
+      "sequestro",
+      "sequestros",
+      "sequestrado"
+    ],
+    "en": [
+      "kidnap",
+      "kidnapping",
+      "abduction"
+    ]
+  },
+  "sexual_assault": {
+    "pt": [
+      "violencia sexual",
+      "assedio sexual",
+      "agressao sexual",
+      "estupro"
+    ],
+    "en": [
+      "sexual assault",
+      "rape",
+      "harassment"
+    ]
+  },
+  "insurance": {
+    "pt": [
+      "seguro viagem",
+      "seguro de viagem",
+      "seguro medico"
+    ],
+    "en": [
+      "travel insurance",
+      "insurance",
+      "medical cover"
+    ]
+  },
+  "consular": {
+    "pt": [
+      "consulado",
+      "consular",
+      "embaixada",
+      "assistencia consular"
+    ],
+    "en": [
+      "consular",
+      "embassy",
+      "consulate",
+      "assistance"
+    ]
+  },
+  "passport": {
+    "pt": [
+      "passaporte",
+      "passaportes",
+      "documento",
+      "documentos",
+      "identidade"
+    ],
+    "en": [
+      "passport",
+      "identity",
+      "id",
+      "documents"
+    ]
+  },
+  "laws": {
+    "pt": [
+      "lei",
+      "leis",
+      "proibido",
+      "proibicao",
+      "ilegal",
+      "prisao",
+      "preso",
+      "detencao"
+    ],
+    "en": [
+      "law",
+      "laws",
+      "illegal",
+      "prohibited",
+      "prison",
+      "detention",
+      "arrest"
+    ]
+  },
+  "drugs": {
+    "pt": [
+      "drogas",
+      "droga",
+      "entorpecentes"
+    ],
+    "en": [
+      "drugs",
+      "narcotics",
+      "drug"
+    ]
+  },
+  "earthquakes": {
+    "pt": [
+      "terremoto",
+      "terremotos",
+      "sismo",
+      "sismos"
+    ],
+    "en": [
+      "earthquake",
+      "earthquakes",
+      "seismic"
+    ]
+  },
+  "flooding": {
+    "pt": [
+      "enchente",
+      "enchentes",
+      "inundacao",
+      "inundacoes",
+      "alagamento",
+      "alagamentos"
+    ],
+    "en": [
+      "flood",
+      "flooding",
+      "floods",
+      "heavy rain"
+    ]
+  },
+  "wildfires": {
+    "pt": [
+      "incendio florestal",
+      "incendios florestais",
+      "queimada",
+      "queimadas",
+      "incendio na floresta"
+    ],
+    "en": [
+      "wildfire",
+      "wildfires",
+      "forest fires",
+      "fire",
+      "fires"
+    ]
+  },
+  "volcanoes": {
+    "pt": [
+      "vulcao",
+      "vulcoes",
+      "erupcao",
+      "erupcoes"
+    ],
+    "en": [
+      "volcano",
+      "volcanic",
+      "eruption"
+    ]
+  },
+  "avalanche": {
+    "pt": [
+      "avalanche",
+      "avalanches",
+      "deslizamento",
+      "deslizamentos"
+    ],
+    "en": [
+      "avalanche",
+      "avalanches",
+      "landslide"
+    ]
+  },
+  "activities": {
+    "pt": [
+      "trilha",
+      "trilhas",
+      "caminhada",
+      "montanhismo",
+      "escalada",
+      "mergulho",
+      "nadar",
+      "praia",
+      "praias"
+    ],
+    "en": [
+      "hiking",
+      "trekking",
+      "mountaineering",
+      "climbing",
+      "diving",
+      "swimming",
+      "beach"
+    ]
+  },
+  "airports": {
+    "pt": [
+      "aeroporto",
+      "aeroportos",
+      "voo",
+      "voos",
+      "aereo"
+    ],
+    "en": [
+      "airport",
+      "flight",
+      "flights",
+      "aviation",
+      "airspace"
+    ]
+  },
+  "general_safety": {
+    "pt": [
+      "seguro viajar",
+      "seguranca",
+      "recomendacao de viagem",
+      "recomendacoes de viagem",
+      "recomenda viajar",
+      "aviso de viagem",
+      "alerta de viagem",
+      "posso viajar",
+      "evitar viagem",
+      "e seguro",
+      "riscos de viagem",
+      "recomendacoes oficiais"
+    ],
+    "en": [
+      "safe",
+      "safety",
+      "security",
+      "precautions",
+      "caution",
+      "advisory",
+      "warning",
+      "advises",
+      "travel"
+    ]
+  },
+  "theft": {
+    "pt": [
+      "roubo",
+      "roubos",
+      "assalto",
+      "assaltos",
+      "furto",
+      "furtos",
+      "batedor de carteira",
+      "batedores de carteira"
+    ],
+    "en": [
+      "robbery",
+      "robberies",
+      "mugging",
+      "theft",
+      "pickpocket",
+      "pickpocketing",
+      "robbed"
+    ]
+  },
+  "politics": {
+    "pt": [
+      "politica",
+      "politico",
+      "politica local",
+      "clima politico",
+      "clima geopolitico",
+      "tensao geopolitica"
+    ],
+    "en": [
+      "political",
+      "unrest",
+      "tensions"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "country": "Egypt",
+  "country_slug": "egypt",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-11T17:16:16.133413+00:00",
+  "source_dates": {
+    "updated_at": "2025-07-15",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "Egypt - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Egypt - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2025-07-15",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "Exercise increased caution in Egypt due to terrorism , crime , and health . Some areas have increased risk.\n- The U.S. Embassy has limited ability to help dual national U.S.-Egyptian citizens who are arrested or detained.\n- Egyptian law considers dual citizens to be solely Egyptian citizens."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "There is risk of terrorist violence, including terrorist attacks and other activity in Northern and Middle Sinai Peninsula. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorists may attack with little or no warning:\nEgyptian authorities generally offer effective security protection. However, extremists continue to express interest in planning and carrying out attacks. Security is generally present at potential targets, which include:\n- Religious sites (mosques, churches, monasteries, and buses traveling there)\n- Local government buildings, and diplomatic facilities (embassies)\n- Tourist sites\n- Transportation centers\n- Shopping malls\n- Restaurants and foreign businesses\n- Resorts\n- Roadside checkpoints\n- Urban areas in Cairo"
+        },
+        {
+          "heading": "Crime",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing. Harassment of women, including foreigners, is a problem in Egypt. It can include vulgar comments, gestures, indecent exposure, and unwanted physical contact. Tourists should beware of overcharging and scams in tourist areas. Review the Country Security Report for Egypt for further details."
+        },
+        {
+          "heading": "Health",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "Emergency and intensive care facilities are limited in Egypt and may be unavailable in remote areas. Ambulances are rare, unreliable in most areas, and don’t have advanced medical equipment."
+        },
+        {
+          "heading": "Global polio",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "Some international destinations, including Egypt, have circulating poliovirus. Before traveling to Egypt, make sure you are up to date on your polio vaccines. Check the CDC website for current vaccination recommendations ."
+        },
+        {
+          "heading": "Demonstrations",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "Protests or demonstrations may occur suddenly:\n- Individuals have been arrested for being in the vicinity of protests in Egypt, even when not actively participating.\n- U.S. citizens have been arrested for participating in protests.\n- You may be detained for posting anything on social media seen as critical of Egypt or its allies, or for disrespecting its cultural sites.\n- Local law prohibits protesting or demonstrating without a permit."
+        },
+        {
+          "heading": "Do not travel to:",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.egy.html",
+          "text": "- The Northern and Middle Sinai Peninsula due to terrorism.\n- The Western Desert due to risk to safety and security unless traveling with a professionally licensed tour company.\n- Egyptian border areas due to military zones ."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in Egypt due to terrorism , crime , and health . Some areas have increased risk.\n- The U.S. Embassy has limited ability to help dual national U.S.-Egyptian citizens who are arrested or detained.\n- Egyptian law considers dual citizens to be solely Egyptian citizens.\nTerrorism\nThere is risk of terrorist violence, including terrorist attacks and other activity in Northern and Middle Sinai Peninsula. Visit the U.S. Department of State's country reports on terrorism to learn more. Terrorists may attack with little or no warning:\nEgyptian authorities generally offer effective security protection. However, extremists continue to express interest in planning and carrying out attacks. Security is generally present at potential targets, which include:\n- Religious sites (mosques, churches, monasteries, and buses traveling there)\n- Local government buildings, and diplomatic facilities (embassies)\n- Tourist sites\n- Transportation centers\n- Shopping malls\n- Restaurants and foreign businesses\n- Resorts\n- Roadside checkpoints\n- Urban areas in Cairo\nCrime\nMost crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing. Harassment of women, including foreigners, is a problem in Egypt. It can include vulgar comments, gestures, indecent exposure, and unwanted physical contact. Tourists should beware of overcharging and scams in tourist areas. Review the Country Security Report for Egypt for further details.\nHealth\nEmergency and intensive care facilities are limited in Egypt and may be unavailable in remote areas. Ambulances are rare, unreliable in most areas, and don’t have advanced medical equipment.\nGlobal polio\nSome international destinations, including Egypt, have circulating poliovirus. Before traveling to Egypt, make sure you are up to date on your polio vaccines. Check the CDC website for current vaccination recommendations .\nDemonstrations\nProtests or demonstrations may occur suddenly:\n- Individuals have been arrested for being in the vicinity of protests in Egypt, even when not actively participating.\n- U.S. citizens have been arrested for participating in protests.\n- You may be detained for posting anything on social media seen as critical of Egypt or its allies, or for disrespecting its cultural sites.\n- Local law prohibits protesting or demonstrating without a permit.\nDo not travel to:\n- The Northern and Middle Sinai Peninsula due to terrorism.\n- The Western Desert due to risk to safety and security unless traveling with a professionally licensed tour company.\n- Egyptian border areas due to military zones ."
+    }
+  },
+  "errors": []
+}

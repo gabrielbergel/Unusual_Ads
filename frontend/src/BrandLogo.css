@@ -1,0 +1,6 @@
+.brand-logo { display: block; width: 258px; height: auto; aspect-ratio: 1370 / 325; flex-shrink: 0; overflow: hidden; mix-blend-mode: multiply; }
+.brand:has(.brand-logo), .entry-brand:has(.brand-logo) { flex-shrink: 0; }
+.footer-brand .brand-logo { width: 220px; }
+@media (max-width: 780px) { .brand .brand-logo { width: 210px; } }
+@media (max-width: 480px) { .brand .brand-logo { width: clamp(140px, 45vw, 185px); } .entry-brand .brand-logo { width: 205px; } }
+@media (max-width: 360px) { .site-header { gap: 10px; } .site-nav { gap: 8px; } .brand .brand-logo { width: 140px; } }

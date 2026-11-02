@@ -1,0 +1,28 @@
+.entry-shell { max-width: 1280px; margin: auto; padding: 0 60px; }
+.entry-header { min-height: 104px; display: flex; justify-content: space-between; align-items: center; gap: 24px; border-bottom: 1px solid var(--line); }
+.entry-brand { font-size: 20px; font-weight: 600; letter-spacing: -.7px; }.entry-brand b { font-size: 11px; color: var(--accent); vertical-align: top; margin-left: 3px; }
+.entry-header .eyebrow { font-size: 8px; letter-spacing: 1.4px; }
+.entry-main { display: grid; grid-template-columns: 1fr 1.1fr; gap: 75px; padding: 64px 0 50px; }
+.entry-intro > .eyebrow, .entry-declined > .eyebrow { font-size: 9px; }
+.entry-main h1 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(52px, 5.4vw, 73px); line-height: 1.06; letter-spacing: -1.4px; margin: 23px 0 27px; }
+.entry-main h1:focus { outline: none; }.entry-main h1 em { font-style: normal; color: var(--accent); }.entry-main h1 span { color: var(--accent); }
+.entry-intro > p:not(.eyebrow), .entry-declined > p:not(.eyebrow) { font-size: 14px; color: var(--muted); max-width: 410px; }
+.entry-note { display: flex; align-items: flex-start; gap: 13px; border-top: 1px solid var(--line); margin-top: 38px; padding-top: 22px; max-width: 380px; }
+.entry-note > span { color: var(--accent); font-size: 22px; line-height: 1.2; }.entry-note p { font-size: 12px; color: var(--muted); }
+.entry-points { padding: 0; margin: 0; list-style: none; }
+.entry-points li { display: flex; gap: 18px; border-top: 1px solid var(--line); padding: 21px 0; }
+.entry-number { font-size: 10px; color: var(--accent); padding-top: 5px; }
+.entry-points h2 { font-family: 'Instrument Serif', Georgia, serif; font-size: 26px; font-weight: 400; margin-bottom: 9px; }
+.entry-points p { font-size: 12px; color: var(--muted); }
+.entry-provider { font-size: 11px; color: var(--muted); padding: 15px 0 22px; border-top: 1px solid var(--line); }
+.entry-form { margin: 0; }.entry-agreement { display: flex; gap: 12px; align-items: flex-start; font-size: 12px; line-height: 1.7; cursor: pointer; }.entry-agreement input { flex: 0 0 auto; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--forest); }
+.entry-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 22px; }
+.entry-primary { display: inline-flex; align-items: center; justify-content: space-between; gap: 25px; border: 0; background: var(--forest); color: white; padding: 16px 20px; font-size: 12px; line-height: 1.5; }
+.entry-primary:hover:not(:disabled) { background: #15392c; }.entry-secondary { background: transparent; border: 0; color: var(--muted); padding: 14px 0; text-decoration: underline; text-underline-offset: 4px; font-size: 12px; }
+.entry-session { margin-top: 18px; font-size: 10px; color: var(--muted); }
+.entry-footer { display: flex; justify-content: space-between; align-items: flex-start; gap: 25px; border-top: 1px solid var(--line); padding: 22px 0 30px; }.notice-sources { font-size: 10px; color: var(--muted); }.notice-sources a { display: inline-block; }.notice-sources a:first-of-type { color: #245c9c; }.notice-sources a:last-of-type { color: #a0332d; }.entry-footer > span { font-size: 8px; letter-spacing: 1.2px; line-height: 1.7; }
+.entry-declined { grid-column: 1 / -1; padding: 10px 0 70px; }.entry-declined .entry-primary { margin-top: 30px; }.entry-declined .notice-sources { margin-top: 24px; }
+.site-footer .notice-reopen { background: transparent; border: 0; padding: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; font-size: 11px; }
+@media (max-width: 1000px) { .entry-shell { padding: 0 36px; }.entry-main { gap: 35px; }.entry-main h1 { font-size: 59px; }.entry-header .eyebrow { display: none; } }
+@media (max-width: 700px) { .entry-shell { padding: 0 24px; }.entry-header { min-height: 80px; }.entry-main { grid-template-columns: 1fr; gap: 35px; padding: 38px 0; }.entry-main h1 { font-size: 60px; }.entry-note { margin-top: 26px; max-width: none; }.entry-footer { flex-direction: column; gap: 16px; }.entry-declined { padding-bottom: 35px; } }
+@media (max-width: 400px) { .entry-shell { padding: 0 19px; }.entry-main h1 { font-size: 53px; }.entry-brand { font-size: 18px; }.entry-points h2 { font-size: 25px; }.entry-actions { gap: 6px 16px; }.entry-primary { gap: 15px; padding: 15px 17px; } }

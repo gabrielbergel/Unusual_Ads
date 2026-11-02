@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "country_slug": "netherlands",
+  "country": "Netherlands",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/netherlands",
+  "collected_at": "2026-10-27T22:16:35.814113+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-24T00:00:00+00:00",
+    "updated_at": "2026-08-11T10:20:34+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Netherlands",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/netherlands",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-24T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:20:34+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands",
+          "text": "Check separate travel advice pages for advice on travel to the constituent countries and special municipalities in the Dutch Caribbean."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Check separate travel advice pages for advice on travel to the constituent countries and special municipalities in the Dutch Caribbean.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "3d212f0464b715be303758d05e6f1924c4170e054fb7064c686f66a314ff92cc",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:16:35.098952+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Netherlands",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-24T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:20:34+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in the Netherlands",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#terrorism-in-the-netherlands",
+          "text": "Terrorists are likely to try to carry out attacks in the Netherlands.\nAttacks could be indiscriminate, including in places visited by foreign nationals. You should remain aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#protecting-your-belongings",
+          "text": "Pickpocketing and bag-snatching are common, particularly in central Amsterdam and around Amsterdam Central Station. Thieves often operate in gangs on the trains and trams to and from Schiphol airport and Central Station. One thief distracts you while another steals your bag. Sleeping on trains can make you an easy target.\nThieves enter restaurants on the pretext of selling something or looking for someone. They steal bags while people are distracted.\nYou should:\n- keep sight of your luggage and belongings – especially when checking into hotels\n- keep valuables securely on your person\n- avoid hanging bags or jackets on the back of a chair in restaurants\n- avoid falling asleep in public or on public transport"
+        },
+        {
+          "heading": "Fake police scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#fake-police-scams",
+          "text": "Amsterdam police have warned of criminals using false police identities to trick tourists into handing over cash and credit cards. They will usually say that it is part of an investigation into counterfeit money or false credit cards. Be very cautious about any approaches.\nGenuine plain-clothes police will rarely carry out this type of inspection. Dutch police do not have shiny badges, which the fake police sometimes present as ID.\nCall 0900 8844 to contact the nearest police station if you are unsure whether a police person is genuine."
+        },
+        {
+          "heading": "Drug sellers",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#drug-sellers",
+          "text": "Avoid confrontation with anyone offering you drugs. Stay away from quiet or dark alleys, particularly late at night."
+        },
+        {
+          "heading": "Drink spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#drink-spiking",
+          "text": "There is a risk of drink spiking, particularly for young women and solo travellers. Do not leave your drink unattended. If you are in a group, make sure you stay together.\nIf you think your drink has been spiked, seek immediate medical help and contact the police."
+        },
+        {
+          "heading": "Organised crime",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#organised-crime",
+          "text": "There are regular incidents of violent crime among organised crime gangs involved in drug trafficking, particularly in Amsterdam, Rotterdam, The Hague, and other large cities. Confrontations between rival gangs have led to violent incidents including shootings, stabbings, and use of homemade explosives.\nThe risk mostly affects those involved in drug crime, but there is always the risk of being in the wrong place at the wrong time. Remain vigilant if you suspect illegal activity. Follow the advice of local authorities."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#personal-id",
+          "text": "Anyone aged 14 or over must always be able to show identification. British nationals should use their passport as ID. Dual nationals can show a Dutch driving licence, Dutch passport or identity card.\nFor people aged 16 or over who fail to comply with the requirement to identify themselves, the fine is 100 euros. For persons aged 14 and 15, the fine is 50 euros."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#illegal-drugs",
+          "text": "The Netherlands has a reputation for being tolerant on the use of ‘soft drugs’, such as cannabis. However, drug use is only tolerated in designated premises in the major cities. Buying or possessing prohibited drugs and substances outside of designated areas, including when transiting through airports, is illegal and can result in a prison sentence.\nAirports in Netherlands have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nSmoking soft drugs in public places is illegal. There are specific cafés where it is legal to purchase and use cannabis in limited quantities and under strict conditions.\nThe sale of dry and fresh psychoactive mushrooms is illegal. However, the truffle (sclerotium) form of psychoactive (psilocybin) mushrooms is not covered under Dutch law (Opium Act) and is still sold in regulated ‘smart shops’.\nBe extremely careful as mixing alcohol, cannabis and wild mushrooms can be fatal."
+        },
+        {
+          "heading": "Canal laws and dangers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#canal-laws-and-dangers",
+          "text": "Every year people drown in the canals of Amsterdam and in canals elsewhere in the Netherlands. The majority of drownings happen after heavy drinking or smoking cannabis. Take care when walking beside canals.\nIf police catch you swimming in the Amsterdam canals, they will fine you 160 euros. They will also fine you for urinating in the canals."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#road-travel",
+          "text": "If you are planning to drive in the Netherlands, see information on driving abroad and check the rules of the road in the RAC’s Netherlands guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive in the Netherlands on a UK driving licence. Always carry your:\n- driving licence\n- insurance documents\n- vehicle documents\n- photo ID such as a passport or residence permit\nIf you are driving a vehicle that does not belong to you, you may need written permission from the registered owner. You are not allowed to drive on a provisional licence.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you’re living in the Netherlands, check the driving requirements for residents ."
+        },
+        {
+          "heading": "Driving regulations",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#driving-regulations",
+          "text": "Traffic offences can carry heavy, on-the-spot fines. If you pay a fine, always ask for a receipt.\nWatch out for trams. They have priority over other traffic. You must stop if a tram or a bus stops in the middle of the road to let passengers on and off.\nSpeed cameras, speed traps and unmarked vehicles are widely used. Motorway speed limits can vary. You must follow overhead illuminated lane indicators when in use.\nLook out for cyclists and mopeds, who have right of way over motor vehicles and often ignore road traffic rules and red lights."
+        },
+        {
+          "heading": "Pedestrian safety",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/netherlands/safety-and-security#pedestrian-safety",
+          "text": "Be on the look-out for cyclists, mopeds and trams when crossing roads, especially on zebra crossings. If you do not use marked crossings on roads, you could be fined for jaywalking.\nCycle paths are busy and cyclists ride at speed."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in the Netherlands\nTerrorists are likely to try to carry out attacks in the Netherlands.\nAttacks could be indiscriminate, including in places visited by foreign nationals. You should remain aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nCrime\nProtecting your belongings\nPickpocketing and bag-snatching are common, particularly in central Amsterdam and around Amsterdam Central Station. Thieves often operate in gangs on the trains and trams to and from Schiphol airport and Central Station. One thief distracts you while another steals your bag. Sleeping on trains can make you an easy target.\nThieves enter restaurants on the pretext of selling something or looking for someone. They steal bags while people are distracted.\nYou should:\n- keep sight of your luggage and belongings – especially when checking into hotels\n- keep valuables securely on your person\n- avoid hanging bags or jackets on the back of a chair in restaurants\n- avoid falling asleep in public or on public transport\nFake police scams\nAmsterdam police have warned of criminals using false police identities to trick tourists into handing over cash and credit cards. They will usually say that it is part of an investigation into counterfeit money or false credit cards. Be very cautious about any approaches.\nGenuine plain-clothes police will rarely carry out this type of inspection. Dutch police do not have shiny badges, which the fake police sometimes present as ID.\nCall 0900 8844 to contact the nearest police station if you are unsure whether a police person is genuine.\nDrug sellers\nAvoid confrontation with anyone offering you drugs. Stay away from quiet or dark alleys, particularly late at night.\nDrink spiking\nThere is a risk of drink spiking, particularly for young women and solo travellers. Do not leave your drink unattended. If you are in a group, make sure you stay together.\nIf you think your drink has been spiked, seek immediate medical help and contact the police.\nOrganised crime\nThere are regular incidents of violent crime among organised crime gangs involved in drug trafficking, particularly in Amsterdam, Rotterdam, The Hague, and other large cities. Confrontations between rival gangs have led to violent incidents including shootings, stabbings, and use of homemade explosives.\nThe risk mostly affects those involved in drug crime, but there is always the risk of being in the wrong place at the wrong time. Remain vigilant if you suspect illegal activity. Follow the advice of local authorities.\nLaws and cultural differences\nPersonal ID\nAnyone aged 14 or over must always be able to show identification. British nationals should use their passport as ID. Dual nationals can show a Dutch driving licence, Dutch passport or identity card.\nFor people aged 16 or over who fail to comply with the requirement to identify themselves, the fine is 100 euros. For persons aged 14 and 15, the fine is 50 euros.\nIllegal drugs\nThe Netherlands has a reputation for being tolerant on the use of ‘soft drugs’, such as cannabis. However, drug use is only tolerated in designated premises in the major cities. Buying or possessing prohibited drugs and substances outside of designated areas, including when transiting through airports, is illegal and can result in a prison sentence.\nAirports in Netherlands have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nSmoking soft drugs in public places is illegal. There are specific cafés where it is legal to purchase and use cannabis in limited quantities and under strict conditions.\nThe sale of dry and fresh psychoactive mushrooms is illegal. However, the truffle (sclerotium) form of psychoactive (psilocybin) mushrooms is not covered under Dutch law (Opium Act) and is still sold in regulated ‘smart shops’.\nBe extremely careful as mixing alcohol, cannabis and wild mushrooms can be fatal.\nCanal laws and dangers\nEvery year people drown in the canals of Amsterdam and in canals elsewhere in the Netherlands. The majority of drownings happen after heavy drinking or smoking cannabis. Take care when walking beside canals.\nIf police catch you swimming in the Amsterdam canals, they will fine you 160 euros. They will also fine you for urinating in the canals.\nTransport risks\nRoad travel\nIf you are planning to drive in the Netherlands, see information on driving abroad and check the rules of the road in the RAC’s Netherlands guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive in the Netherlands on a UK driving licence. Always carry your:\n- driving licence\n- insurance documents\n- vehicle documents\n- photo ID such as a passport or residence permit\nIf you are driving a vehicle that does not belong to you, you may need written permission from the registered owner. You are not allowed to drive on a provisional licence.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you’re living in the Netherlands, check the driving requirements for residents .\nDriving regulations\nTraffic offences can carry heavy, on-the-spot fines. If you pay a fine, always ask for a receipt.\nWatch out for trams. They have priority over other traffic. You must stop if a tram or a bus stops in the middle of the road to let passengers on and off.\nSpeed cameras, speed traps and unmarked vehicles are widely used. Motorway speed limits can vary. You must follow overhead illuminated lane indicators when in use.\nLook out for cyclists and mopeds, who have right of way over motor vehicles and often ignore road traffic rules and red lights.\nPedestrian safety\nBe on the look-out for cyclists, mopeds and trams when crossing roads, especially on zebra crossings. If you do not use marked crossings on roads, you could be fined for jaywalking.\nCycle paths are busy and cyclists ride at speed.",
+      "text_sha256": "3a7efcd79bfcf8f2801056b8d69364f7cf130bbc7c5d701106302278fb4393e8",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:16:35.814095+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "country": "Ukraine",
+  "country_slug": "ukraine",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.941912+00:00",
+  "source_dates": {
+    "updated_at": "2026-08-28",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 4,
+  "official_warnings": [
+    {
+      "text": "Ukraine - Level 4: Do Not Travel",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Ukraine - Level 4: Do Not Travel",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-08-28",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
+          "text": "Do not travel to Ukraine for any reason due to the Russia-Ukraine war .\n- The Embassy is open and operating in Kyiv; however, Embassy personnel are subject to movement, curfew, and activity restrictions, which may cause delays in provision of consular assistance to U.S. citizens outside of Kyiv.\n- U.S. citizens seeking assistance, including routine services, should email KyivACS@state.gov .\n- Review what the U.S. government can and cannot do to assist you in a crisis overseas.\n- U.S. government employees need special authorization to travel outside of Kyiv due to safety risks.\n- Due to safety risks, the State Department does not authorize family members to join U.S. government employees in Ukraine.\n- U.S. citizens in Ukraine are advised to take the same precautions.\nThe Russia-Ukraine war continues, and non-frontline regions are also subject to Russian indiscriminate missile and drone attacks.\n- The security situation can change quickly, and travelers should be prepared to depart immediately with little to no warning.\n- Travelers should react to air alerts and seek appropriate shelter.\n- Closed airspace restricts travel options, and non-frontline regions are subject to martial law restrictions, such as a nationwide curfew.\n- U.S. government employees are subject to movement, curfew, and activity restrictions that may be more limited than Ukrainian government restrictions under martial law.\n- All U.S. citizens should carefully monitor U.S. government notices and local and international media outlets for information about changing security conditions and alerts to shelter in place.\n- U.S. citizens in Ukraine should stay vigilant and take appropriate steps to increase their security awareness in the event of military attacks.\n- Download and turn on notifications for free mobile applications – which U.S. government personnel in Ukraine are required to have and monitor – that announce air alerts in real time, such as Air Raid Siren and Alarm Map .\n- The U.S. Embassy does not have the ability to provide real-time alerts to the general U.S. citizen community of air threats.\n- Always know the location of your closest shelter.\n- In the event of mortar, artillery, missile, drone, or rocket fire, follow instructions from local authorities and seek shelter immediately.\n- If you feel your current location is no longer safe, you should carefully assess the potential risks involved in moving to a different location.\nOn February 24, 2022, the Ukrainian government declared a state of emergency. Each region (oblast) decides on measures to be implemented according to local conditions."
+        },
+        {
+          "heading": "Measures could include:",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html",
+          "text": "- curfews\n- restrictions on freedom of movement\n- ID verification\n- increased security inspections\n- other measures\n- Follow any oblast-specific state of emergency measures.\nWhile Ukrainian law does allow dual nationality, Ukraine will not recognize your U.S. citizenship if you are also a citizen of Ukraine.\n- Dual citizens will be treated as Ukrainian citizens while in Ukraine and will be required to use a Ukrainian passport upon entry and exit of the country.\n- Men aged 23-60 with Ukrainian citizenship are also subject to exit restrictions and possible mobilization during the period of martial law.\n- The U.S. Embassy in Kyiv has received numerous reports of dual U.S.-Ukrainian citizens encountering significant difficulties both entering and exiting Ukraine.\n- Travelers with family ties to Ukraine should consult the nearest Ukrainian Embassy or Consulate regarding potential citizenship obligations before entering Ukraine.\n- For more information on traveling with dual nationality, please visit our Travelers with Dual Nationality page.\nThe Federal Aviation Administration (FAA) has issued a Notice to Air Missions (NOTAM) prohibiting U.S. aviation operations into, out of, within, or over Ukraine. For more information, U.S. citizens should consult the FAA’s Prohibitions, Restrictions, and Notices ."
+        }
+      ],
+      "text": "Travel Advisory\nDo not travel to Ukraine for any reason due to the Russia-Ukraine war .\n- The Embassy is open and operating in Kyiv; however, Embassy personnel are subject to movement, curfew, and activity restrictions, which may cause delays in provision of consular assistance to U.S. citizens outside of Kyiv.\n- U.S. citizens seeking assistance, including routine services, should email KyivACS@state.gov .\n- Review what the U.S. government can and cannot do to assist you in a crisis overseas.\n- U.S. government employees need special authorization to travel outside of Kyiv due to safety risks.\n- Due to safety risks, the State Department does not authorize family members to join U.S. government employees in Ukraine.\n- U.S. citizens in Ukraine are advised to take the same precautions.\nThe Russia-Ukraine war continues, and non-frontline regions are also subject to Russian indiscriminate missile and drone attacks.\n- The security situation can change quickly, and travelers should be prepared to depart immediately with little to no warning.\n- Travelers should react to air alerts and seek appropriate shelter.\n- Closed airspace restricts travel options, and non-frontline regions are subject to martial law restrictions, such as a nationwide curfew.\n- U.S. government employees are subject to movement, curfew, and activity restrictions that may be more limited than Ukrainian government restrictions under martial law.\n- All U.S. citizens should carefully monitor U.S. government notices and local and international media outlets for information about changing security conditions and alerts to shelter in place.\n- U.S. citizens in Ukraine should stay vigilant and take appropriate steps to increase their security awareness in the event of military attacks.\n- Download and turn on notifications for free mobile applications – which U.S. government personnel in Ukraine are required to have and monitor – that announce air alerts in real time, such as Air Raid Siren and Alarm Map .\n- The U.S. Embassy does not have the ability to provide real-time alerts to the general U.S. citizen community of air threats.\n- Always know the location of your closest shelter.\n- In the event of mortar, artillery, missile, drone, or rocket fire, follow instructions from local authorities and seek shelter immediately.\n- If you feel your current location is no longer safe, you should carefully assess the potential risks involved in moving to a different location.\nOn February 24, 2022, the Ukrainian government declared a state of emergency. Each region (oblast) decides on measures to be implemented according to local conditions.\nMeasures could include:\n- curfews\n- restrictions on freedom of movement\n- ID verification\n- increased security inspections\n- other measures\n- Follow any oblast-specific state of emergency measures.\nWhile Ukrainian law does allow dual nationality, Ukraine will not recognize your U.S. citizenship if you are also a citizen of Ukraine.\n- Dual citizens will be treated as Ukrainian citizens while in Ukraine and will be required to use a Ukrainian passport upon entry and exit of the country.\n- Men aged 23-60 with Ukrainian citizenship are also subject to exit restrictions and possible mobilization during the period of martial law.\n- The U.S. Embassy in Kyiv has received numerous reports of dual U.S.-Ukrainian citizens encountering significant difficulties both entering and exiting Ukraine.\n- Travelers with family ties to Ukraine should consult the nearest Ukrainian Embassy or Consulate regarding potential citizenship obligations before entering Ukraine.\n- For more information on traveling with dual nationality, please visit our Travelers with Dual Nationality page.\nThe Federal Aviation Administration (FAA) has issued a Notice to Air Missions (NOTAM) prohibiting U.S. aviation operations into, out of, within, or over Ukraine. For more information, U.S. citizens should consult the FAA’s Prohibitions, Restrictions, and Notices ."
+    }
+  },
+  "errors": []
+}

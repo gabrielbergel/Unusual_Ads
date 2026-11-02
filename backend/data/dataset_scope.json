@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "region": "europe",
+  "label": "Europa — recorte ampliado do projeto",
+  "criterion": "46 membros do Conselho da Europa + Bielorrússia, Rússia, Kosovo e Vaticano. Recorte operacional; não é a União Europeia nem uma classificação universal de países ou reconhecimento de soberania.",
+  "reference": "https://www.coe.int/en/web/portal/members-states",
+  "countries": [
+    {
+      "slug": "albania",
+      "name_pt": "Albânia",
+      "name_en": "Albania",
+      "fcdo_slug": "albania"
+    },
+    {
+      "slug": "andorra",
+      "name_pt": "Andorra",
+      "name_en": "Andorra",
+      "fcdo_slug": "andorra"
+    },
+    {
+      "slug": "armenia",
+      "name_pt": "Armênia",
+      "name_en": "Armenia",
+      "fcdo_slug": "armenia"
+    },
+    {
+      "slug": "austria",
+      "name_pt": "Áustria",
+      "name_en": "Austria",
+      "fcdo_slug": "austria"
+    },
+    {
+      "slug": "azerbaijan",
+      "name_pt": "Azerbaijão",
+      "name_en": "Azerbaijan",
+      "fcdo_slug": "azerbaijan"
+    },
+    {
+      "slug": "belgium",
+      "name_pt": "Bélgica",
+      "name_en": "Belgium",
+      "fcdo_slug": "belgium"
+    },
+    {
+      "slug": "bosnia-and-herzegovina",
+      "name_pt": "Bósnia e Herzegovina",
+      "name_en": "Bosnia and Herzegovina",
+      "fcdo_slug": "bosnia-and-herzegovina"
+    },
+    {
+      "slug": "bulgaria",
+      "name_pt": "Bulgária",
+      "name_en": "Bulgaria",
+      "fcdo_slug": "bulgaria"
+    },
+    {
+      "slug": "croatia",
+      "name_pt": "Croácia",
+      "name_en": "Croatia",
+      "fcdo_slug": "croatia"
+    },
+    {
+      "slug": "cyprus",
+      "name_pt": "Chipre",
+      "name_en": "Cyprus",
+      "fcdo_slug": "cyprus"
+    },
+    {
+      "slug": "czechia",
+      "name_pt": "Tchéquia",
+      "name_en": "Czechia",
+      "fcdo_slug": "czechia"
+    },
+    {
+      "slug": "denmark",
+      "name_pt": "Dinamarca",
+      "name_en": "Denmark",
+      "fcdo_slug": "denmark"
+    },
+    {
+      "slug": "estonia",
+      "name_pt": "Estônia",
+      "name_en": "Estonia",
+      "fcdo_slug": "estonia"
+    },
+    {
+      "slug": "finland",
+      "name_pt": "Finlândia",
+      "name_en": "Finland",
+      "fcdo_slug": "finland"
+    },
+    {
+      "slug": "france",
+      "name_pt": "França",
+      "name_en": "France",
+      "fcdo_slug": "france"
+    },
+    {
+      "slug": "georgia",
+      "name_pt": "Geórgia",
+      "name_en": "Georgia",
+      "fcdo_slug": "georgia"
+    },
+    {
+      "slug": "germany",
+      "name_pt": "Alemanha",
+      "name_en": "Germany",
+      "fcdo_slug": "germany"
+    },
+    {
+      "slug": "greece",
+      "name_pt": "Grécia",
+      "name_en": "Greece",
+      "fcdo_slug": "greece"
+    },
+    {
+      "slug": "hungary",
+      "name_pt": "Hungria",
+      "name_en": "Hungary",
+      "fcdo_slug": "hungary"
+    },
+    {
+      "slug": "iceland",
+      "name_pt": "Islândia",
+      "name_en": "Iceland",
+      "fcdo_slug": "iceland"
+    },
+    {
+      "slug": "ireland",
+      "name_pt": "Irlanda",
+      "name_en": "Ireland",
+      "fcdo_slug": "ireland"
+    },
+    {
+      "slug": "italy",
+      "name_pt": "Itália",
+      "name_en": "Italy",
+      "fcdo_slug": "italy"
+    },
+    {
+      "slug": "latvia",
+      "name_pt": "Letônia",
+      "name_en": "Latvia",
+      "fcdo_slug": "latvia"
+    },
+    {
+      "slug": "liechtenstein",
+      "name_pt": "Liechtenstein",
+      "name_en": "Liechtenstein",
+      "fcdo_slug": "liechtenstein"
+    },
+    {
+      "slug": "lithuania",
+      "name_pt": "Lituânia",
+      "name_en": "Lithuania",
+      "fcdo_slug": "lithuania"
+    },
+    {
+      "slug": "luxembourg",
+      "name_pt": "Luxemburgo",
+      "name_en": "Luxembourg",
+      "fcdo_slug": "luxembourg"
+    },
+    {
+      "slug": "malta",
+      "name_pt": "Malta",
+      "name_en": "Malta",
+      "fcdo_slug": "malta"
+    },
+    {
+      "slug": "moldova",
+      "name_pt": "Moldávia",
+      "name_en": "Moldova",
+      "fcdo_slug": "moldova"
+    },
+    {
+      "slug": "monaco",
+      "name_pt": "Mônaco",
+      "name_en": "Monaco",
+      "fcdo_slug": "monaco"
+    },
+    {
+      "slug": "montenegro",
+      "name_pt": "Montenegro",
+      "name_en": "Montenegro",
+      "fcdo_slug": "montenegro"
+    },
+    {
+      "slug": "netherlands",
+      "name_pt": "Países Baixos",
+      "name_en": "Netherlands",
+      "fcdo_slug": "netherlands"
+    },
+    {
+      "slug": "north-macedonia",
+      "name_pt": "Macedônia do Norte",
+      "name_en": "North Macedonia",
+      "fcdo_slug": "north-macedonia"
+    },
+    {
+      "slug": "norway",
+      "name_pt": "Noruega",
+      "name_en": "Norway",
+      "fcdo_slug": "norway"
+    },
+    {
+      "slug": "poland",
+      "name_pt": "Polônia",
+      "name_en": "Poland",
+      "fcdo_slug": "poland"
+    },
+    {
+      "slug": "portugal",
+      "name_pt": "Portugal",
+      "name_en": "Portugal",
+      "fcdo_slug": "portugal"
+    },
+    {
+      "slug": "romania",
+      "name_pt": "Romênia",
+      "name_en": "Romania",
+      "fcdo_slug": "romania"
+    },
+    {
+      "slug": "san-marino",
+      "name_pt": "San Marino",
+      "name_en": "San Marino",
+      "fcdo_slug": "san-marino"
+    },
+    {
+      "slug": "serbia",
+      "name_pt": "Sérvia",
+      "name_en": "Serbia",
+      "fcdo_slug": "serbia"
+    },
+    {
+      "slug": "slovakia",
+      "name_pt": "Eslováquia",
+      "name_en": "Slovakia",
+      "fcdo_slug": "slovakia"
+    },
+    {
+      "slug": "slovenia",
+      "name_pt": "Eslovênia",
+      "name_en": "Slovenia",
+      "fcdo_slug": "slovenia"
+    },
+    {
+      "slug": "spain",
+      "name_pt": "Espanha",
+      "name_en": "Spain",
+      "fcdo_slug": "spain"
+    },
+    {
+      "slug": "sweden",
+      "name_pt": "Suécia",
+      "name_en": "Sweden",
+      "fcdo_slug": "sweden"
+    },
+    {
+      "slug": "switzerland",
+      "name_pt": "Suíça",
+      "name_en": "Switzerland",
+      "fcdo_slug": "switzerland"
+    },
+    {
+      "slug": "turkey",
+      "name_pt": "Turquia",
+      "name_en": "Turkey",
+      "fcdo_slug": "turkey"
+    },
+    {
+      "slug": "ukraine",
+      "name_pt": "Ucrânia",
+      "name_en": "Ukraine",
+      "fcdo_slug": "ukraine"
+    },
+    {
+      "slug": "united-kingdom",
+      "name_pt": "Reino Unido",
+      "name_en": "United Kingdom",
+      "fcdo_slug": null
+    },
+    {
+      "slug": "belarus",
+      "name_pt": "Bielorrússia",
+      "name_en": "Belarus",
+      "fcdo_slug": "belarus"
+    },
+    {
+      "slug": "russia",
+      "name_pt": "Rússia",
+      "name_en": "Russia",
+      "fcdo_slug": "russia"
+    },
+    {
+      "slug": "kosovo",
+      "name_pt": "Kosovo",
+      "name_en": "Kosovo",
+      "fcdo_slug": "kosovo"
+    },
+    {
+      "slug": "vatican-city",
+      "name_pt": "Vaticano",
+      "name_en": "Vatican City",
+      "fcdo_slug": null
+    }
+  ],
+  "exceptions": {
+    "united-kingdom": "Panorama baseado no aviso americano específico. O FCDO publica orientações de viagens ao exterior e não possui relatório deste formato para o próprio país.",
+    "vatican-city": "Cobertura britânica compartilhada com Itália: somente menções explícitas ao Vaticano são extraídas, com autoria e URL italianas preservadas. A fonte americana também direciona ao aviso italiano; não importar automaticamente riscos de outras cidades."
+  }
+}

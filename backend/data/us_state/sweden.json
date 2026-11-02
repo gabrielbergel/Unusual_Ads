@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "country": "Sweden",
+  "country_slug": "sweden",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.941317+00:00",
+  "source_dates": {
+    "updated_at": "2026-05-18",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "Sweden - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Sweden - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-05-18",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.swe.html",
+          "text": "Exercise increased caution in Sweden due to terrorism .\nThere is risk of terrorist violence, including terrorist attacks and other activity in Sweden. Visit the U.S. Department of State's country reports on terrorism to learn more.\nTerrorists may attack without warning and target:\n- Tourist locations\n- Transportation hubs (airports)\n- Markets and shopping malls\n- Local government facilities\n- Hotels, clubs, and restaurants\n- Places of worship and religious sites\n- Parks\n- Major sporting and cultural events\n- Educational institutions\n- Other public areas\n- Review our travel guidance for Sweden to learn how to prepare for a safe trip."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in Sweden due to terrorism .\nThere is risk of terrorist violence, including terrorist attacks and other activity in Sweden. Visit the U.S. Department of State's country reports on terrorism to learn more.\nTerrorists may attack without warning and target:\n- Tourist locations\n- Transportation hubs (airports)\n- Markets and shopping malls\n- Local government facilities\n- Hotels, clubs, and restaurants\n- Places of worship and religious sites\n- Parks\n- Major sporting and cultural events\n- Educational institutions\n- Other public areas\n- Review our travel guidance for Sweden to learn how to prepare for a safe trip."
+    }
+  },
+  "errors": []
+}

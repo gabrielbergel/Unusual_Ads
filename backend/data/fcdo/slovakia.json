@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "country_slug": "slovakia",
+  "country": "Slovakia",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
+  "collected_at": "2026-10-27T22:17:22.983512+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-11T00:00:00+00:00",
+    "updated_at": "2026-08-28T14:01:26+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Slovakia",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-11T00:00:00+00:00",
+        "updated_at": "2026-08-28T14:01:26+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "This travel advice has been updated for accuracy with changes made throughout, including border with Ukraine, political demonstrations, skiing and hiking, taxi’s, and extreme weather and natural disasters (‘Safety and security page’).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "addc8e8680868ab918a5ae0d1baa82e0828b884ab8e38584eecc2504a63c2e8c",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:22.670011+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Slovakia",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-11T00:00:00+00:00",
+        "updated_at": "2026-08-28T14:01:26+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Slovakia",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#terrorism-in-slovakia",
+          "text": "Terrorist attacks in Slovakia cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nAn attack on a bar popular with the LGBT+ community in the capital, Bratislava, on 12 October 2022, which resulted in 2 deaths, was classified as a terrorist act. Prior to this attack, there was no recent history of terrorism in Slovakia."
+        },
+        {
+          "heading": "Border with Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#border-with-ukraine",
+          "text": "There is widespread military activity in Ukraine. Border crossings with Ukraine may be affected by security measures, temporary restrictions or delays at short notice. If travelling near the Slovakia-Ukraine border, check local information before departure, follow instructions from Slovak police and border authorities. FCDO advises against travel to Ukraine. See warnings against travel in Ukraine travel advice ."
+        },
+        {
+          "heading": "Political demonstrations",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#political-demonstrations",
+          "text": "Political demonstrations can take place in Bratislava and other cities, sometimes at short notice. Recent demonstrations have generally been peaceful, but large gatherings may disrupt transport and public areas. Stay away from demonstrations, monitor local media, and follow the advice of local authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#protecting-your-belongings",
+          "text": "There is a risk of petty crime, especially in Bratislava. Take precautions against pickpockets and bag snatchers and do not leave your possessions unattended. Pickpockets operate around the main tourist areas, particularly the Christmas markets and in bars, and have targeted foreign nationals.\nDo not leave your passport as a deposit for services such as car rental. Keep sight of your bank card when making payments."
+        },
+        {
+          "heading": "Drink spiking and scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#drink-spiking-and-scams",
+          "text": "There is a risk of drink spiking and theft in clubs around the Bratislava Old Town pedestrian area. People have sometimes been charged extortionate prices for drinks, so check prices before ordering."
+        },
+        {
+          "heading": "Vehicle crime",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#vehicle-crime",
+          "text": "Criminals sometimes target foreign-registered vehicles. They may puncture your tyres at a petrol station and then pretend to help or fake a breakdown. If you stop to help, they may rob you or steal your car.\nAt night, only stop your car in a well-lit public area such as a service station. Make sure you lock your car and be extremely wary of anyone offering help.\nDo not leave luggage in view in your car."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#personal-id",
+          "text": "You must always carry your passport with you as ID. You can get a fine of up to 1,600 euros for not showing ID if the Slovak police ask for it."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Slovakia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Alcohol laws",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#alcohol-laws",
+          "text": "Bratislava has become a popular destination for stag parties. Tourists have been fined or imprisoned for being a public nuisance. Unruly or rowdy behaviour is illegal could attract police attention, particularly between 10pm and 6am. In Bratislava Old Town, it is illegal to drink alcohol in the street. If you drink alcohol (for example, bought in a supermarket) in this or other public areas, you could get a fine of 33 euros."
+        },
+        {
+          "heading": "Using cameras in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#using-cameras-in-secure-areas",
+          "text": "Taking photos of any location that could be seen as a military establishment or security related may result in problems with the authorities."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual relationships are legal in Slovakia, but Slovak law does not recognise same-sex marriages and civil partnerships. Same-sex couples showing affection in public may receive unwanted attention.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Swimming and watersports",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#swimming-and-watersports",
+          "text": "Observe local rules and regulations on publicly accessible lakes, rivers and other water sources. Jumping into unknown waters can result in serious injury, including paralysis or death.\nSee water safety on holiday from the Royal Life Saving Society."
+        },
+        {
+          "heading": "Skiing and hiking",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#skiing-and-hiking",
+          "text": "If you’re planning a winter sports holiday in Slovakia, see Preparing for winter sports abroad .\nIf you need help from the Slovak Mountain Rescue Service ( HZS ) , you will have to meet costs of up to 1,000 euros. Make sure your insurance includes rescue costs. Anyone ignoring or violating HZS rules or instructions will get a fine of up to 3,320 euros.\nBrown bears are present in many mountain and forested areas, particularly in central and northern Slovakia, including parts of the Tatras, Low Tatras and Poľana areas. Bear sightings and occasional attacks have been reported. If hiking, stay on marked trails, avoid dense vegetation where visibility is poor, make noise in forested areas, keep dogs under close control, do not approach or feed wildlife, and check local warnings before setting out.\nFor advice on minimising risks, see the Slovak Wildlife Society website."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Slovakia, see information on driving abroad and check the rules of the road in the RAC’s Slovakia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Slovakia for up to 6 months. If you still have a paper driving licence, you may need to update it to a photocard licence or get the 1968 version of the international driving permit ( IDP ) as well.\nIf you stay longer than 6 months, you must exchange your licence for a Slovak one .\nIf you are visiting Slovakia, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP .\nDrink-driving is a serious offence in Slovakia. If you are tested and found to have any alcohol in your system, you may get a fine of up to 1,300 euros, have your licence confiscated and face possible imprisonment."
+        },
+        {
+          "heading": "Road conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#road-conditions",
+          "text": "Many main roads have only a single carriageway in each direction making overtaking difficult. Beware of oncoming cars overtaking on your side of the road. Road markings are difficult to see in poor weather and can be faded. In winter, you must equip your car for severe driving conditions."
+        },
+        {
+          "heading": "Tolls",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#tolls",
+          "text": "If you use Slovak motorways (‘Dialnica’), you must display a motorway vignette (sticker) on the inside of your windscreen as you enter Slovakia. If you do not, you could get a heavy fine. You can get a motorway vignette at all major border crossings into Slovakia and at larger petrol stations. More information and a road network map is available from the toll system operator ."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#taxis",
+          "text": "In Bratislava Old Town and in nightlife areas, check prices before ordering, keep your drink in sight, use licensed taxis or reputable ride-hailing services. If you feel threatened, leave the area and contact police. See information on local taxi use ."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/slovakia/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards .\nSlovakia can experience extreme weather, including heatwaves, storms, heavy rain, flash flooding, winter snow and mountain weather that changes quickly.\nCheck local forecasts and weather warnings in Slovakia and follow the instructions of local authorities."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Slovakia\nTerrorist attacks in Slovakia cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nAn attack on a bar popular with the LGBT+ community in the capital, Bratislava, on 12 October 2022, which resulted in 2 deaths, was classified as a terrorist act. Prior to this attack, there was no recent history of terrorism in Slovakia.\nBorder with Ukraine\nThere is widespread military activity in Ukraine. Border crossings with Ukraine may be affected by security measures, temporary restrictions or delays at short notice. If travelling near the Slovakia-Ukraine border, check local information before departure, follow instructions from Slovak police and border authorities. FCDO advises against travel to Ukraine. See warnings against travel in Ukraine travel advice .\nPolitical demonstrations\nPolitical demonstrations can take place in Bratislava and other cities, sometimes at short notice. Recent demonstrations have generally been peaceful, but large gatherings may disrupt transport and public areas. Stay away from demonstrations, monitor local media, and follow the advice of local authorities.\nCrime\nProtecting your belongings\nThere is a risk of petty crime, especially in Bratislava. Take precautions against pickpockets and bag snatchers and do not leave your possessions unattended. Pickpockets operate around the main tourist areas, particularly the Christmas markets and in bars, and have targeted foreign nationals.\nDo not leave your passport as a deposit for services such as car rental. Keep sight of your bank card when making payments.\nDrink spiking and scams\nThere is a risk of drink spiking and theft in clubs around the Bratislava Old Town pedestrian area. People have sometimes been charged extortionate prices for drinks, so check prices before ordering.\nVehicle crime\nCriminals sometimes target foreign-registered vehicles. They may puncture your tyres at a petrol station and then pretend to help or fake a breakdown. If you stop to help, they may rob you or steal your car.\nAt night, only stop your car in a well-lit public area such as a service station. Make sure you lock your car and be extremely wary of anyone offering help.\nDo not leave luggage in view in your car.\nLaws and cultural differences\nPersonal ID\nYou must always carry your passport with you as ID. You can get a fine of up to 1,600 euros for not showing ID if the Slovak police ask for it.\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Slovakia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nAlcohol laws\nBratislava has become a popular destination for stag parties. Tourists have been fined or imprisoned for being a public nuisance. Unruly or rowdy behaviour is illegal could attract police attention, particularly between 10pm and 6am. In Bratislava Old Town, it is illegal to drink alcohol in the street. If you drink alcohol (for example, bought in a supermarket) in this or other public areas, you could get a fine of 33 euros.\nUsing cameras in secure areas\nTaking photos of any location that could be seen as a military establishment or security related may result in problems with the authorities.\nLGBT+ travellers\nSame-sex sexual relationships are legal in Slovakia, but Slovak law does not recognise same-sex marriages and civil partnerships. Same-sex couples showing affection in public may receive unwanted attention.\nRead more advice for LGBT+ travellers .\nOutdoor activities and adventure tourism\nSwimming and watersports\nObserve local rules and regulations on publicly accessible lakes, rivers and other water sources. Jumping into unknown waters can result in serious injury, including paralysis or death.\nSee water safety on holiday from the Royal Life Saving Society.\nSkiing and hiking\nIf you’re planning a winter sports holiday in Slovakia, see Preparing for winter sports abroad .\nIf you need help from the Slovak Mountain Rescue Service ( HZS ) , you will have to meet costs of up to 1,000 euros. Make sure your insurance includes rescue costs. Anyone ignoring or violating HZS rules or instructions will get a fine of up to 3,320 euros.\nBrown bears are present in many mountain and forested areas, particularly in central and northern Slovakia, including parts of the Tatras, Low Tatras and Poľana areas. Bear sightings and occasional attacks have been reported. If hiking, stay on marked trails, avoid dense vegetation where visibility is poor, make noise in forested areas, keep dogs under close control, do not approach or feed wildlife, and check local warnings before setting out.\nFor advice on minimising risks, see the Slovak Wildlife Society website.\nTransport risks\nRoad travel\nIf you are planning to drive in Slovakia, see information on driving abroad and check the rules of the road in the RAC’s Slovakia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Slovakia for up to 6 months. If you still have a paper driving licence, you may need to update it to a photocard licence or get the 1968 version of the international driving permit ( IDP ) as well.\nIf you stay longer than 6 months, you must exchange your licence for a Slovak one .\nIf you are visiting Slovakia, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP .\nDrink-driving is a serious offence in Slovakia. If you are tested and found to have any alcohol in your system, you may get a fine of up to 1,300 euros, have your licence confiscated and face possible imprisonment.\nRoad conditions\nMany main roads have only a single carriageway in each direction making overtaking difficult. Beware of oncoming cars overtaking on your side of the road. Road markings are difficult to see in poor weather and can be faded. In winter, you must equip your car for severe driving conditions.\nTolls\nIf you use Slovak motorways (‘Dialnica’), you must display a motorway vignette (sticker) on the inside of your windscreen as you enter Slovakia. If you do not, you could get a heavy fine. You can get a motorway vignette at all major border crossings into Slovakia and at larger petrol stations. More information and a road network map is available from the toll system operator .\nTaxis\nIn Bratislava Old Town and in nightlife areas, check prices before ordering, keep your drink in sight, use licensed taxis or reputable ride-hailing services. If you feel threatened, leave the area and contact police. See information on local taxi use .\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nSlovakia can experience extreme weather, including heatwaves, storms, heavy rain, flash flooding, winter snow and mountain weather that changes quickly.\nCheck local forecasts and weather warnings in Slovakia and follow the instructions of local authorities.",
+      "text_sha256": "1a0b3316ad3e921f6ece506663640ad96bd51213d0bfd9dcb21a181d7c221799",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:17:22.983494+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

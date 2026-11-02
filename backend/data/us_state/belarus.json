@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "country": "Belarus",
+  "country_slug": "belarus",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.942379+00:00",
+  "source_dates": {
+    "updated_at": "2025-12-29",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 4,
+  "official_warnings": [
+    {
+      "text": "Belarus - Level 4: Do Not Travel",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Belarus - Level 4: Do Not Travel",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2025-12-29",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+          "text": "Do not travel to Belarus for any reason due to unrest and other risks .\nThe U.S. government has extremely limited ability to help detained U.S. citizens. You may not receive consular access. You could also face arbitrary detention with no contact with the outside world.\nOrdered departure On February 28, 2022, the U.S. Department of State ordered the departure of U.S. government employees. It also suspended operations at U.S. Embassy Minsk.\nThere are no consular services, routine or emergency, until further notice. The U.S. government has severely limited ability to assist U.S. citizens in Belarus. U.S. citizens in Belarus who require consular services should leave the country immediately. Please contact a U.S. embassy or consulate in another country."
+        },
+        {
+          "heading": "Dual citizenship Belarus does not recognize dual nationality. Belarus will not recognize your U.S. citizenship if you are a dual U.S.-Belarusian citizen or have a claim to Belarusian citizenship.",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+          "text": "- Belarus repeatedly has blocked U.S. consular officers from visiting detained dual U.S.-Belarusian citizens.\n- The Belarusian government has prevented dual U.S.-Belarusian citizens from departing the country. In some cases, it has forced dual citizens into mandatory military service."
+        },
+        {
+          "heading": "Demonstrations In Belarus, freedom of expression, association, and peaceful assembly are not protected rights.",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html",
+          "text": "- U.S. citizens should avoid demonstrations.\n- Belarusian authorities have used excessive force to disperse demonstrators, including people peacefully demonstrating. Bystanders, including foreign nationals, face the possibility of arbitrary arrest or detention.\n- U.S. citizens near demonstrations have been arrested. Some have been victims of harassment or mistreatment by Belarusian officials.\n- Belarusian officials unevenly enforce laws and regulations. Belarusian authorities have targeted people linked to independent and foreign media.\n- Belarusian authorities have detained tens of thousands of people, including many imprisoned for political activities that may not be considered crimes in the United States. This includes U.S. citizens tied to opposition parties or political protests, even if they happened outside Belarus.\nDetention conditions Belarusian detention facilities are extremely poor. There are credible reports that authorities mistreat and abuse prisoners while in custody.\n- The Belarusian authorities have denied prisoners access to their embassy and lawyers. They have restricted communication with family outside prison.\nElectronic devices Reconsider bringing electronic devices into Belarus.\nU.S. citizens should assume all electronic communications and devices in Belarus are monitored.\n- Belarusian security services have arrested U.S. citizens and other foreign nationals based on information found on electronic devices. This includes data created, sent, or stored while in another country.\nAir travel There are few commercial air travel options available to and from Belarus.\n- Flights could be unavailable on short notice. The availability of other transportation options could change at any time.\n- Those wishing to leave Belarus should make their own travel plans. The U.S. government cannot help U.S. citizens trying to leave.\n- Border crossings with neighboring states sometimes close with little notice. U.S. citizens should regularly reevaluate departure plans in the event of an emergency.\nOn May 23, 2021, Belarusian authorities made a commercial plane land improperly. They did this to arrest an opposition journalist on board. EU airlines now avoid Belarusian airspace.\nOn February 24, 2022, the Federal Aviation Administration (FAA) issued an ongoing Advisory Notice to Airmen (NOTAM). It bans U.S. air carriers and commercial operators, U.S. pilots, and U.S. registered aircraft from operating in the Minsk Flight Information Region (UMMV). This is due to safety-of-flight risks from ongoing hostilities in Belarus.\nThe Federal Aviation Administration’s Prohibitions, Restrictions and Notices includes more information ."
+        }
+      ],
+      "text": "Travel Advisory\nDo not travel to Belarus for any reason due to unrest and other risks .\nThe U.S. government has extremely limited ability to help detained U.S. citizens. You may not receive consular access. You could also face arbitrary detention with no contact with the outside world.\nOrdered departure On February 28, 2022, the U.S. Department of State ordered the departure of U.S. government employees. It also suspended operations at U.S. Embassy Minsk.\nThere are no consular services, routine or emergency, until further notice. The U.S. government has severely limited ability to assist U.S. citizens in Belarus. U.S. citizens in Belarus who require consular services should leave the country immediately. Please contact a U.S. embassy or consulate in another country.\nDual citizenship Belarus does not recognize dual nationality. Belarus will not recognize your U.S. citizenship if you are a dual U.S.-Belarusian citizen or have a claim to Belarusian citizenship.\n- Belarus repeatedly has blocked U.S. consular officers from visiting detained dual U.S.-Belarusian citizens.\n- The Belarusian government has prevented dual U.S.-Belarusian citizens from departing the country. In some cases, it has forced dual citizens into mandatory military service.\nDemonstrations In Belarus, freedom of expression, association, and peaceful assembly are not protected rights.\n- U.S. citizens should avoid demonstrations.\n- Belarusian authorities have used excessive force to disperse demonstrators, including people peacefully demonstrating. Bystanders, including foreign nationals, face the possibility of arbitrary arrest or detention.\n- U.S. citizens near demonstrations have been arrested. Some have been victims of harassment or mistreatment by Belarusian officials.\n- Belarusian officials unevenly enforce laws and regulations. Belarusian authorities have targeted people linked to independent and foreign media.\n- Belarusian authorities have detained tens of thousands of people, including many imprisoned for political activities that may not be considered crimes in the United States. This includes U.S. citizens tied to opposition parties or political protests, even if they happened outside Belarus.\nDetention conditions Belarusian detention facilities are extremely poor. There are credible reports that authorities mistreat and abuse prisoners while in custody.\n- The Belarusian authorities have denied prisoners access to their embassy and lawyers. They have restricted communication with family outside prison.\nElectronic devices Reconsider bringing electronic devices into Belarus.\nU.S. citizens should assume all electronic communications and devices in Belarus are monitored.\n- Belarusian security services have arrested U.S. citizens and other foreign nationals based on information found on electronic devices. This includes data created, sent, or stored while in another country.\nAir travel There are few commercial air travel options available to and from Belarus.\n- Flights could be unavailable on short notice. The availability of other transportation options could change at any time.\n- Those wishing to leave Belarus should make their own travel plans. The U.S. government cannot help U.S. citizens trying to leave.\n- Border crossings with neighboring states sometimes close with little notice. U.S. citizens should regularly reevaluate departure plans in the event of an emergency.\nOn May 23, 2021, Belarusian authorities made a commercial plane land improperly. They did this to arrest an opposition journalist on board. EU airlines now avoid Belarusian airspace.\nOn February 24, 2022, the Federal Aviation Administration (FAA) issued an ongoing Advisory Notice to Airmen (NOTAM). It bans U.S. air carriers and commercial operators, U.S. pilots, and U.S. registered aircraft from operating in the Minsk Flight Information Region (UMMV). This is due to safety-of-flight risks from ongoing hostilities in Belarus.\nThe Federal Aviation Administration’s Prohibitions, Restrictions and Notices includes more information ."
+    }
+  },
+  "errors": []
+}

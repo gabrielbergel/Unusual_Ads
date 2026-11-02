@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "country": "Colombia",
+  "country_slug": "colombia",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-11T17:16:16.132602+00:00",
+  "source_dates": {
+    "updated_at": "2026-03-31",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 3,
+  "official_warnings": [
+    {
+      "text": "Colombia - Level 3: Reconsider Travel",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Colombia - Level 3: Reconsider Travel",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-03-31",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
+          "text": "Reconsider travel to Colombia due to crime, terrorism, civil unrest, kidnapping, and natural disasters. Some areas have an increased risk. Read the entire Travel Advisory.\nViolent crime is common in many areas of Colombia, including murder, assault, and robbery. Other crimes, such as drugging, extortion, kidnapping, and armed break-ins—including at hotels and other places tourists stay—also occur frequently in some regions.\nStreet crime occurs throughout Colombia and can quickly become violent. If you are targeted by criminals, do not resist. Police procedures and investigations in Colombia differ from those in the United States, and crimes against tourists are not always prosecuted. This can be a source of frustration for victims.\nTerrorism\nThere is risk of terrorist violence, including terrorist attacks and other activity, in Colombia. Visit the U.S. Department of State’s Country Reports on Terrorism to learn more.\nTerrorists in Colombia may attack with little or no warning and target:\n- U.S. government facilities\n- Local government facilities\n- Tourist areas and attractions\n- Transportation centers\n- Shopping malls and markets\n- Military and police facilities\n- Hotels\n- Clubs\n- Restaurants\n- Airports\nPolice, military personnel, and their facilities are often targeted, including in large cities. In the past, attacks have included car bombs, grenades, explosive devices placed in buildings or on main roads, and the use of drones.\nIllegal armed groups, including narcotrafficking groups and terrorist organizations, have increased in number and expanded into more regions of Colombia. In remote areas where these groups are fighting with the government, they use improvised explosive devices (IEDs) and landmines against rivals and government forces. These explosives may be hidden in vehicles, attached to drones, or buried in the ground. Truck bombs have also been used to attack police and military installations. Civilians could be unintentionally harmed by IED attacks aimed at rival groups and government targets.\nDemonstrations\n- Political demonstrations are common throughout Colombia and can:\n- Shut down roads and highways without notice or estimated reopening timelines.\n- Lead to road closures that reduce access to public transportation.\n- Interrupt travel within and between cities.\n- Become violent and result in deaths and injuries.\nDue to the risks, U.S. government employees working in Colombia are prohibited from :\n- Going to Colombia’s land borders with neighboring countries without special authorization.\n- Using motorcycles.\n- Hailing taxis from the street or using any form of public transportation.\nNatural Disasters\nColombia has many volcanoes that can become active, and earthquakes are common throughout the country. After seismic events, tsunami warnings may be issued for coastal areas. For current alerts and more information, consult the Servicio Geologico Colombiano .\nLandslides are also a risk due to Colombia’s mountainous terrain and informal settlements in mountain cities such as Bogota and Medellin."
+        },
+        {
+          "heading": "Do Not Travel to:",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.col.html",
+          "text": "Arauca, Cauca (excluding Popayán), Valle del Cauca (excluding Cali) and Norte de Santander departments due to crime and terrorism .\nWithin 10km/5mi of the Colombia-Venezuela border region due to crime, kidnapping, conflict between armed groups, and the risk of detention ."
+        }
+      ],
+      "text": "Travel Advisory\nReconsider travel to Colombia due to crime, terrorism, civil unrest, kidnapping, and natural disasters. Some areas have an increased risk. Read the entire Travel Advisory.\nViolent crime is common in many areas of Colombia, including murder, assault, and robbery. Other crimes, such as drugging, extortion, kidnapping, and armed break-ins—including at hotels and other places tourists stay—also occur frequently in some regions.\nStreet crime occurs throughout Colombia and can quickly become violent. If you are targeted by criminals, do not resist. Police procedures and investigations in Colombia differ from those in the United States, and crimes against tourists are not always prosecuted. This can be a source of frustration for victims.\nTerrorism\nThere is risk of terrorist violence, including terrorist attacks and other activity, in Colombia. Visit the U.S. Department of State’s Country Reports on Terrorism to learn more.\nTerrorists in Colombia may attack with little or no warning and target:\n- U.S. government facilities\n- Local government facilities\n- Tourist areas and attractions\n- Transportation centers\n- Shopping malls and markets\n- Military and police facilities\n- Hotels\n- Clubs\n- Restaurants\n- Airports\nPolice, military personnel, and their facilities are often targeted, including in large cities. In the past, attacks have included car bombs, grenades, explosive devices placed in buildings or on main roads, and the use of drones.\nIllegal armed groups, including narcotrafficking groups and terrorist organizations, have increased in number and expanded into more regions of Colombia. In remote areas where these groups are fighting with the government, they use improvised explosive devices (IEDs) and landmines against rivals and government forces. These explosives may be hidden in vehicles, attached to drones, or buried in the ground. Truck bombs have also been used to attack police and military installations. Civilians could be unintentionally harmed by IED attacks aimed at rival groups and government targets.\nDemonstrations\n- Political demonstrations are common throughout Colombia and can:\n- Shut down roads and highways without notice or estimated reopening timelines.\n- Lead to road closures that reduce access to public transportation.\n- Interrupt travel within and between cities.\n- Become violent and result in deaths and injuries.\nDue to the risks, U.S. government employees working in Colombia are prohibited from :\n- Going to Colombia’s land borders with neighboring countries without special authorization.\n- Using motorcycles.\n- Hailing taxis from the street or using any form of public transportation.\nNatural Disasters\nColombia has many volcanoes that can become active, and earthquakes are common throughout the country. After seismic events, tsunami warnings may be issued for coastal areas. For current alerts and more information, consult the Servicio Geologico Colombiano .\nLandslides are also a risk due to Colombia’s mountainous terrain and informal settlements in mountain cities such as Bogota and Medellin.\nDo Not Travel to:\nArauca, Cauca (excluding Popayán), Valle del Cauca (excluding Cali) and Norte de Santander departments due to crime and terrorism .\nWithin 10km/5mi of the Colombia-Venezuela border region due to crime, kidnapping, conflict between armed groups, and the risk of detention ."
+    }
+  },
+  "errors": []
+}

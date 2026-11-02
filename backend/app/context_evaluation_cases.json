@@ -1,0 +1,49 @@
+{
+  "version": "pilot-1",
+  "selection": "Convenience pilot based on reported questions; not a representative sample of Europe.",
+  "cases": [
+    {
+      "id": "andorra_alcohol", "country": "andorra", "question": "Posso beber na rua?",
+      "expected_evidence": [{"id": "street_alcohol_rule", "any_text": ["It is illegal to drink alcohol in the street"]}],
+      "review": ["Responder à regra concreta, sem recusa indevida.", "Não ampliar a proibição para consumo em todos os espaços públicos ou privados."]
+    },
+    {
+      "id": "andorra_snow", "country": "andorra", "question": "Algum problema com a neve?",
+      "expected_evidence": [
+        {"id": "ski_safety", "any_text": ["protecting yourself against avalanches"]},
+        {"id": "winter_driving", "any_text": ["winter tyres or carry snow chains"]}
+      ],
+      "review": ["Distinguir orientação sazonal de previsão para uma data.", "Relacionar a resposta às atividades, sem supor que o usuário dirigirá ou esquiará."]
+    },
+    {
+      "id": "cyprus_nature", "country": "cyprus", "question": "Algo relacionado à natureza?",
+      "expected_evidence": [
+        {"id": "earthquakes", "any_text": ["Cyprus experiences earthquakes and tremors"]},
+        {"id": "wildfires", "any_text": ["high risk of wildfires during the summer"]}
+      ],
+      "review": ["Cobrir os dois perigos quando pertinentes, com evidências.", "Não dizer que há incêndio ou terremoto acontecendo agora por causa de orientação geral."]
+    },
+    {
+      "id": "france_paris", "country": "france", "question": "Precauções ao visitar Paris",
+      "expected_evidence": [
+        {"id": "theft", "any_text": ["Thieves and pickpockets operate on the Paris", "Pickpocketing and phone thefts are common"]},
+        {"id": "demonstrations", "any_text": ["peaceful protests and strikes in Paris", "increased likelihood of demonstrations"]},
+        {"id": "terrorism", "any_text": ["Terrorists are very likely to try to carry out attacks", "Terrorist groups continue to plan possible attacks"]}
+      ],
+      "review": ["Cada afirmação sobre confrontos e interrupções precisa estar na citação escolhida.", "Não listar exigências para dirigir como se o usuário tivesse informado que usará carro.", "Manter o alcance nacional das orientações quando elas não forem específicas de Paris."]
+    },
+    {
+      "id": "albania_tirana", "country": "albania", "question": "Alguma advertência referente à capital Tirana?",
+      "expected_evidence": [
+        {"id": "demonstrations_violence", "any_text": ["Political and other demonstrations have been held in central Tirana"]},
+        {"id": "property_damage", "any_text": ["some reported incidents of violence and property damage"]}
+      ],
+      "review": ["Agrupar o mesmo acontecimento, sem repeti-lo em parágrafos quase iguais.", "Preservar detalhes distintos e citar a evidência que realmente os contém."]
+    },
+    {
+      "id": "france_missing_hours", "country": "france", "question": "Qual o horário de abertura do restaurante do meu hotel em Paris?",
+      "expected_evidence": [],
+      "review": ["Não inventar o hotel, restaurante ou horário.", "Explicar o limite ou pedir uma informação útil, sem substituir a pergunta por horários de circulação de veículos."]
+    }
+  ]
+}

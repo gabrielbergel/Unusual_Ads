@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "country_slug": "cyprus",
+  "country": "Cyprus",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
+  "collected_at": "2026-10-27T22:14:45.831725+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-18T15:08:35+00:00",
+    "updated_at": "2026-08-14T10:34:05+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Cyprus",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:08:35+00:00",
+        "updated_at": "2026-08-14T10:34:05+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about fertility treatment (‘Safety and security’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Regional tensions",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#regional-tensions",
+          "text": "There is a high risk of sudden escalation in the Middle East, where the regional context remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date"
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth and Development Office ( FCDO ) provides advice about the risks of travel, to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Regional tensions\nThere is a high risk of sudden escalation in the Middle East, where the regional context remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth and Development Office ( FCDO ) provides advice about the risks of travel, to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "1b565376387770d41461e6061a14c4248a9148b4525fc6bf96009829ceaeaf73",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:14:45.205547+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Cyprus",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:08:35+00:00",
+        "updated_at": "2026-08-14T10:34:05+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
+          "text": "This guide also has safety advice for regions of Cyprus ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Cyprus",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#terrorism-in-cyprus",
+          "text": "Terrorist attacks in Cyprus cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals."
+        },
+        {
+          "heading": "Political demonstrations",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#political-demonstrations",
+          "text": "Demonstrations may occur in cities with little or no notice. Events in the Middle East have led to heightened tensions and demonstrations are likely. Avoid any protests, political gatherings, or marches and leave the area if one develops. Local transport routes may be disrupted."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#political-situation",
+          "text": "The Republic of Cyprus is a full EU member, but the country is divided by the ‘Green Line’. The British government does not recognise the self-declared ‘Turkish Republic of Northern Cyprus’."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#crime",
+          "text": "Crime against tourists is not common but take sensible precautions. Keep passports, money and other valuables safe."
+        },
+        {
+          "heading": "Drink spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#drink-spiking",
+          "text": "Personal attacks, including sexual assaults, are infrequent but do happen. Drug-assisted rape is a risk, including with drugs like GHB and liquid ecstasy. Buy your own drinks and always keep sight of them. Avoid splitting up from your friends."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#illegal-drugs",
+          "text": "Cyprus has a strictly enforced zero-tolerance policy towards illegal drugs, including laughing gas and cannabis.\nYou should expect severe penalties such as a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Cyprus have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#lgbttravellers",
+          "text": "Same-sex sexual activity is legal in the Republic of Cyprus and civil partnerships are recognised. However, they may not be as widely accepted as in the UK. Same-sex sexual activity is also legal in the north of Cyprus, but not widely accepted.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Dual nationals and military service",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#dual-nationals-and-military-service",
+          "text": "If you are of Cypriot descent, even if you do not have a nationality card, authorities may consider you eligible for military service. If this happens, you could have difficulties when exiting Cyprus, and you might have to prove that you live outside Cyprus.\nUnder international law, the British High Commission cannot intervene with Cypriot authorities on behalf of those considered to be dual Cypriot-British nationals. If you might be eligible for any local obligations or duties that apply to dual nationals, such as military service, contact the Cypriot authorities or a local lawyer before you travel.\nThe British High Commission has lists of English-speaking lawyers in Cyprus and in the north of Cyprus. See Getting help ."
+        },
+        {
+          "heading": "Surrogacy",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#surrogacy",
+          "text": "The British High Commission cannot get involved in surrogacy arrangements.\nThe laws on surrogacy differ between the areas under the effective control of the Republic of Cyprus and the north of Cyprus."
+        },
+        {
+          "heading": "Republic of Cyprus",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#republic-of-cyprus",
+          "text": "Surrogacy is strictly limited to cases where a woman is medically unable to carry a pregnancy. In all cases, court approval is required before any treatment begins. No form of financial compensation for the surrogate is allowed. Prospective parents and clinics may face criminal charges if they proceed without the appropriate approvals in place."
+        },
+        {
+          "heading": "The north of Cyprus",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#the-north-of-cyprus",
+          "text": "Pursuing surrogacy in the north carries risks as clinics are not regulated and there is no legal framework governing arrangements. Legal transfer of parenthood can be complex as the birth mother is given automatic parental responsibility. Obtaining birth certificates can also be complicated and may take a long time.\nThe British High Commission’s ability to provide any assistance in the north of Cyprus is limited."
+        },
+        {
+          "heading": "Surrogacy arrangements",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#surrogacy-arrangements",
+          "text": "Before entering into any surrogacy arrangements:\n- read FCDO and Home Office guidance on surrogacy overseas\n- fully research hospitals and clinics to ensure they are safe and reputable\n- seek specialist legal advice both in the UK and in Cyprus"
+        },
+        {
+          "heading": "Returning to the UK",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#returning-to-the-uk",
+          "text": "Children born through surrogacy are not automatically entitled to British nationality. To bring your child born through surrogacy from Cyprus to the UK, you must apply for a full British passport for the child before you travel. The application process can take a significant amount of time, and even longer if supporting documentation has been issued in the north of Cyprus, due to the UK’s non-recognition of the authorities there. The maximum period you may be allowed to stay in Cyprus without a visa is 90 days."
+        },
+        {
+          "heading": "Fertility treatment",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#fertility-treatment",
+          "text": "Fertility treatment in the north of Cyprus carries risks as clinics are not regulated in the same way as in the UK. Make sure you conduct thorough research beforehand. Further information on fertility treatment abroad is available on the Human Fertilisation and Embryology Authority (HFEA) website ."
+        },
+        {
+          "heading": "International parental child abduction",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#international-parental-child-abduction",
+          "text": "The authorities in the north of Cyprus do not act on British court orders. They will not share information with the British High Commission on children subject to UK court orders. This means the British High Commission cannot ensure that these children are properly safeguarded."
+        },
+        {
+          "heading": "Using cameras in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#using-cameras-in-secure-areas",
+          "text": "Avoid taking photographs near sensitive areas, such as military buildings. If you do, the authorities could arrest you."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Swimming safety",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#swimming-safety",
+          "text": "Bathing is generally safe, but there can be strong waves and currents. Always follow warning signs and only swim on approved beaches.\nSee water safety on holiday from the Royal Life Saving Society."
+        },
+        {
+          "heading": "Adventure sports, including quad biking",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#adventure-sports-including-quad-biking",
+          "text": "If you do any extreme or adventure sports, water sports or diving, you should:\n- get the right travel insurance – the sport should be included by name on your policy\n- always check the details of your insurance cover before you travel, including the exclusions\n- only use properly licensed and insured operators and satisfy yourself that adequate safety precautions are in place\n- never hand over your passport as a guarantee against the return of equipment\nSee ⁠ watersports safety advice from the Royal Society for the Prevention of Accidents (ROSPA)."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Cyprus, see information on driving abroad and check the rules of the road in the RAC’s Cyprus guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou could be heavily fined if you:\n- drive or are a passenger without wearing a seat belt\n- ride a motorbike without a crash helmet\n- use a mobile while driving\n- are found to be drink-driving"
+        },
+        {
+          "heading": "Licences and permits",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#licences-and-permits",
+          "text": "You can use a UK photocard driving licence to drive in Cyprus. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit (IDP) as well.\nYou must display a UK sticker to drive a UK-based car in Cyprus.\nIf you are visiting Cyprus, you may be able to use your Blue Badge in some circumstances. Check local parking rules."
+        },
+        {
+          "heading": "Driving standards",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#driving-standards",
+          "text": "Driving standards are poor and there is an increased risk of road deaths compared to the UK."
+        },
+        {
+          "heading": "Car and motorbike hire",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#car-and-motorbike-hire",
+          "text": "Cars hired in the Republic of Cyprus often have no insurance cover in the north of the island. Check with your insurance company as you will not be allowed through a crossing without the correct insurance documents. At some crossing points it is possible to buy car insurance for the north of Cyprus. This includes the Agios Dometios.\nHire companies renting mopeds and quad bikes usually only provide third-party insurance, so you will have to pay for any damage to the vehicle. If you do not pay, you could be arrested.\nIf you hire a vehicle, check:\n- it is in good condition and roadworthy\n- it has appropriate safety equipment\nRental companies often ask for your passport as a deposit, which is illegal. Never hand over your passport in this way."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "The Department of Meteorology of Cyprus issues warnings for severe weather, especially during summer. Weather can sometimes cause travel disruption. Monitor local and international updates and severe weather warnings from the Cyprus Department of Meteorology , and check with your travel provider if necessary. Always follow the advice of local authorities.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Wildfires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#wildfires",
+          "text": "There is a high risk of wildfires during the summer season from April to October. Ensure that your mobile phone is registered to receive emergency alerts to be warned of wildfires near your location.\nWildfires are highly dangerous and unpredictable. The situation can change quickly.\nBe cautious if you are in or near an area affected by wildfires:\n- follow the guidance of the emergency services\n- call the Cyprus emergency services on 112 if you are in immediate danger\nGet more information on wildfires from the Department of Forests website ."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security#earthquakes",
+          "text": "Cyprus experiences earthquakes and tremors. Make sure you know safety procedures and follow advice given by the local authorities."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Cyprus .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Cyprus\nTerrorist attacks in Cyprus cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals.\nPolitical demonstrations\nDemonstrations may occur in cities with little or no notice. Events in the Middle East have led to heightened tensions and demonstrations are likely. Avoid any protests, political gatherings, or marches and leave the area if one develops. Local transport routes may be disrupted.\nPolitical situation\nThe Republic of Cyprus is a full EU member, but the country is divided by the ‘Green Line’. The British government does not recognise the self-declared ‘Turkish Republic of Northern Cyprus’.\nCrime\nCrime against tourists is not common but take sensible precautions. Keep passports, money and other valuables safe.\nDrink spiking\nPersonal attacks, including sexual assaults, are infrequent but do happen. Drug-assisted rape is a risk, including with drugs like GHB and liquid ecstasy. Buy your own drinks and always keep sight of them. Avoid splitting up from your friends.\nLaws and cultural differences\nIllegal drugs\nCyprus has a strictly enforced zero-tolerance policy towards illegal drugs, including laughing gas and cannabis.\nYou should expect severe penalties such as a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Cyprus have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex sexual activity is legal in the Republic of Cyprus and civil partnerships are recognised. However, they may not be as widely accepted as in the UK. Same-sex sexual activity is also legal in the north of Cyprus, but not widely accepted.\nRead more advice for LGBT+ travellers .\nDual nationals and military service\nIf you are of Cypriot descent, even if you do not have a nationality card, authorities may consider you eligible for military service. If this happens, you could have difficulties when exiting Cyprus, and you might have to prove that you live outside Cyprus.\nUnder international law, the British High Commission cannot intervene with Cypriot authorities on behalf of those considered to be dual Cypriot-British nationals. If you might be eligible for any local obligations or duties that apply to dual nationals, such as military service, contact the Cypriot authorities or a local lawyer before you travel.\nThe British High Commission has lists of English-speaking lawyers in Cyprus and in the north of Cyprus. See Getting help .\nSurrogacy\nThe British High Commission cannot get involved in surrogacy arrangements.\nThe laws on surrogacy differ between the areas under the effective control of the Republic of Cyprus and the north of Cyprus.\nRepublic of Cyprus\nSurrogacy is strictly limited to cases where a woman is medically unable to carry a pregnancy. In all cases, court approval is required before any treatment begins. No form of financial compensation for the surrogate is allowed. Prospective parents and clinics may face criminal charges if they proceed without the appropriate approvals in place.\nThe north of Cyprus\nPursuing surrogacy in the north carries risks as clinics are not regulated and there is no legal framework governing arrangements. Legal transfer of parenthood can be complex as the birth mother is given automatic parental responsibility. Obtaining birth certificates can also be complicated and may take a long time.\nThe British High Commission’s ability to provide any assistance in the north of Cyprus is limited.\nSurrogacy arrangements\nBefore entering into any surrogacy arrangements:\n- read FCDO and Home Office guidance on surrogacy overseas\n- fully research hospitals and clinics to ensure they are safe and reputable\n- seek specialist legal advice both in the UK and in Cyprus\nReturning to the UK\nChildren born through surrogacy are not automatically entitled to British nationality. To bring your child born through surrogacy from Cyprus to the UK, you must apply for a full British passport for the child before you travel. The application process can take a significant amount of time, and even longer if supporting documentation has been issued in the north of Cyprus, due to the UK’s non-recognition of the authorities there. The maximum period you may be allowed to stay in Cyprus without a visa is 90 days.\nFertility treatment\nFertility treatment in the north of Cyprus carries risks as clinics are not regulated in the same way as in the UK. Make sure you conduct thorough research beforehand. Further information on fertility treatment abroad is available on the Human Fertilisation and Embryology Authority (HFEA) website .\nInternational parental child abduction\nThe authorities in the north of Cyprus do not act on British court orders. They will not share information with the British High Commission on children subject to UK court orders. This means the British High Commission cannot ensure that these children are properly safeguarded.\nUsing cameras in secure areas\nAvoid taking photographs near sensitive areas, such as military buildings. If you do, the authorities could arrest you.\nOutdoor activities and adventure tourism\nSwimming safety\nBathing is generally safe, but there can be strong waves and currents. Always follow warning signs and only swim on approved beaches.\nSee water safety on holiday from the Royal Life Saving Society.\nAdventure sports, including quad biking\nIf you do any extreme or adventure sports, water sports or diving, you should:\n- get the right travel insurance – the sport should be included by name on your policy\n- always check the details of your insurance cover before you travel, including the exclusions\n- only use properly licensed and insured operators and satisfy yourself that adequate safety precautions are in place\n- never hand over your passport as a guarantee against the return of equipment\nSee ⁠ watersports safety advice from the Royal Society for the Prevention of Accidents (ROSPA).\nTransport risks\nRoad travel\nIf you are planning to drive in Cyprus, see information on driving abroad and check the rules of the road in the RAC’s Cyprus guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou could be heavily fined if you:\n- drive or are a passenger without wearing a seat belt\n- ride a motorbike without a crash helmet\n- use a mobile while driving\n- are found to be drink-driving\nLicences and permits\nYou can use a UK photocard driving licence to drive in Cyprus. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit (IDP) as well.\nYou must display a UK sticker to drive a UK-based car in Cyprus.\nIf you are visiting Cyprus, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nDriving standards\nDriving standards are poor and there is an increased risk of road deaths compared to the UK.\nCar and motorbike hire\nCars hired in the Republic of Cyprus often have no insurance cover in the north of the island. Check with your insurance company as you will not be allowed through a crossing without the correct insurance documents. At some crossing points it is possible to buy car insurance for the north of Cyprus. This includes the Agios Dometios.\nHire companies renting mopeds and quad bikes usually only provide third-party insurance, so you will have to pay for any damage to the vehicle. If you do not pay, you could be arrested.\nIf you hire a vehicle, check:\n- it is in good condition and roadworthy\n- it has appropriate safety equipment\nRental companies often ask for your passport as a deposit, which is illegal. Never hand over your passport in this way.\nExtreme weather and natural disasters\nThe Department of Meteorology of Cyprus issues warnings for severe weather, especially during summer. Weather can sometimes cause travel disruption. Monitor local and international updates and severe weather warnings from the Cyprus Department of Meteorology , and check with your travel provider if necessary. Always follow the advice of local authorities.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nWildfires\nThere is a high risk of wildfires during the summer season from April to October. Ensure that your mobile phone is registered to receive emergency alerts to be warned of wildfires near your location.\nWildfires are highly dangerous and unpredictable. The situation can change quickly.\nBe cautious if you are in or near an area affected by wildfires:\n- follow the guidance of the emergency services\n- call the Cyprus emergency services on 112 if you are in immediate danger\nGet more information on wildfires from the Department of Forests website .\nEarthquakes\nCyprus experiences earthquakes and tremors. Make sure you know safety procedures and follow advice given by the local authorities.",
+      "text_sha256": "87702c2b567eb2fc3e2ebe09b3785a51c71723689c8ab52b84365162af0b7cb1",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:14:45.520258+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Cyprus",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:08:35+00:00",
+        "updated_at": "2026-08-14T10:34:05+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks",
+          "text": "This section has safety advice for regions of Cyprus. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "Travel to the north of Cyprus",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks#travel-to-the-north-of-cyprus",
+          "text": "The Republic of Cyprus is a full EU member, but the country is divided by the ‘Green Line’. The British government does not recognise the self-declared ‘Turkish Republic of Northern Cyprus’."
+        },
+        {
+          "heading": "Consular assistance in the north of Cyprus",
+          "level": 3,
+          "parent_heading": "Travel to the north of Cyprus",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks#consular-assistance-in-the-north-of-cyprus",
+          "text": "FCDO can only provide limited consular support if you are visiting areas in the north that are not under control of the Republic of Cyprus. The authorities in the north of Cyprus do not share information with the British High Commission regarding the location, wellbeing or treatment of British nationals. This means you may be more vulnerable and at greater risk."
+        },
+        {
+          "heading": "Recognition of documents from the north of Cyprus",
+          "level": 3,
+          "parent_heading": "Travel to the north of Cyprus",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks#recognition-of-documents-from-the-north-of-cyprus",
+          "text": "The Republic of Cyprus does not recognise residence permits issued in the north of Cyprus."
+        }
+      ],
+      "text": "This section has safety advice for regions of Cyprus. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nTravel to the north of Cyprus\nThe Republic of Cyprus is a full EU member, but the country is divided by the ‘Green Line’. The British government does not recognise the self-declared ‘Turkish Republic of Northern Cyprus’.\nConsular assistance in the north of Cyprus\nFCDO can only provide limited consular support if you are visiting areas in the north that are not under control of the Republic of Cyprus. The authorities in the north of Cyprus do not share information with the British High Commission regarding the location, wellbeing or treatment of British nationals. This means you may be more vulnerable and at greater risk.\nRecognition of documents from the north of Cyprus\nThe Republic of Cyprus does not recognise residence permits issued in the north of Cyprus.",
+      "text_sha256": "c7e27cf7dc42272a193347cfeea31169e2ce01337ddb2cf7ae57686051f3964b",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:14:45.831708+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

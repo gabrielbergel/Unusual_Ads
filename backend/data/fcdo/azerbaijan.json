@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "country_slug": "azerbaijan",
+  "country": "Azerbaijan",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+  "collected_at": "2026-10-27T22:14:11.814103+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-27T00:00:00+00:00",
+    "updated_at": "2026-10-23T13:44:51+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of Azerbaijan.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+    },
+    {
+      "text": "FCDO advises against all but essential travel to parts of Azerbaijan.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Azerbaijan",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-27T00:00:00+00:00",
+        "updated_at": "2026-10-23T13:44:51+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about entry requirements for the upcoming FIFA U-15 World Cup and Festival 2026 and travelling on a UK Emergency Travel Document to Azerbaijan. Updated information about visa requirements and entering Azerbaijan across the land border from Iran ('Entry requirements' page).",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#areas-where-fcdo-advises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "Azerbaijan-Armenia border",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#azerbaijan-armenia-border",
+          "text": "The border with Armenia remains closed. The FCDO advises against all travel to within 5km of the border with Armenia, due to tensions between Azerbaijan and Armenia. Note that this does not include the border of Azerbaijan’s Nakhchivan exclave with Armenia."
+        },
+        {
+          "heading": "Areas where FCDO advises against all but essential travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#areas-wherefcdoadvises-against-all-but-essential-travel",
+          "text": ""
+        },
+        {
+          "heading": "South-western Azerbaijan (those regions affected by conflict in 2020 and 2023)",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against all but essential travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#south-western-azerbaijan-those-regions-affected-by-conflict-in-2020-and-2023",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to:\n- The districts (‘rayons’) of Kelbajar, Lachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam and Tartar\nYou should follow Azerbaijani national government and local authorities’ advice in areas that have not been cleared of mines or unexploded ordnance.\nFind out more about why FCDO advises against travel ."
+        },
+        {
+          "heading": "UK government support",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#uk-government-support",
+          "text": "Help for British nationals is extremely limited in the areas where we advise against travel."
+        },
+        {
+          "heading": "Regional escalation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#regional-escalation",
+          "text": "There is a heightened risk of regional tension. Escalation could lead to travel disruption, including airspace closures and other unanticipated impacts.\nBritish nationals should take sensible precautions, considering their own individual circumstances. These include:\n- read if you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- follow the instructions of the local authorities\nFor information on crossing the border from Iran into Azerbaijan, see Entry requirements ."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#about-fcdo-travel-advice",
+          "text": "FCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nAzerbaijan-Armenia border\nThe border with Armenia remains closed. The FCDO advises against all travel to within 5km of the border with Armenia, due to tensions between Azerbaijan and Armenia. Note that this does not include the border of Azerbaijan’s Nakhchivan exclave with Armenia.\nAreas where FCDO advises against all but essential travel\nSouth-western Azerbaijan (those regions affected by conflict in 2020 and 2023)\nThe Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to:\n- The districts (‘rayons’) of Kelbajar, Lachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam and Tartar\nYou should follow Azerbaijani national government and local authorities’ advice in areas that have not been cleared of mines or unexploded ordnance.\nFind out more about why FCDO advises against travel .\nUK government support\nHelp for British nationals is extremely limited in the areas where we advise against travel.\nRegional escalation\nThere is a heightened risk of regional tension. Escalation could lead to travel disruption, including airspace closures and other unanticipated impacts.\nBritish nationals should take sensible precautions, considering their own individual circumstances. These include:\n- read if you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- follow the instructions of the local authorities\nFor information on crossing the border from Iran into Azerbaijan, see Entry requirements .\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "09bbe13eabd2aa2184f952c34ba98121d49e2d472c00123f4aafd372fda39d44",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:14:10.693913+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Azerbaijan",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-27T00:00:00+00:00",
+        "updated_at": "2026-10-23T13:44:51+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
+          "text": "This guide also has safety advice for regions of Azerbaijan ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Azerbaijan",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#terrorism-in-azerbaijan",
+          "text": "Terrorists are likely to try to carry out attacks in Azerbaijan.\nTerrorism attacks could be indiscriminate, including in places visited by foreign nationals, such as:\n- hotels, restaurants and pubs\n- energy sector facilities\n- religious sites and places of worship\n- shopping centres and crowded places\n- embassies and government buildings\n- sporting and cultural events\n- transport hubs\nStay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#political-situation",
+          "text": "The political situation in Azerbaijan is generally calm, but demonstrations and opposition rallies can occur.\nAvoid large gatherings and any demonstrations. They are illegal and there could be a swift response from the authorities. Monitor the media for information about possible demonstrations and be alert to local and regional developments, which may trigger public disturbances.\nIf you are a British journalist, make sure you are clearly identifiable."
+        },
+        {
+          "heading": "Armenia-Azerbaijan tensions",
+          "level": 3,
+          "parent_heading": "Political situation",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#armenia-azerbaijan-tensions-",
+          "text": "Tensions between Armenia and Azerbaijan have calmed and the risk of further conflict has decreased, including in the areas of those regions affected by conflict in 2020 and 2023. The FCDO continues to advise against all but essential travel to some areas in south-western Azerbaijan due to the risks from mines or unexploded ordnance from former conflict, and advises against all travel within 5km of the border with Armenia. See Regional Risks ."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#crime",
+          "text": "Crime levels in Baku are generally low. Be alert to possible bag-snatching or mugging, particularly if you are carrying large amounts of cash or valuables. The risk is higher after dark in the centre of town. Avoid displaying large sums of money or expensive-looking valuables and do not walk alone at night."
+        },
+        {
+          "heading": "Dealing with officials",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#dealing-with-officials",
+          "text": "There are occasionally reports of government officials asking foreign nationals to make undocumented payments. If you think you have been mistreated by a traffic policeman or health professional, report your case to the relevant government department."
+        },
+        {
+          "heading": "Bank card fraud",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#bank-card-fraud",
+          "text": "Fraudsters can steal your card details without you noticing. Take extra care to guard against card skimming when using credit cards or withdrawing cash from ATMs. Use ATMs inside banks where possible, check street ATMs for signs of tampering, and always keep your card in sight when paying in shops and restaurants."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#laws-and-cultural-differences",
+          "text": "Azerbaijan is a largely secular society, although most of the population is Muslim. Religion is usually considered a private matter.\nSome areas, such as Martyrs’ Alley, are especially sensitive. Disruptive or disrespectful conduct in or around such area may result in police action, including fines or being summoned to the police station."
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#personal-id",
+          "text": "Police sometimes carry out checks of identity documents. Carry your passport at all times. Keep a copy of the photo page in a safe place."
+        },
+        {
+          "heading": "Dress code",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#dress-code",
+          "text": "In Baku local and foreign women usually dress in conservative western-style clothing. It is now more acceptable for men to wear shorts in Baku in the summer months. Outside of Baku it may still be frowned on, and you may receive unwelcome attention."
+        },
+        {
+          "heading": "Ramadan",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#ramadan-",
+          "text": "Ramadan is a holy month for Muslims. The dates vary by year and country.\nMost restaurants, cafés, shops and other services in Azerbaijan continue to operate during Ramadan. Some businesses may adjust their opening hours or offer special Ramadan arrangements.\nDuring Ramadan, you should:\n- check opening hours of shops and restaurants, as these may vary\n- respect local religious customs and traditions\n- follow local dress codes, particularly when visiting religious sites - clothing that does not meet local dress codes may cause more offence at this time\n- be aware that some people may be fasting and may be more tired than usual, especially in the late afternoon and early evening\n- be patient and considerate towards those who are observing Ramadan"
+        },
+        {
+          "heading": "Smoking restrictions",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#smoking-restrictions",
+          "text": "Smoking is restricted to designated areas. You can be fined for dropping smoking-related litter. Use bins provided."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#illegal-drugs",
+          "text": "Possession or use of illegal drugs, including cannabis, carries severe penalties. You should expect a long jail sentence and heavy fines for possessing, using, or smuggling illegal drugs, including when transiting through the airport.\nAirports in Azerbaijan have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Using cameras and drones in sensitive locations",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#using-cameras-and-drones-in-sensitive-locations",
+          "text": "Be aware of cultural sensitivities when photographing mosques, churches and other religious sites or sites of commemoration, such as the Alley of Martyrs in Baku. If in doubt, ask for permission.\nMilitary bases, equipment and installations in any condition are considered sensitive areas, and visitors have been detained and questioned while attempting to visit or photograph them.\nIf you do not have temporary or permanent residence rights in Azerbaijan, you are not allowed to import drones. Any drones will be confiscated by the State Customs Office at the port or border and returned upon departure.\nUnmanned drones cannot be rented to individuals without a valid taxpayer identification number (TIN). If you have a TIN, special permission from the Ministry of Digital Development and Transport is required. Manned drones can be rented without requiring permission."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#lgbt-travellers",
+          "text": "While same-sex sexual activity is not illegal, LGBT+ people in Azerbaijan tend to keep a low profile. Showing affection in public is frowned upon, especially outside of Baku and among the older generation.\nHolding hands or embracing between men is usually a sign of friendship.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Azerbaijan, see information on driving abroad and read the RAC guide on driving in Azerbaijan . The guide lists driving regulations and other legal requirements you need to be aware of.\nIt is illegal to use right-hand-drive cars in Azerbaijan."
+        },
+        {
+          "heading": "Inter-country road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#inter-country-road-travel",
+          "text": "There may be delays in transporting vehicles to Azerbaijan. It is best not to pay for non-refundable onward travel. Azerbaijan Caspian Shipping Closed Joint-Stock Company has details of onward shipment from Baku to Turkmenistan and Kazakhstan ."
+        },
+        {
+          "heading": "Licences and permits",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#licences-and-permits",
+          "text": "You’ll need to have both the 1968 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nAfter one month, you will need an Azerbaijani driving licence issued through the ASAN Service Offices . You need to carry a green card as proof you’re insured to drive in Azerbaijan.\nIf you’re planning to hire a car, check with your car hire company for information on their requirements before you travel."
+        },
+        {
+          "heading": "Driving conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#driving-conditions",
+          "text": "Many vehicles are poorly maintained, and the standard of driving is erratic. Accidents are common, mainly due to poor or reckless driving and inconsistent enforcement of traffic rules. Drivers often ignore one-way signs.\nRoad closures and diversions are often unmarked. Take care when driving at night as many roads are of poor quality and badly lit. Traffic lights that are flashing amber at night mean cars can proceed with caution in either direction.\nDrink-driving is a serious offence in in Azerbaijan. If you are tested and found to have any alcohol in your system, you may get a severe fine and possibly a prison sentence.\nIn the winter months snowfall often causes problems. Pack your vehicle with a blanket, shovel, torch, snacks and old carpet to help if you get stuck in snow."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#taxis",
+          "text": "Try to arrange to be picked up and dropped off as close to your hotel or apartment entrance as possible by a private or company driver, or use a known firm or taxi app.\nSome visitors have reported being severely overcharged by local taxis. When using taxis, agree a fare up front, or make sure the taxi meter is switched on. Check that the taxi has working seatbelts.\nRide-hailing apps such as Uber and Bolt are widely available in Azerbaijan."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#rail-travel-",
+          "text": "If you travel by train, secure your valuables, do not leave the compartment unattended, and lock the door from the inside, if your compartment allows."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security#earthquakes",
+          "text": "There is a risk of earthquakes across the Caucasus region, although there have been no recent serious earthquakes in Azerbaijan. The US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Azerbaijan .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Azerbaijan\nTerrorists are likely to try to carry out attacks in Azerbaijan.\nTerrorism attacks could be indiscriminate, including in places visited by foreign nationals, such as:\n- hotels, restaurants and pubs\n- energy sector facilities\n- religious sites and places of worship\n- shopping centres and crowded places\n- embassies and government buildings\n- sporting and cultural events\n- transport hubs\nStay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nPolitical situation\nThe political situation in Azerbaijan is generally calm, but demonstrations and opposition rallies can occur.\nAvoid large gatherings and any demonstrations. They are illegal and there could be a swift response from the authorities. Monitor the media for information about possible demonstrations and be alert to local and regional developments, which may trigger public disturbances.\nIf you are a British journalist, make sure you are clearly identifiable.\nArmenia-Azerbaijan tensions\nTensions between Armenia and Azerbaijan have calmed and the risk of further conflict has decreased, including in the areas of those regions affected by conflict in 2020 and 2023. The FCDO continues to advise against all but essential travel to some areas in south-western Azerbaijan due to the risks from mines or unexploded ordnance from former conflict, and advises against all travel within 5km of the border with Armenia. See Regional Risks .\nCrime\nCrime levels in Baku are generally low. Be alert to possible bag-snatching or mugging, particularly if you are carrying large amounts of cash or valuables. The risk is higher after dark in the centre of town. Avoid displaying large sums of money or expensive-looking valuables and do not walk alone at night.\nDealing with officials\nThere are occasionally reports of government officials asking foreign nationals to make undocumented payments. If you think you have been mistreated by a traffic policeman or health professional, report your case to the relevant government department.\nBank card fraud\nFraudsters can steal your card details without you noticing. Take extra care to guard against card skimming when using credit cards or withdrawing cash from ATMs. Use ATMs inside banks where possible, check street ATMs for signs of tampering, and always keep your card in sight when paying in shops and restaurants.\nLaws and cultural differences\nAzerbaijan is a largely secular society, although most of the population is Muslim. Religion is usually considered a private matter.\nSome areas, such as Martyrs’ Alley, are especially sensitive. Disruptive or disrespectful conduct in or around such area may result in police action, including fines or being summoned to the police station.\nPersonal ID\nPolice sometimes carry out checks of identity documents. Carry your passport at all times. Keep a copy of the photo page in a safe place.\nDress code\nIn Baku local and foreign women usually dress in conservative western-style clothing. It is now more acceptable for men to wear shorts in Baku in the summer months. Outside of Baku it may still be frowned on, and you may receive unwelcome attention.\nRamadan\nRamadan is a holy month for Muslims. The dates vary by year and country.\nMost restaurants, cafés, shops and other services in Azerbaijan continue to operate during Ramadan. Some businesses may adjust their opening hours or offer special Ramadan arrangements.\nDuring Ramadan, you should:\n- check opening hours of shops and restaurants, as these may vary\n- respect local religious customs and traditions\n- follow local dress codes, particularly when visiting religious sites - clothing that does not meet local dress codes may cause more offence at this time\n- be aware that some people may be fasting and may be more tired than usual, especially in the late afternoon and early evening\n- be patient and considerate towards those who are observing Ramadan\nSmoking restrictions\nSmoking is restricted to designated areas. You can be fined for dropping smoking-related litter. Use bins provided.\nIllegal drugs\nPossession or use of illegal drugs, including cannabis, carries severe penalties. You should expect a long jail sentence and heavy fines for possessing, using, or smuggling illegal drugs, including when transiting through the airport.\nAirports in Azerbaijan have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nUsing cameras and drones in sensitive locations\nBe aware of cultural sensitivities when photographing mosques, churches and other religious sites or sites of commemoration, such as the Alley of Martyrs in Baku. If in doubt, ask for permission.\nMilitary bases, equipment and installations in any condition are considered sensitive areas, and visitors have been detained and questioned while attempting to visit or photograph them.\nIf you do not have temporary or permanent residence rights in Azerbaijan, you are not allowed to import drones. Any drones will be confiscated by the State Customs Office at the port or border and returned upon departure.\nUnmanned drones cannot be rented to individuals without a valid taxpayer identification number (TIN). If you have a TIN, special permission from the Ministry of Digital Development and Transport is required. Manned drones can be rented without requiring permission.\nLGBT+ travellers\nWhile same-sex sexual activity is not illegal, LGBT+ people in Azerbaijan tend to keep a low profile. Showing affection in public is frowned upon, especially outside of Baku and among the older generation.\nHolding hands or embracing between men is usually a sign of friendship.\nRead more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Azerbaijan, see information on driving abroad and read the RAC guide on driving in Azerbaijan . The guide lists driving regulations and other legal requirements you need to be aware of.\nIt is illegal to use right-hand-drive cars in Azerbaijan.\nInter-country road travel\nThere may be delays in transporting vehicles to Azerbaijan. It is best not to pay for non-refundable onward travel. Azerbaijan Caspian Shipping Closed Joint-Stock Company has details of onward shipment from Baku to Turkmenistan and Kazakhstan .\nLicences and permits\nYou’ll need to have both the 1968 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nAfter one month, you will need an Azerbaijani driving licence issued through the ASAN Service Offices . You need to carry a green card as proof you’re insured to drive in Azerbaijan.\nIf you’re planning to hire a car, check with your car hire company for information on their requirements before you travel.\nDriving conditions\nMany vehicles are poorly maintained, and the standard of driving is erratic. Accidents are common, mainly due to poor or reckless driving and inconsistent enforcement of traffic rules. Drivers often ignore one-way signs.\nRoad closures and diversions are often unmarked. Take care when driving at night as many roads are of poor quality and badly lit. Traffic lights that are flashing amber at night mean cars can proceed with caution in either direction.\nDrink-driving is a serious offence in in Azerbaijan. If you are tested and found to have any alcohol in your system, you may get a severe fine and possibly a prison sentence.\nIn the winter months snowfall often causes problems. Pack your vehicle with a blanket, shovel, torch, snacks and old carpet to help if you get stuck in snow.\nTaxis\nTry to arrange to be picked up and dropped off as close to your hotel or apartment entrance as possible by a private or company driver, or use a known firm or taxi app.\nSome visitors have reported being severely overcharged by local taxis. When using taxis, agree a fare up front, or make sure the taxi meter is switched on. Check that the taxi has working seatbelts.\nRide-hailing apps such as Uber and Bolt are widely available in Azerbaijan.\nRail travel\nIf you travel by train, secure your valuables, do not leave the compartment unattended, and lock the door from the inside, if your compartment allows.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nThere is a risk of earthquakes across the Caucasus region, although there have been no recent serious earthquakes in Azerbaijan. The US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "e8c148e8fd726d711292941099796584f001c324404e4552b2d92886edbe87b8",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:14:11.512015+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Azerbaijan",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-27T00:00:00+00:00",
+        "updated_at": "2026-10-23T13:44:51+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Azerbaijan.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks",
+          "text": "This section has safety advice for regions of Azerbaijan. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "South-western Azerbaijan (those regions affected by conflict in 2020 and 2023)",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks#south-western-azerbaijan-those-regions-affected-by-conflict-in-2020-and-2023",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to some areas in south-western Azerbaijan, including districts in and around the region formerly known as “Nagorno-Karabakh” due to the risks from leftover military equipment and weapons from former conflict. This includes:\n- the districts (‘rayons’) of Kelbajar, Lachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam and Tartar\nIt is illegal to enter certain areas in south-western Azerbaijan, without the permission of the Azerbaijani authorities. Anyone who has previously visited these areas, including the town of Khankendi, without the permission of Azerbaijani authorities could be denied entry to Azerbaijan. You should contact the nearest embassy or consulate of Azerbaijan before you travel.\nWhilst tensions have calmed and the risk of further conflict has decreased, there remains a risk of unexploded weapons and landmines in south-western Azerbaijan. The Azerbaijani authorities are working to remove unexploded weapons and landmines.\nFollow Azerbaijani national government and local authorities’ advice in areas that have not been cleared of mines or unexploded ordnance. If you come across an unexploded weapon or landmine do not approach it or touch it. Make a note of where you saw it and notify the authorities on 102 or 112. Beware of more unexploded weapons or landmines nearby."
+        },
+        {
+          "heading": "Azerbaijan-Armenia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks#azerbaijan-armenia-border",
+          "text": "The border with Armenia remains closed. The FCDO also advises against all travel to within 5km of the rest of the border with Armenia. Note that this does not include the border of Azerbaijan’s Nakhchivan exclave with Armenia."
+        },
+        {
+          "heading": "Azerbaijan-Russia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks#azerbaijan-russia-border",
+          "text": "The land border between Azerbaijan and Russia (Dagestan) is closed. The FCDO continues to advise against all travel to Russia. For further details, see FCDO ’s travel advice for Russia ."
+        }
+      ],
+      "text": "This section has safety advice for regions of Azerbaijan. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nSouth-western Azerbaijan (those regions affected by conflict in 2020 and 2023)\nThe Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to some areas in south-western Azerbaijan, including districts in and around the region formerly known as “Nagorno-Karabakh” due to the risks from leftover military equipment and weapons from former conflict. This includes:\n- the districts (‘rayons’) of Kelbajar, Lachin, Qubadli, Zengilan, Jabrayil, Fuzuli, Khojavand, Shusha, Khojali, Khankendi, Aghdam and Tartar\nIt is illegal to enter certain areas in south-western Azerbaijan, without the permission of the Azerbaijani authorities. Anyone who has previously visited these areas, including the town of Khankendi, without the permission of Azerbaijani authorities could be denied entry to Azerbaijan. You should contact the nearest embassy or consulate of Azerbaijan before you travel.\nWhilst tensions have calmed and the risk of further conflict has decreased, there remains a risk of unexploded weapons and landmines in south-western Azerbaijan. The Azerbaijani authorities are working to remove unexploded weapons and landmines.\nFollow Azerbaijani national government and local authorities’ advice in areas that have not been cleared of mines or unexploded ordnance. If you come across an unexploded weapon or landmine do not approach it or touch it. Make a note of where you saw it and notify the authorities on 102 or 112. Beware of more unexploded weapons or landmines nearby.\nAzerbaijan-Armenia border\nThe border with Armenia remains closed. The FCDO also advises against all travel to within 5km of the rest of the border with Armenia. Note that this does not include the border of Azerbaijan’s Nakhchivan exclave with Armenia.\nAzerbaijan-Russia border\nThe land border between Azerbaijan and Russia (Dagestan) is closed. The FCDO continues to advise against all travel to Russia. For further details, see FCDO ’s travel advice for Russia .",
+      "text_sha256": "200ef99c81675a6d38aeadce93ab758534e80f4e02ea66b964a7e583b45adec1",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:14:11.814087+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

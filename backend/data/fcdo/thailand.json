@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "country_slug": "thailand",
+  "country": "Thailand",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/thailand",
+  "collected_at": "2026-10-11T16:36:09.359182+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-14T00:00:00+00:00",
+    "updated_at": "2026-09-28T06:10:02+01:00",
+    "still_current_at": "2026-10-11"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all but essential travel to parts of Thailand.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/thailand"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Thailand",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-14T00:00:00+00:00",
+        "updated_at": "2026-09-28T06:10:02+01:00",
+        "still_current_at": "2026-10-11"
+      },
+      "latest_update": "Information on Severe Flooding ('Warnings and Insurance’ page)",
+      "warnings": [
+        {
+          "text": "FCDO advises against all but essential travel to parts of Thailand.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#areas-where-fcdo-advises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "Thailand-Malaysia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#thailand-malaysia-border",
+          "text": "FCDO advises against all but essential travel to parts of the south, near the Thailand-Malaysia border:\n- Pattani Province\n- Yala Province\n- Narathiwat Province\n- The districts of Chana, Thepa, Na Thawi and Saba Yoi in southern Songkhla Province\nFCDO also advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through these provinces.\nThis is due to regular attacks in the provinces by the border with Malaysia. See Safety and security ."
+        },
+        {
+          "heading": "Thailand-Cambodia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#thailand-cambodia-border",
+          "text": "FCDO advises against all but essential travel to areas within 20km of the land border with Cambodia.\nFighting occurred along parts of the border in July 2025, and further clashes took place in early December, involving rocket and artillery fire. Land borders and crossings between Thailand and Cambodia remain suspended. Tourist sites close to the border, including the Khao Phra Wihan Preah Vihear temple, the Ta Kwai Ta Krabey temple and the Ta Muen Thom Tamone Thom temple, are closed. There are unexploded landmines in the area. Travel to affected border regions should be avoided.\nFind out more about why FCDO advises against travel ."
+        },
+        {
+          "heading": "Severe Flooding",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#severe-flooding",
+          "text": "Severe flooding is affecting parts of Thailand following heavy rainfall in a number of provinces, including Bangkok, Nonthaburi, Pathum Thani and Samut Prakan. All 50 districts of Bangkok have been declared disaster-affected areas. Travel disruption, including road closures and flooding of low-lying areas, is possible.\nThe Thai government has declared special public holidays on 28 and 29 September in Bangkok, Nonthaburi, Pathum Thani and Samut Prakan. Many government offices and services may be closed or operating with reduced capacity. Follow the advice of local authorities if you plan to travel."
+        },
+        {
+          "heading": "Global travel impacts due to escalation in the Middle East",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#global-travel-impacts-due-to-escalation-in-the-middle-east",
+          "text": "Escalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\n- If you have been impacted by travel disruption and need to review your Thai Visa, please follow the guidance published by the Thai Immigration Bureau: Immigration Bureau Facebook"
+        },
+        {
+          "heading": "It is illegal to carry cannabis out of Thailand",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#it-is-illegal-to-carry-cannabis-out-of-thailand",
+          "text": "British nationals have been caught carrying cannabis out of Thailand, including while transiting through other countries. Many international airports have excellent technology and security for detecting illegal items, which may be used to scan the baggage of transiting passengers. If caught you will be arrested or fined."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#about-fcdo-travel-advice",
+          "text": "FCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nThailand-Malaysia border\nFCDO advises against all but essential travel to parts of the south, near the Thailand-Malaysia border:\n- Pattani Province\n- Yala Province\n- Narathiwat Province\n- The districts of Chana, Thepa, Na Thawi and Saba Yoi in southern Songkhla Province\nFCDO also advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through these provinces.\nThis is due to regular attacks in the provinces by the border with Malaysia. See Safety and security .\nThailand-Cambodia border\nFCDO advises against all but essential travel to areas within 20km of the land border with Cambodia.\nFighting occurred along parts of the border in July 2025, and further clashes took place in early December, involving rocket and artillery fire. Land borders and crossings between Thailand and Cambodia remain suspended. Tourist sites close to the border, including the Khao Phra Wihan Preah Vihear temple, the Ta Kwai Ta Krabey temple and the Ta Muen Thom Tamone Thom temple, are closed. There are unexploded landmines in the area. Travel to affected border regions should be avoided.\nFind out more about why FCDO advises against travel .\nSevere Flooding\nSevere flooding is affecting parts of Thailand following heavy rainfall in a number of provinces, including Bangkok, Nonthaburi, Pathum Thani and Samut Prakan. All 50 districts of Bangkok have been declared disaster-affected areas. Travel disruption, including road closures and flooding of low-lying areas, is possible.\nThe Thai government has declared special public holidays on 28 and 29 September in Bangkok, Nonthaburi, Pathum Thani and Samut Prakan. Many government offices and services may be closed or operating with reduced capacity. Follow the advice of local authorities if you plan to travel.\nGlobal travel impacts due to escalation in the Middle East\nEscalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\n- If you have been impacted by travel disruption and need to review your Thai Visa, please follow the guidance published by the Thai Immigration Bureau: Immigration Bureau Facebook\nIt is illegal to carry cannabis out of Thailand\nBritish nationals have been caught carrying cannabis out of Thailand, including while transiting through other countries. Many international airports have excellent technology and security for detecting illegal items, which may be used to scan the baggage of transiting passengers. If caught you will be arrested or fined.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "76c4ac102860e37569435368a4d6b1c1f75370175439a61eeab93cc1e79716f5",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:36:08.252489+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Thailand",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-14T00:00:00+00:00",
+        "updated_at": "2026-09-28T06:10:02+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all but essential travel to parts of Thailand.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security",
+          "text": "This guide also has safety advice for regions of Thailand ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Thailand",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#terrorism-in-thailand",
+          "text": "Terrorists are likely to try to carry out attacks in Thailand.\nThere are regular terrorist attacks in the 4 provinces in the southern tip of Thailand by the border with Malaysia. The Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to these provinces.\nMartial law is in place in most areas in these provinces, which means security forces have greater security enforcement and investigative powers. See Regional risks .\nHowever, terrorist attacks could take place anywhere in Thailand. Attacks could be indiscriminate, including in tourist destinations. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nTargets might include:\n- security forces\n- government offices\n- locations popular with tourists and foreigners\n- hotels\n- shops and supermarkets\n- transport infrastructure"
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#political-situation",
+          "text": "The political situation can be unpredictable and has led to periods of civil and political unrest. Avoid protests, political gatherings, demonstrations and marches."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "To reduce your personal risk:\n- carry your valuables and cash securely to guard against pickpocketing\n- beware of bag-snatchers, especially on motorbikes\n- take care when travelling in open transport like tuk-tuks\n- avoid sleeping on buses and trains – people have had items taken from bags while asleep\nDo not hand your passport over as a guarantee, for example to motorcycle or jet-ski rental businesses. Companies may hold on to passports against claimed damage."
+        },
+        {
+          "heading": "Violent crime",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#violent-crime",
+          "text": "Violent crime, including gun crime, rarely involves tourists. However, several foreign nationals were victims of gun violence in Bangkok in 2018. Take care when travelling in unfamiliar areas and avoid walking through isolated areas alone, especially at night."
+        },
+        {
+          "heading": "Sexual assault",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#sexual-assault",
+          "text": "Violent sexual assaults and unprovoked attacks can happen in tourist areas across Thailand. Attacks are most common during full moon parties or similar events, and near bars late at night."
+        },
+        {
+          "heading": "Drink spiking, alcohol and assaults",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#drink-spiking-alcohol-and-assaults",
+          "text": "Drink spiking and drug-assisted sexual assault does happen in tourist areas around Thailand, with male and female victims. Do not leave your drinks unattended or accept drinks from strangers. Pre-arrange your transport home so you do not have to accept lifts in unlicensed vehicles.\nDrinks served in bars are often stronger than those in the UK. Alcohol and drugs can make you less alert and more vulnerable to accidents, injuries, robbery and assaults."
+        },
+        {
+          "heading": "Methanol poisoning",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#methanol-poisoning",
+          "text": "There have been deaths and cases of serious illness caused by alcoholic drinks containing methanol in Thailand.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Spiking and methanol poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking."
+        },
+        {
+          "heading": "Bank card fraud",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#bank-card-fraud",
+          "text": "Be aware of card fraud. Do not lose sight of your card during transactions. There have been incidents of ATM skimming. Use an ATM in a bank and always protect your PIN."
+        },
+        {
+          "heading": "Job scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#job-scams",
+          "text": "Be wary of job offers that appear too good to be true. People have arrived in Thailand and been illegally transported to neighbouring countries on the promise of high-paying jobs, which turn out to be scams. When you re-enter Thailand you may then be detained while your immigration status is validated.\nThere have been incidents of:\n- passports confiscated by scammers\n- victims being held in poor living conditions\n- coercion into undertaking wider online scamming activity\n- pressure to make large payments to be released from sham jobs"
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#laws-and-cultural-differences",
+          "text": "The British Embassy in Bangkok’s video talks about what to be aware of when living or travelling in Thailand:\n- Facebook – visiting Thailand video\n- X – visiting Thailand video"
+        },
+        {
+          "heading": "Criticising the Thai monarchy",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#criticising-the-thai-monarchy",
+          "text": "Criticising the Thai monarchy (‘lèse-majesté’) is illegal. The law can be interpreted broadly and carries a long prison sentence. British and Thai journalists, human rights defenders and members of the public have faced charges for making political comments or sharing articles online that could be interpreted as being negative towards the institution of the Thai monarchy. The law also covers any accusations about members of the Thai Royal Family, past and present."
+        },
+        {
+          "heading": "Images on social media",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#images-on-social-media",
+          "text": "Posting images of people drinking alcohol or wearing clothing considered inappropriate can be illegal. Both the person who uploaded the images and the people in them could be fined or imprisoned."
+        },
+        {
+          "heading": "Business and property ownership",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#business-and-property-ownership",
+          "text": "Thai authorities have increased enforcement against unlawful business ownership arrangements involving foreign nationals. This includes the use of Thai nationals as ‘nominee’ and majority shareholders, where a foreign national provides the funding for, or exercises control over, a business or property ownership arrangement.\nIf you are considering buying property, investing in a business or setting up a company in Thailand, make sure you understand local laws and seek independent legal advice. If you already own a business or have property-related investments in Thailand, consider reviewing your ownership arrangements with a qualified legal adviser to ensure they comply with Thai law. Those found to be operating in breach of Thai business laws may face arrest, fines, deportation or other legal penalties."
+        },
+        {
+          "heading": "Deportation",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#deportation",
+          "text": "On 28 August 2026, Thailand introduced new deportation regulations. Foreign nationals may be deported without the need for a criminal conviction if the Thai authorities determine that their conduct is contrary to public order, public morals or the wellbeing of the Thai people. Those who are deported may also face restrictions on returning to Thailand. You should comply with all local laws and regulations and follow instructions issued by Thai authorities."
+        },
+        {
+          "heading": "Drones",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#drones",
+          "text": "It is illegal to fly a drone in Thailand if it is not registered. You must register your drone with Thailand’s National Broadcasting and Telecommunications Commission (NBTC) within 30 days of entering Thailand or purchasing a drone in Thailand even if you do not intend to fly it.\nThe regulations apply to all drones, including those for recreational use. The fine for an unregistered drone with the NBTC is 100,000 baht or five years imprisonment or both."
+        },
+        {
+          "heading": "Gambling – playing cards",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#gambling--playing-cards",
+          "text": "Thailand has strict laws on gambling. Under the Playing Cards Act (1943) it is illegal to carry over one hundred and twenty playing cards. Violation of the Act could lead to prosecution, a fine, or even imprisonment."
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#personal-id",
+          "text": "Police may ask to check your passport. If you do not have it with you, you could be asked to produce it within 24 hours at a police station. Usually, a copy of the photo page of your passport will be sufficient."
+        },
+        {
+          "heading": "Smoking and e-cigarette bans",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#smoking-and-e-cigarette-bans",
+          "text": "It’s illegal to smoke in public with a fine of up to 5,000 Thai baht. It is illegal to possess or use any vape, e-cigarette, pod, e-liquid, or heat-not-burn device in Thailand. Offences can lead to confiscation, heavy fines (typically 5,000–30,000 Thai bhat), detention, and court proceedings. You may be required to remain in Thailand until the case has been finalised. There are no exceptions for tourists or for personal use."
+        },
+        {
+          "heading": "Alcohol sale restrictions",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#alcohol-sale-restrictions",
+          "text": "The sale of alcohol is restricted between midnight and 11am. This does not apply to licensed hotels, international airport terminals or authorised entertainment venues. Exercise caution when purchasing or consuming alcohol in public places during restricted hours and check with venue owners or shop sellers. Failure to comply could result in a fine."
+        },
+        {
+          "heading": "Illegal drugs and prison sentences",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#illegal-drugs-and-prison-sentences",
+          "text": "Thailand has strict laws against drug use, possession and trafficking. Possessing small quantities of illegal substances can lead to heavy fines or imprisonment. Possessing Class A drugs can lead to the death penalty.\nConditions in prisons and other detention facilities in Thailand are harsh, with limited access to healthcare. Detainees have died in custody.\nSome British nationals have suffered severe psychiatric problems because of drug use, sometimes leading to suicide."
+        },
+        {
+          "heading": "Cannabis",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#cannabis",
+          "text": "Cannabis laws in Thailand are strictly enforced and have changed in recent years. You must follow local regulations on possession, use and export.\nCannabis use in Thailand is restricted to medical purposes only. You must not buy, possess or use it without a Thai-issued medical prescription, which is limited to a 30-day supply. Recreational use remains illegal.\nIt is illegal to take cannabis out of Thailand without the appropriate export permission from the authorities.\nAttempting to take cannabis out of Thailand will result in penalties, including fines starting at 30,000 Thai baht per kilogram (about £684 per kg). If you do not pay, you will be detained or imprisoned. You will also be placed on an immigration watchlist affecting future travel to Thailand.\nCannabis is illegal in many countries. If you carry it when arriving in, or transiting through, another country, you risk arrest and serious penalties, including long prison sentences."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#lgbt-travellers",
+          "text": "Thailand is generally a safe place for LGBT+ travellers. Thailand legalised same-sex marriage in January 2025. Read more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Wildlife, animal products and souvenirs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#wildlife-animal-products-and-souvenirs",
+          "text": "It’s illegal to buy, sell, kill or capture any protected wild animal or trade its parts without a licence."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Elephant treks",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#elephant-treks",
+          "text": "Elephant treks can be dangerous, especially if elephants are mistreated or not handled properly. Use a reliable, licensed tour guide. British nationals have been seriously injured and killed because handlers have lost control of the elephant."
+        },
+        {
+          "heading": "Swimming safety",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#swimming-safety",
+          "text": "Take care when swimming off coastal areas, especially during monsoon season. People have drowned in strong riptides. Thailand has lifeguards on duty at designated beaches and operates a flag system for safe swimming. Follow all warning signs, especially red flags.\nSee water safety on holiday from the Royal Life Saving Society.\nJellyfish can swim close to the shore, particularly during the rainy season from May to October. Jellyfish stings can be fatal. Take local advice from your hotel and dive centres.\nTake care when swimming, diving, kayaking or white water rafting in rivers or close to waterfalls, particularly in the rainy season. Currents can be extremely strong.\nSee ⁠ watersports safety advice from the Royal Society for the Prevention of Accidents (ROSPA)."
+        },
+        {
+          "heading": "Scuba diving",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#scuba-diving",
+          "text": "Diving schools may have limited resources and do not always observe safety and maintenance standards. Always:\n- ask to see a dive operator’s credentials\n- check the conditions on your insurance policy – some policies require dive instructors to have certain qualifications\n- make sure safety equipment looks to be in good condition\n- make sure oxygen is available on the boat\n- ask about safety precautions, including the ability to transfer divers to a hyperbaric chamber\nIf you have not had any previous diving experience, check what to do if something goes wrong, including how to call for help while at sea."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#road-travel",
+          "text": "Thailand has a high number of road traffic accidents, particularly with motorcycles. The World Health Organisation (WHO) ranks Thailand as one of the world’s deadliest countries for fatalities on motorcycles .\nIf you are planning to drive in Thailand, see information on driving abroad . You’ll need to carry both the 1968 version of the international driving permit ( IDP ) and your UK driving licence while driving. You cannot buy an IDP outside the UK, so get one before you travel.\nIf you live in Thailand, you can apply for a Thai driving licence using your UK driving licence."
+        },
+        {
+          "heading": "Car and motorcycle hire",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#car-and-motorcycle-hire",
+          "text": "Motorcycles and scooters for hire in tourist areas are often unregistered and cannot be used legally on a public road. Before you hire a vehicle, make sure your travel insurance covers you and check the small print of the lease agreement, paying particular attention to any limits on engine size and necessary licenses. Many travel insurance policies expect you to hold the correct UK licence for the type of car, motorbike or scooter you intend to drive abroad. This means that if you wouldn’t be legally permitted to drive it in the UK, your insurer may not cover you for driving it in Thailand.\nBy law, you must wear a helmet when riding a motorcycle.\nIf you drive a car or ride a motorcycle in Thailand without a valid licence, it could invalidate your travel insurance and you’ll be unable to claim if you have an accident or injury."
+        },
+        {
+          "heading": "Air safety",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#air-safety",
+          "text": "Nok Air has been suspended from operating international flights due to safety concerns by Thailand’s Civil Aviation Authority, though still operates domestically within Thailand."
+        },
+        {
+          "heading": "Sea travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#sea-travel",
+          "text": "There are many passenger boat services operating between the mainland and islands. Boats can sink or collide, which has led to fatalities, including of British nationals. Accidents are usually due to:\n- overloading\n- poor maintenance\n- rough seas, particularly during monsoon season"
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Rainy season",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#rainy-season",
+          "text": "The rainy season is generally from May to October. In Koh Samui and south-east Thailand it is usually from November to March. However, weather patterns have become increasingly unpredictable and periods of intense rainfall can occur across Thailand.\nHeavy rainfall can cause flash flooding, landslides and disruption to transport, particularly in northern, north-eastern and mountainous areas. Conditions can change rapidly and may result in road closures and local travel disruption. Lakes, caves and waterfalls are particularly at risk of dangerous flash flooding.\nFollow local authority advice and monitor the Thai Meteorological Department for weather warnings."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security#earthquakes",
+          "text": "Earthquakes and tremors are a risk in northern Thailand. Earthquake Track lists recent activity.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Thailand .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Thailand\nTerrorists are likely to try to carry out attacks in Thailand.\nThere are regular terrorist attacks in the 4 provinces in the southern tip of Thailand by the border with Malaysia. The Foreign, Commonwealth & Development Office ( FCDO ) advises against all but essential travel to these provinces.\nMartial law is in place in most areas in these provinces, which means security forces have greater security enforcement and investigative powers. See Regional risks .\nHowever, terrorist attacks could take place anywhere in Thailand. Attacks could be indiscriminate, including in tourist destinations. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nTargets might include:\n- security forces\n- government offices\n- locations popular with tourists and foreigners\n- hotels\n- shops and supermarkets\n- transport infrastructure\nPolitical situation\nThe political situation can be unpredictable and has led to periods of civil and political unrest. Avoid protests, political gatherings, demonstrations and marches.\nCrime\nProtecting yourself and your belongings\nTo reduce your personal risk:\n- carry your valuables and cash securely to guard against pickpocketing\n- beware of bag-snatchers, especially on motorbikes\n- take care when travelling in open transport like tuk-tuks\n- avoid sleeping on buses and trains – people have had items taken from bags while asleep\nDo not hand your passport over as a guarantee, for example to motorcycle or jet-ski rental businesses. Companies may hold on to passports against claimed damage.\nViolent crime\nViolent crime, including gun crime, rarely involves tourists. However, several foreign nationals were victims of gun violence in Bangkok in 2018. Take care when travelling in unfamiliar areas and avoid walking through isolated areas alone, especially at night.\nSexual assault\nViolent sexual assaults and unprovoked attacks can happen in tourist areas across Thailand. Attacks are most common during full moon parties or similar events, and near bars late at night.\nDrink spiking, alcohol and assaults\nDrink spiking and drug-assisted sexual assault does happen in tourist areas around Thailand, with male and female victims. Do not leave your drinks unattended or accept drinks from strangers. Pre-arrange your transport home so you do not have to accept lifts in unlicensed vehicles.\nDrinks served in bars are often stronger than those in the UK. Alcohol and drugs can make you less alert and more vulnerable to accidents, injuries, robbery and assaults.\nMethanol poisoning\nThere have been deaths and cases of serious illness caused by alcoholic drinks containing methanol in Thailand.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Spiking and methanol poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking.\nBank card fraud\nBe aware of card fraud. Do not lose sight of your card during transactions. There have been incidents of ATM skimming. Use an ATM in a bank and always protect your PIN.\nJob scams\nBe wary of job offers that appear too good to be true. People have arrived in Thailand and been illegally transported to neighbouring countries on the promise of high-paying jobs, which turn out to be scams. When you re-enter Thailand you may then be detained while your immigration status is validated.\nThere have been incidents of:\n- passports confiscated by scammers\n- victims being held in poor living conditions\n- coercion into undertaking wider online scamming activity\n- pressure to make large payments to be released from sham jobs\nLaws and cultural differences\nThe British Embassy in Bangkok’s video talks about what to be aware of when living or travelling in Thailand:\n- Facebook – visiting Thailand video\n- X – visiting Thailand video\nCriticising the Thai monarchy\nCriticising the Thai monarchy (‘lèse-majesté’) is illegal. The law can be interpreted broadly and carries a long prison sentence. British and Thai journalists, human rights defenders and members of the public have faced charges for making political comments or sharing articles online that could be interpreted as being negative towards the institution of the Thai monarchy. The law also covers any accusations about members of the Thai Royal Family, past and present.\nImages on social media\nPosting images of people drinking alcohol or wearing clothing considered inappropriate can be illegal. Both the person who uploaded the images and the people in them could be fined or imprisoned.\nBusiness and property ownership\nThai authorities have increased enforcement against unlawful business ownership arrangements involving foreign nationals. This includes the use of Thai nationals as ‘nominee’ and majority shareholders, where a foreign national provides the funding for, or exercises control over, a business or property ownership arrangement.\nIf you are considering buying property, investing in a business or setting up a company in Thailand, make sure you understand local laws and seek independent legal advice. If you already own a business or have property-related investments in Thailand, consider reviewing your ownership arrangements with a qualified legal adviser to ensure they comply with Thai law. Those found to be operating in breach of Thai business laws may face arrest, fines, deportation or other legal penalties.\nDeportation\nOn 28 August 2026, Thailand introduced new deportation regulations. Foreign nationals may be deported without the need for a criminal conviction if the Thai authorities determine that their conduct is contrary to public order, public morals or the wellbeing of the Thai people. Those who are deported may also face restrictions on returning to Thailand. You should comply with all local laws and regulations and follow instructions issued by Thai authorities.\nDrones\nIt is illegal to fly a drone in Thailand if it is not registered. You must register your drone with Thailand’s National Broadcasting and Telecommunications Commission (NBTC) within 30 days of entering Thailand or purchasing a drone in Thailand even if you do not intend to fly it.\nThe regulations apply to all drones, including those for recreational use. The fine for an unregistered drone with the NBTC is 100,000 baht or five years imprisonment or both.\nGambling – playing cards\nThailand has strict laws on gambling. Under the Playing Cards Act (1943) it is illegal to carry over one hundred and twenty playing cards. Violation of the Act could lead to prosecution, a fine, or even imprisonment.\nPersonal ID\nPolice may ask to check your passport. If you do not have it with you, you could be asked to produce it within 24 hours at a police station. Usually, a copy of the photo page of your passport will be sufficient.\nSmoking and e-cigarette bans\nIt’s illegal to smoke in public with a fine of up to 5,000 Thai baht. It is illegal to possess or use any vape, e-cigarette, pod, e-liquid, or heat-not-burn device in Thailand. Offences can lead to confiscation, heavy fines (typically 5,000–30,000 Thai bhat), detention, and court proceedings. You may be required to remain in Thailand until the case has been finalised. There are no exceptions for tourists or for personal use.\nAlcohol sale restrictions\nThe sale of alcohol is restricted between midnight and 11am. This does not apply to licensed hotels, international airport terminals or authorised entertainment venues. Exercise caution when purchasing or consuming alcohol in public places during restricted hours and check with venue owners or shop sellers. Failure to comply could result in a fine.\nIllegal drugs and prison sentences\nThailand has strict laws against drug use, possession and trafficking. Possessing small quantities of illegal substances can lead to heavy fines or imprisonment. Possessing Class A drugs can lead to the death penalty.\nConditions in prisons and other detention facilities in Thailand are harsh, with limited access to healthcare. Detainees have died in custody.\nSome British nationals have suffered severe psychiatric problems because of drug use, sometimes leading to suicide.\nCannabis\nCannabis laws in Thailand are strictly enforced and have changed in recent years. You must follow local regulations on possession, use and export.\nCannabis use in Thailand is restricted to medical purposes only. You must not buy, possess or use it without a Thai-issued medical prescription, which is limited to a 30-day supply. Recreational use remains illegal.\nIt is illegal to take cannabis out of Thailand without the appropriate export permission from the authorities.\nAttempting to take cannabis out of Thailand will result in penalties, including fines starting at 30,000 Thai baht per kilogram (about £684 per kg). If you do not pay, you will be detained or imprisoned. You will also be placed on an immigration watchlist affecting future travel to Thailand.\nCannabis is illegal in many countries. If you carry it when arriving in, or transiting through, another country, you risk arrest and serious penalties, including long prison sentences.\nLGBT+ travellers\nThailand is generally a safe place for LGBT+ travellers. Thailand legalised same-sex marriage in January 2025. Read more advice for LGBT+ travellers .\nWildlife, animal products and souvenirs\nIt’s illegal to buy, sell, kill or capture any protected wild animal or trade its parts without a licence.\nOutdoor activities and adventure tourism\nElephant treks\nElephant treks can be dangerous, especially if elephants are mistreated or not handled properly. Use a reliable, licensed tour guide. British nationals have been seriously injured and killed because handlers have lost control of the elephant.\nSwimming safety\nTake care when swimming off coastal areas, especially during monsoon season. People have drowned in strong riptides. Thailand has lifeguards on duty at designated beaches and operates a flag system for safe swimming. Follow all warning signs, especially red flags.\nSee water safety on holiday from the Royal Life Saving Society.\nJellyfish can swim close to the shore, particularly during the rainy season from May to October. Jellyfish stings can be fatal. Take local advice from your hotel and dive centres.\nTake care when swimming, diving, kayaking or white water rafting in rivers or close to waterfalls, particularly in the rainy season. Currents can be extremely strong.\nSee ⁠ watersports safety advice from the Royal Society for the Prevention of Accidents (ROSPA).\nScuba diving\nDiving schools may have limited resources and do not always observe safety and maintenance standards. Always:\n- ask to see a dive operator’s credentials\n- check the conditions on your insurance policy – some policies require dive instructors to have certain qualifications\n- make sure safety equipment looks to be in good condition\n- make sure oxygen is available on the boat\n- ask about safety precautions, including the ability to transfer divers to a hyperbaric chamber\nIf you have not had any previous diving experience, check what to do if something goes wrong, including how to call for help while at sea.\nTransport risks\nRoad travel\nThailand has a high number of road traffic accidents, particularly with motorcycles. The World Health Organisation (WHO) ranks Thailand as one of the world’s deadliest countries for fatalities on motorcycles .\nIf you are planning to drive in Thailand, see information on driving abroad . You’ll need to carry both the 1968 version of the international driving permit ( IDP ) and your UK driving licence while driving. You cannot buy an IDP outside the UK, so get one before you travel.\nIf you live in Thailand, you can apply for a Thai driving licence using your UK driving licence.\nCar and motorcycle hire\nMotorcycles and scooters for hire in tourist areas are often unregistered and cannot be used legally on a public road. Before you hire a vehicle, make sure your travel insurance covers you and check the small print of the lease agreement, paying particular attention to any limits on engine size and necessary licenses. Many travel insurance policies expect you to hold the correct UK licence for the type of car, motorbike or scooter you intend to drive abroad. This means that if you wouldn’t be legally permitted to drive it in the UK, your insurer may not cover you for driving it in Thailand.\nBy law, you must wear a helmet when riding a motorcycle.\nIf you drive a car or ride a motorcycle in Thailand without a valid licence, it could invalidate your travel insurance and you’ll be unable to claim if you have an accident or injury.\nAir safety\nNok Air has been suspended from operating international flights due to safety concerns by Thailand’s Civil Aviation Authority, though still operates domestically within Thailand.\nSea travel\nThere are many passenger boat services operating between the mainland and islands. Boats can sink or collide, which has led to fatalities, including of British nationals. Accidents are usually due to:\n- overloading\n- poor maintenance\n- rough seas, particularly during monsoon season\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nRainy season\nThe rainy season is generally from May to October. In Koh Samui and south-east Thailand it is usually from November to March. However, weather patterns have become increasingly unpredictable and periods of intense rainfall can occur across Thailand.\nHeavy rainfall can cause flash flooding, landslides and disruption to transport, particularly in northern, north-eastern and mountainous areas. Conditions can change rapidly and may result in road closures and local travel disruption. Lakes, caves and waterfalls are particularly at risk of dangerous flash flooding.\nFollow local authority advice and monitor the Thai Meteorological Department for weather warnings.\nEarthquakes\nEarthquakes and tremors are a risk in northern Thailand. Earthquake Track lists recent activity.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "d5cc1689c0c4062b1e338e358dec202f1d75273f1c738ff6d90d5266210e1d6c",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:36:09.050885+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Thailand",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-14T00:00:00+00:00",
+        "updated_at": "2026-09-28T06:10:02+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all but essential travel to parts of Thailand.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks",
+          "text": "This section has safety advice for regions of Thailand. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "Thailand-Malaysia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks#thailand-malaysia-border-",
+          "text": "FCDO advises against all but essential travel to parts of the south, near the Thailand-Malaysia border:\n- Pattani Province\n- Yala Province\n- Narathiwat Province\n- The districts of Chana, Thepa, Na Thawi and Saba Yoi in southern Songkhla Province\nFCDO also advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through these provinces.\nThis is due to regular attacks in the provinces by the border with Malaysia. See Safety and security ."
+        },
+        {
+          "heading": "Thailand-Cambodia border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks#thailand-cambodia-border",
+          "text": "In July 2025, Thailand and Cambodia fought along parts of the border. The fighting included the use of rocket and artillery fire. Tensions remain and fighting erupted again at various points along the border in early December. Land borders and crossings between Thailand and Cambodia continue to be suspended. Some tourist destinations in border areas such as the Khao Phra Wihan/Preah Vihear temple, the Ta Kwai/Ta Krabey temple and the Ta Muen Thom/Tamone Thom temple are closed.\nThere are also unexploded landmines in the border area.\nFCDO advises against all but essential travel to within 20km of the land border with Cambodia."
+        },
+        {
+          "heading": "Thailand-Laos border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks#thailand-laos-border",
+          "text": "Not all land border crossings into Laos are open to foreign nationals. Even if the border crossing is open, you may need to get a visa for Laos in advance. Check the entry requirements in the Laos travel advice . Follow the instructions of local authorities and be vigilant in the border areas."
+        },
+        {
+          "heading": "Thailand-Myanmar border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/thailand/regional-risks#thailand-myanmar-border",
+          "text": "The security situation in Myanmar is unpredictable and liable to change without notice. See Myanmar travel advice ."
+        }
+      ],
+      "text": "This section has safety advice for regions of Thailand. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nThailand-Malaysia border\nFCDO advises against all but essential travel to parts of the south, near the Thailand-Malaysia border:\n- Pattani Province\n- Yala Province\n- Narathiwat Province\n- The districts of Chana, Thepa, Na Thawi and Saba Yoi in southern Songkhla Province\nFCDO also advises against all but essential travel on the Hat Yai to Padang Besar train line that runs through these provinces.\nThis is due to regular attacks in the provinces by the border with Malaysia. See Safety and security .\nThailand-Cambodia border\nIn July 2025, Thailand and Cambodia fought along parts of the border. The fighting included the use of rocket and artillery fire. Tensions remain and fighting erupted again at various points along the border in early December. Land borders and crossings between Thailand and Cambodia continue to be suspended. Some tourist destinations in border areas such as the Khao Phra Wihan/Preah Vihear temple, the Ta Kwai/Ta Krabey temple and the Ta Muen Thom/Tamone Thom temple are closed.\nThere are also unexploded landmines in the border area.\nFCDO advises against all but essential travel to within 20km of the land border with Cambodia.\nThailand-Laos border\nNot all land border crossings into Laos are open to foreign nationals. Even if the border crossing is open, you may need to get a visa for Laos in advance. Check the entry requirements in the Laos travel advice . Follow the instructions of local authorities and be vigilant in the border areas.\nThailand-Myanmar border\nThe security situation in Myanmar is unpredictable and liable to change without notice. See Myanmar travel advice .",
+      "text_sha256": "ca7e62f7ce37dd6e8afaa084ab4a4be36b292bf1b5e8e96de9999ec574130357",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security"
+      },
+      "collected_at": "2026-10-11T16:36:09.359165+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

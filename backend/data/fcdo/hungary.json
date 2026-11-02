@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "country_slug": "hungary",
+  "country": "Hungary",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/hungary",
+  "collected_at": "2026-10-27T22:15:39.736806+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-28T00:00:00+00:00",
+    "updated_at": "2026-09-23T16:27:57+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Hungary",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/hungary",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-28T00:00:00+00:00",
+        "updated_at": "2026-09-23T16:27:57+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Removal of information about restrictions to LGBT+ marches and events ('Safety and security' page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "18dd076351e91d6bb5973900eba96b2886a06147cbd928ca94e042e339c5a970",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:15:39.014129+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Hungary",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-28T00:00:00+00:00",
+        "updated_at": "2026-09-23T16:27:57+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Hungary",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#terrorism-in-hungary",
+          "text": "Terrorist attacks in Hungary cannot be ruled out."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#political-situation",
+          "text": "Political demonstrations can be held in Budapest and across Hungary. Rallies often take place on important national holidays, such as 15 March (anniversary of 1848 Revolution) and 23 October (anniversary of 1956 anti-Soviet Uprising). Peaceful demonstrations have sometimes turned violent. Move away from large crowds and monitor local media to help you avoid organised demonstrations."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "Tourists can be targets for petty crime. Bag-snatching and pickpocketing are common, especially in Budapest and other cities.\nStreet crime is more likely:\n- on busy public transport\n- in train stations\n- at markets\n- in places with high numbers of tourists\nWhen travelling by train keep a close watch on your baggage, especially as the train pulls into a station.\nLeave your car or motorbike in a secure location if possible to reduce the risk of it being stolen. Theft from parked vehicles is common, so always put bags out of sight and do not store valuable items in your car."
+        },
+        {
+          "heading": "Scams when paying bills",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#scams-when-paying-bills",
+          "text": "Some bars, clubs and restaurants might charge high amounts for food and drink. Tourists have been taken to cashpoints with demands for the money to pay the bill. Always ask to see the menu and price list before ordering food and check your bill carefully before paying. Be wary of establishments where menus do not properly display prices. Report any incidents to the police.\nSome taxi drivers are part of these frauds. They may receive a commission to recommend certain bars, clubs and restaurants to passengers. If a taxi driver offers to take you to a bar or club, or you are approached on the street with an invitation, be cautious. Use taxis from a reputable local company."
+        },
+        {
+          "heading": "Bank card fraud",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#bank-card-fraud",
+          "text": "Use official ATMs or banks. Do not change money on the street.\nFraudsters can steal your card details without you noticing. Use ATMs inside banks if possible, and check ATMs on the street for signs of tampering. Keep cards in sight when paying in shops and restaurants. Read more about how to avoid bank card fraud ."
+        },
+        {
+          "heading": "Drink spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#drink-spiking",
+          "text": "There have been reports of drinks being spiked, particularly in Budapest’s bars. If your drink is spiked it can make you vulnerable – for example to assault or robbery. Buy your own drinks and keep sight of them."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#personal-id",
+          "text": "Always carry your passport. You must show ID if the police ask for it, and a copy is not acceptable."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Hungary have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#lgbttravellers",
+          "text": "Same-sex sexual activity is legal in Hungary. Budapest is generally tolerant and open. Outside of Budapest, showing affection in public may receive unwanted attention. Read more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Festivals",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#festivals",
+          "text": "If you are going to a summer music festival in Hungary, see FCDO ’s travel checklist for festivals in Europe ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Public transport",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#public-transport",
+          "text": "On the Metro, you must validate your ticket at the entrance to the station. On buses, trams or trolley buses, you must validate your ticket immediately after boarding. Remember to:\n- keep your ticket until the end of your journey, as ticket inspectors can ask to see it at any time\n- validate a new ticket each time you change lines or mode of transport\n- get a special ticket for the night service network\nYou could get a fine if you do not follow the rules of the transport ticket system. See more information on ticket conditions from the Budapest Transport Authority ."
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Hungary, see information on driving abroad and check the rules of the road in the RAC’s Hungary guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Hungary. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Hungary, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nCheck the information about driving if you’re resident in Hungary ."
+        },
+        {
+          "heading": "Driving regulations",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#driving-regulations",
+          "text": "Hungary has a no-alcohol driving policy. It is illegal to drink any alcohol and then drive in Hungary.\nYou must use dipped headlights on roads outside towns even in daytime."
+        },
+        {
+          "heading": "Roads that require an e-vignette (toll)",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#roads-that-require-an-e-vignette-toll",
+          "text": "If you want to use major highways in Hungary, you must buy a motorway e-vignette in advance of your journey. The vignette is a form of electronic toll. If you use the roads without buying an e-vignette, you will get a fine."
+        },
+        {
+          "heading": "Transporting humanitarian or medical aid",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#transporting-humanitarian-or-medical-aid",
+          "text": "If you are planning to transit through Hungary with consignments of humanitarian aid or medical aid, contact the Hungarian Embassy in the UK in advance to apply for a waiver of normal haulage fees."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#rail-travel",
+          "text": "Take care when travelling by train and keep your belongings in sight. Take extra care on night trains. Never leave bags unattended. Travel with companions where possible and lock your compartment from the inside."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/hungary/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou can access local forecasts and weather warnings for Hungary. Follow the instructions of local authorities."
+        }
+      ],
+      "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Hungary\nTerrorist attacks in Hungary cannot be ruled out.\nPolitical situation\nPolitical demonstrations can be held in Budapest and across Hungary. Rallies often take place on important national holidays, such as 15 March (anniversary of 1848 Revolution) and 23 October (anniversary of 1956 anti-Soviet Uprising). Peaceful demonstrations have sometimes turned violent. Move away from large crowds and monitor local media to help you avoid organised demonstrations.\nCrime\nProtecting yourself and your belongings\nTourists can be targets for petty crime. Bag-snatching and pickpocketing are common, especially in Budapest and other cities.\nStreet crime is more likely:\n- on busy public transport\n- in train stations\n- at markets\n- in places with high numbers of tourists\nWhen travelling by train keep a close watch on your baggage, especially as the train pulls into a station.\nLeave your car or motorbike in a secure location if possible to reduce the risk of it being stolen. Theft from parked vehicles is common, so always put bags out of sight and do not store valuable items in your car.\nScams when paying bills\nSome bars, clubs and restaurants might charge high amounts for food and drink. Tourists have been taken to cashpoints with demands for the money to pay the bill. Always ask to see the menu and price list before ordering food and check your bill carefully before paying. Be wary of establishments where menus do not properly display prices. Report any incidents to the police.\nSome taxi drivers are part of these frauds. They may receive a commission to recommend certain bars, clubs and restaurants to passengers. If a taxi driver offers to take you to a bar or club, or you are approached on the street with an invitation, be cautious. Use taxis from a reputable local company.\nBank card fraud\nUse official ATMs or banks. Do not change money on the street.\nFraudsters can steal your card details without you noticing. Use ATMs inside banks if possible, and check ATMs on the street for signs of tampering. Keep cards in sight when paying in shops and restaurants. Read more about how to avoid bank card fraud .\nDrink spiking\nThere have been reports of drinks being spiked, particularly in Budapest’s bars. If your drink is spiked it can make you vulnerable – for example to assault or robbery. Buy your own drinks and keep sight of them.\nLaws and cultural differences\nPersonal ID\nAlways carry your passport. You must show ID if the police ask for it, and a copy is not acceptable.\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Hungary have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex sexual activity is legal in Hungary. Budapest is generally tolerant and open. Outside of Budapest, showing affection in public may receive unwanted attention. Read more advice for LGBT+ travellers .\nOutdoor activities and adventure tourism\nFestivals\nIf you are going to a summer music festival in Hungary, see FCDO ’s travel checklist for festivals in Europe .\nTransport risks\nPublic transport\nOn the Metro, you must validate your ticket at the entrance to the station. On buses, trams or trolley buses, you must validate your ticket immediately after boarding. Remember to:\n- keep your ticket until the end of your journey, as ticket inspectors can ask to see it at any time\n- validate a new ticket each time you change lines or mode of transport\n- get a special ticket for the night service network\nYou could get a fine if you do not follow the rules of the transport ticket system. See more information on ticket conditions from the Budapest Transport Authority .\nRoad travel\nIf you are planning to drive in Hungary, see information on driving abroad and check the rules of the road in the RAC’s Hungary guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Hungary. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Hungary, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nCheck the information about driving if you’re resident in Hungary .\nDriving regulations\nHungary has a no-alcohol driving policy. It is illegal to drink any alcohol and then drive in Hungary.\nYou must use dipped headlights on roads outside towns even in daytime.\nRoads that require an e-vignette (toll)\nIf you want to use major highways in Hungary, you must buy a motorway e-vignette in advance of your journey. The vignette is a form of electronic toll. If you use the roads without buying an e-vignette, you will get a fine.\nTransporting humanitarian or medical aid\nIf you are planning to transit through Hungary with consignments of humanitarian aid or medical aid, contact the Hungarian Embassy in the UK in advance to apply for a waiver of normal haulage fees.\nRail travel\nTake care when travelling by train and keep your belongings in sight. Take extra care on night trains. Never leave bags unattended. Travel with companions where possible and lock your compartment from the inside.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou can access local forecasts and weather warnings for Hungary. Follow the instructions of local authorities.",
+      "text_sha256": "ce57c73685164c7faa27d8a74b7fb1cd92841bfeab647091b494d39c470a6b1a",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:15:39.736788+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

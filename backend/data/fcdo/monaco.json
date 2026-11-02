@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "country_slug": "monaco",
+  "country": "Monaco",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/monaco",
+  "collected_at": "2026-10-27T22:16:24.236788+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2012-12-27T00:00:00+00:00",
+    "updated_at": "2025-12-10T13:45:13+00:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Monaco",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2012-12-27T00:00:00+00:00",
+        "updated_at": "2025-12-10T13:45:13+00:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about dual nationals returning to the UK (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "addc8e8680868ab918a5ae0d1baa82e0828b884ab8e38584eecc2504a63c2e8c",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:16:23.540454+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Monaco",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2012-12-27T00:00:00+00:00",
+        "updated_at": "2025-12-10T13:45:13+00:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Monaco",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#terrorism-in-monaco",
+          "text": "Although there’s no recent history of terrorism in Monaco, attacks cannot be ruled out."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "Street crime is rare, but take sensible precautions to protect your passport and valuables.\nThefts have happened on trains to and from Monaco, and at Nice airport, particularly at the car rental parks where bags have been stolen while drivers are loading their cars."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Dress code",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#dresscode",
+          "text": "You could get a fine if you walk around in swimsuits, stripped to the waist, or barefoot, apart from on beaches and in bathing areas."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Swimming",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#swimming",
+          "text": "Get local advice before swimming in the sea, especially if you see jellyfish.\nSee water safety on holiday from the Royal Life Saving Society."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/monaco/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Monaco, see information on driving abroad and check the rules of the road in the RAC’s Monaco guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both the 1968 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP .\nCheck if you need a UK sticker to drive your car outside the UK ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Monaco\nAlthough there’s no recent history of terrorism in Monaco, attacks cannot be ruled out.\nCrime\nProtecting yourself and your belongings\nStreet crime is rare, but take sensible precautions to protect your passport and valuables.\nThefts have happened on trains to and from Monaco, and at Nice airport, particularly at the car rental parks where bags have been stolen while drivers are loading their cars.\nLaws and cultural differences\nDress code\nYou could get a fine if you walk around in swimsuits, stripped to the waist, or barefoot, apart from on beaches and in bathing areas.\nOutdoor activities and adventure tourism\nSwimming\nGet local advice before swimming in the sea, especially if you see jellyfish.\nSee water safety on holiday from the Royal Life Saving Society.\nTransport risks\nRoad travel\nIf you are planning to drive in Monaco, see information on driving abroad and check the rules of the road in the RAC’s Monaco guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both the 1968 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP .\nCheck if you need a UK sticker to drive your car outside the UK .",
+      "text_sha256": "f2a40986d604d35e309c1556f98fe35625ecc07218743c0e924c67ca179db628",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:16:24.236769+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "country_slug": "serbia",
+  "country": "Serbia",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/serbia",
+  "collected_at": "2026-10-27T22:17:17.388973+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-24T00:00:00+00:00",
+    "updated_at": "2026-10-22T10:20:25+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Serbia",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/serbia",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-24T00:00:00+00:00",
+        "updated_at": "2026-10-22T10:20:25+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "New information about Serbian parliamentary elections taking place on 25 October (‘Warnings and insurance’ and ‘Safety and security’ pages).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Parliamentary elections",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia#parliamentary-elections",
+          "text": "Parliamentary elections will take place in Serbia on Sunday 25 October 2026.\nPolitical demonstrations and large gatherings are taking place in Belgrade and other towns and cities in the run up to the elections. Demonstrations may also take place on election day and the days after. They can be organised at short notice and cause significant disruption, including to public transport and mobile phone networks.\nPlan ahead to avoid disruption. Check with your travel provider and monitor local and international media for the latest information. See political situation ."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Parliamentary elections\nParliamentary elections will take place in Serbia on Sunday 25 October 2026.\nPolitical demonstrations and large gatherings are taking place in Belgrade and other towns and cities in the run up to the elections. Demonstrations may also take place on election day and the days after. They can be organised at short notice and cause significant disruption, including to public transport and mobile phone networks.\nPlan ahead to avoid disruption. Check with your travel provider and monitor local and international media for the latest information. See political situation .\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "f92eaf36886dafade43b12fd1d6559fb2861bd40a267f38888b2773c13c7ebc9",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:17.086154+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Serbia",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-24T00:00:00+00:00",
+        "updated_at": "2026-10-22T10:20:25+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Serbia",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#terrorism-in-serbia",
+          "text": "Terrorist attacks in Serbia cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreigners. Terrorists may target religious sites, including churches. There may be increased security in place during festive periods and other major events that might attract large crowds. Remain vigilant and follow the advice of the local authorities.\nIn June 2024, a lone attacker fired at a police officer with a crossbow outside the Israeli Embassy in the Savski Venac area of Belgrade."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#political-situation",
+          "text": "Mass gatherings and demonstrations are taking place in Belgrade and other towns and cities. These can happen at short notice and cause significant disruption, including to public transport and mobile phone networks. Most gatherings are peaceful but there is the potential for things to escalate quickly. Some demonstrations have turned violent. To reduce your personal risk, including possible injury:\n- keep up to date with local developments\n- plan ahead to avoid disruption\n- keep a reasonable amount of cash with you in case there is a disruption to electronic payment networks\n- ensure mobile phones, power banks and other important devices are charged and ready for use\n- stay away from areas where protests or demonstrations are taking place\n- leave the area immediately should you encounter disorderly crowds or a violent situation"
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "Take sensible precautions to protect yourself from street crime, particularly in larger cities. Pickpockets work in tourist areas, airports, on public transport and at motorway service stations.\nCriminals may assume that foreigners are carrying large amounts of cash. Four-wheel-drive and luxury vehicles are also common targets."
+        },
+        {
+          "heading": "Sporting events",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#sporting-events",
+          "text": "Some sporting events have had incidents of violence and petty crime. Incidents are common, particularly in and around derby matches between Red Star and Partizan in Belgrade. Take extra care in and around stadiums when matches are taking place.\nThere may be a significant delay in leaving venues due to security protocols to separate fans. Transport may be disrupted. Buses are usually provided for ‘away’ supporters at international football matches – this can be the most convenient way of travelling to and from the stadium.\nThe officials will want to discourage conflict between fans. If you try to gain access to the home end of the stadium, but are clearly supporting the away team, you may not be allowed entry, or be removed from the stadium."
+        },
+        {
+          "heading": "Unexploded landmines and bombs",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#unexploded-landmines-and-bombs",
+          "text": "There is still some danger from unexploded landmines and bombs from the 1999 Kosovo conflict. Most of the affected areas are in the mountains to the north and east of Kosovo. Take special care in these areas and keep to marked roads.\nThick vegetation covers most of the dangerous areas. Do not touch anything suspicious and report it to the police."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#personal-id",
+          "text": "You must always carry your passport or – if you are a resident – your ID card for identification purposes. Keep a copy separately in a safe place."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#illegal-drugs",
+          "text": "There are strict penalties for possessing and trafficking drugs, including cannabis.\nAirports in Serbia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Using cameras in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#using-cameras-in-secure-areas",
+          "text": "Taking photographs of military and police installations, personnel or vehicles anywhere in Serbia may lead to arrest or difficulties with the authorities."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity is legal in Serbia, and there are anti-discrimination laws. There are LGBT+ friendly hostels, clubs and other events in Belgrade. However, the level of public prejudice against LGBT+ people is still relatively high. Showing affection in public could result in unwanted attention.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Serbia, see information on driving abroad and check the rules of the road in the RAC’s Serbia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive with a UK photocard driving licence for a series of short visits up to a year, or for a single stay of up to 6 months.\nYou may find it helpful to have the 1968 version of the international driving permit as Serbian police will be able to recognise it.\nIf you’re staying longer than 6 months, you must get a local licence."
+        },
+        {
+          "heading": "Road conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#road-conditions",
+          "text": "The general standard of roads in Serbia varies widely. Roads are worse in rural areas, especially after bad weather. One particularly dangerous road is the Ibarska Magistrala (linking Belgrade, via Čačak and Užice, to Montenegro).\nDial 1987 for roadside assistance."
+        },
+        {
+          "heading": "Car hire",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#car-hire",
+          "text": "Many Serbian car hire firms will not allow you to drive their vehicles into Kosovo, Albania or Bulgaria because of security concerns. There have been some incidents where Serbian registered cars have been vandalised, or in some cases set on fire, in more isolated areas of Kosovo."
+        },
+        {
+          "heading": "Bringing a vehicle into Serbia",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#bringing-a-vehicle-into-serbia",
+          "text": "If you are bringing a vehicle into Serbia, you must have vehicle registration and ownership documents and a locally valid insurance policy .\nCheck if you need a UK sticker to drive your car outside the UK ."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#taxis",
+          "text": "You should only use registered taxis – look for a municipal registration number alongside the cab number. Instead of hailing a taxi, you can call one of the radio taxi phone numbers – most operators speak English.\nSee more information about taxis and public transport from the Belgrade Tourism Organisation."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#rail-travel",
+          "text": "Trains can be slow, particularly in winter when there are often long delays. Each carriage has an attendant, and local police may carry out random ID checks.\nThieves operate on trains, so take particular care that passports and other valuables are safe. On overnight trains, lock your sleeping berth from the inside for safety."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Wildfires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#wildfires",
+          "text": "Wildfires are possible in Serbia from April to October due to the dry and hot weather. Wildfires are highly dangerous and unpredictable. You should:\n- take care when visiting or driving through countryside\n- make sure cigarette ends are properly extinguished\n- not light fires or barbecues except in designated and marked areas\n- not leave any rubbish\nIf you see a wildfire, call the emergency services on 112. Follow any advice from the police or local authorities."
+        },
+        {
+          "heading": "Flooding",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#flooding",
+          "text": "Parts of Serbia can flood after heavy rain. See flood warnings from the Serbian Hydrometeorological Service . If floods affect your area, follow the instructions of the Serbian authorities."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/serbia/safety-and-security#earthquakes",
+          "text": "There is a risk of earthquakes in Serbia, and earth tremors are common. Serious earthquakes are less frequent but can occur. The US Federal Emergency Management Agency has advice on what to before, during and after an earthquake ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Serbia\nTerrorist attacks in Serbia cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreigners. Terrorists may target religious sites, including churches. There may be increased security in place during festive periods and other major events that might attract large crowds. Remain vigilant and follow the advice of the local authorities.\nIn June 2024, a lone attacker fired at a police officer with a crossbow outside the Israeli Embassy in the Savski Venac area of Belgrade.\nPolitical situation\nMass gatherings and demonstrations are taking place in Belgrade and other towns and cities. These can happen at short notice and cause significant disruption, including to public transport and mobile phone networks. Most gatherings are peaceful but there is the potential for things to escalate quickly. Some demonstrations have turned violent. To reduce your personal risk, including possible injury:\n- keep up to date with local developments\n- plan ahead to avoid disruption\n- keep a reasonable amount of cash with you in case there is a disruption to electronic payment networks\n- ensure mobile phones, power banks and other important devices are charged and ready for use\n- stay away from areas where protests or demonstrations are taking place\n- leave the area immediately should you encounter disorderly crowds or a violent situation\nCrime\nProtecting yourself and your belongings\nTake sensible precautions to protect yourself from street crime, particularly in larger cities. Pickpockets work in tourist areas, airports, on public transport and at motorway service stations.\nCriminals may assume that foreigners are carrying large amounts of cash. Four-wheel-drive and luxury vehicles are also common targets.\nSporting events\nSome sporting events have had incidents of violence and petty crime. Incidents are common, particularly in and around derby matches between Red Star and Partizan in Belgrade. Take extra care in and around stadiums when matches are taking place.\nThere may be a significant delay in leaving venues due to security protocols to separate fans. Transport may be disrupted. Buses are usually provided for ‘away’ supporters at international football matches – this can be the most convenient way of travelling to and from the stadium.\nThe officials will want to discourage conflict between fans. If you try to gain access to the home end of the stadium, but are clearly supporting the away team, you may not be allowed entry, or be removed from the stadium.\nUnexploded landmines and bombs\nThere is still some danger from unexploded landmines and bombs from the 1999 Kosovo conflict. Most of the affected areas are in the mountains to the north and east of Kosovo. Take special care in these areas and keep to marked roads.\nThick vegetation covers most of the dangerous areas. Do not touch anything suspicious and report it to the police.\nLaws and cultural differences\nPersonal ID\nYou must always carry your passport or – if you are a resident – your ID card for identification purposes. Keep a copy separately in a safe place.\nIllegal drugs\nThere are strict penalties for possessing and trafficking drugs, including cannabis.\nAirports in Serbia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nUsing cameras in secure areas\nTaking photographs of military and police installations, personnel or vehicles anywhere in Serbia may lead to arrest or difficulties with the authorities.\nLGBT+ travellers\nSame-sex sexual activity is legal in Serbia, and there are anti-discrimination laws. There are LGBT+ friendly hostels, clubs and other events in Belgrade. However, the level of public prejudice against LGBT+ people is still relatively high. Showing affection in public could result in unwanted attention.\nRead more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Serbia, see information on driving abroad and check the rules of the road in the RAC’s Serbia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive with a UK photocard driving licence for a series of short visits up to a year, or for a single stay of up to 6 months.\nYou may find it helpful to have the 1968 version of the international driving permit as Serbian police will be able to recognise it.\nIf you’re staying longer than 6 months, you must get a local licence.\nRoad conditions\nThe general standard of roads in Serbia varies widely. Roads are worse in rural areas, especially after bad weather. One particularly dangerous road is the Ibarska Magistrala (linking Belgrade, via Čačak and Užice, to Montenegro).\nDial 1987 for roadside assistance.\nCar hire\nMany Serbian car hire firms will not allow you to drive their vehicles into Kosovo, Albania or Bulgaria because of security concerns. There have been some incidents where Serbian registered cars have been vandalised, or in some cases set on fire, in more isolated areas of Kosovo.\nBringing a vehicle into Serbia\nIf you are bringing a vehicle into Serbia, you must have vehicle registration and ownership documents and a locally valid insurance policy .\nCheck if you need a UK sticker to drive your car outside the UK .\nTaxis\nYou should only use registered taxis – look for a municipal registration number alongside the cab number. Instead of hailing a taxi, you can call one of the radio taxi phone numbers – most operators speak English.\nSee more information about taxis and public transport from the Belgrade Tourism Organisation.\nRail travel\nTrains can be slow, particularly in winter when there are often long delays. Each carriage has an attendant, and local police may carry out random ID checks.\nThieves operate on trains, so take particular care that passports and other valuables are safe. On overnight trains, lock your sleeping berth from the inside for safety.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nWildfires\nWildfires are possible in Serbia from April to October due to the dry and hot weather. Wildfires are highly dangerous and unpredictable. You should:\n- take care when visiting or driving through countryside\n- make sure cigarette ends are properly extinguished\n- not light fires or barbecues except in designated and marked areas\n- not leave any rubbish\nIf you see a wildfire, call the emergency services on 112. Follow any advice from the police or local authorities.\nFlooding\nParts of Serbia can flood after heavy rain. See flood warnings from the Serbian Hydrometeorological Service . If floods affect your area, follow the instructions of the Serbian authorities.\nEarthquakes\nThere is a risk of earthquakes in Serbia, and earth tremors are common. Serious earthquakes are less frequent but can occur. The US Federal Emergency Management Agency has advice on what to before, during and after an earthquake .",
+      "text_sha256": "db4115be7e976f1b2763446449c699ee6c3f4ed605b3d43f4cea0c515011b9a1",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:17:17.388957+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

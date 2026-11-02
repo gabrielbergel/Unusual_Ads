@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "country_slug": "ukraine",
+  "country": "Ukraine",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/ukraine",
+  "collected_at": "2026-10-27T22:17:59.698115+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-22T00:00:00+00:00",
+    "updated_at": "2026-10-02T09:30:25+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of Ukraine.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    },
+    {
+      "text": "FCDO advises against all but essential travel to parts of Ukraine.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Ukraine",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-22T00:00:00+00:00",
+        "updated_at": "2026-10-02T09:30:25+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information about the Russian invasion of Ukraine ('Warnings and insurance' page).",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth and Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#areas-where-fcdo-advises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "Crimea",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#crimea",
+          "text": "FCDO advises against all travel to Crimea."
+        },
+        {
+          "heading": "Border with Belarus",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#border-with-belarus-",
+          "text": "FCDO advises against all travel to within 50km of the border with Belarus in the following regions:\n- Volyn\n- Rivne\n- Zhytomyr\nThis is due to the ongoing presence of Russian and Belarusian military and security personnel on the Belarusian side of the border."
+        },
+        {
+          "heading": "All other regions of Ukraine",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#all-other-regions-of-ukraine",
+          "text": "FCDO advises against all travel to all other regions of Ukraine (with the exception of some Western regions; see below)."
+        },
+        {
+          "heading": "Areas where FCDO advises against all but essential travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#areas-where-fcdo-advises-against-all-but-essential-travel",
+          "text": "FCDO advises against all but essential travel to the following regions in western Ukraine:"
+        },
+        {
+          "heading": "All parts:",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against all but essential travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#all-parts",
+          "text": "- Zakarpattia\n- Ivano-Frankivsk\n- Ternopil\n- Chernivtsi\n- Lviv"
+        },
+        {
+          "heading": "Parts further than 50km from the border with Belarus:",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against all but essential travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#parts-further-than-50km-from-the-border-with-belarus",
+          "text": "(see Border with Belarus above)\n- Volyn\n- Rivne\n- Zhytomyr"
+        },
+        {
+          "heading": "Russian invasion of Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#russian-invasion-of-ukraine",
+          "text": "Russia continues to invade Ukraine. Russian missile and drone attacks take place frequently across the country. Attacks have killed and injured civilians and caused significant damage to civilian infrastructure, including residential, energy, industrial, rail and other related facilities. Russian military activity has intensified over the past year. Civilian casualties between January and August 2026 exceeded the total recorded in 2025.\nThere is an ongoing risk of harm to British nationals from Russian attacks across Ukraine, including from missiles and drones that hit unintended targets or from falling debris. While these are more frequent where FCDO advises against all travel, they can and do also happen in the western regions, where FCDO advises against all but essential travel.\nBritish nationals should exercise heightened awareness and be prepared to take shelter immediately when an air alert is announced. Be extra vigilant whilst travelling in urban centres.\nRussian missile and drone attacks have struck government and civilian infrastructure across Ukraine, including public buildings, energy facilities, transport hubs, other critical infrastructure, residential areas and defence industrial sites. Conferences and events attended by the Ukrainian government and military are more likely to be targeted.\nFollow the advice of local authorities, including responding to air raid alerts and train evacuation instructions. Be prepared to seek shelter immediately and remain there for extended periods.\nRussian attacks on the energy network may result in unscheduled blackouts or emergency power cuts with little notice. Rolling scheduled blackouts may be required in some areas. Electricity outages may also affect district heating and water supplies. Be aware that temperatures may drop below -20°C during winter.\nUkraine’s airspace remains closed.\nThe situation in Ukraine can change quickly. Local rules and measures may change at short notice or without notification. FCDO cannot confirm that all information on this page reflects the latest situation in Ukraine."
+        },
+        {
+          "heading": "Support from the UK government",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#support-from-the-uk-government-",
+          "text": "We continue to advise British nationals in regions where FCDO advises against all travel, to leave these areas, if they judge it safe to do so.\nThe British Embassy in Kyiv is unable to help you in person. FCDO cannot facilitate your departure from Ukraine or your evacuation."
+        },
+        {
+          "heading": "If you are in Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#if-you-are-in-ukraine",
+          "text": "Martial law is in place. Follow the instructions of the Ukrainian authorities and check any measures in place in your location, as they will vary by region.\nIf you are in Ukraine, you should:\n- monitor local media for updates about security risks in your area\n- identify shelter locations in advance of any air alert\n- immediately take shelter if an air alert is announced\n- follow the directions of Ukrainian officials and first responders in the event of an emergency\n- take precautions including conserving water, food, and mobile phone charge and having warm clothing/sleeping bags to hand, and monitor local media for updates, including on power cut schedules\n- pay close attention to your personal security\n- avoid demonstrations and public gatherings\n- take extra care while moving around\n- know what curfews are in place\nThere are a number of air raid alert apps available, including “Air Alert” ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "If you are in Ukraine",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#get-travel-advice-updates",
+          "text": "Monitor travel advice regularly. Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram\nSee FCDO advice on how to deal with a crisis overseas ."
+        },
+        {
+          "heading": "Leaving Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#leaving-ukraine",
+          "text": "Expect increased documentation checks, transport restrictions and increased security measures. Other measures could include additional border controls, restrictions on public events, curfews, restrictions on telephones, internet and broadcasting, and evacuations of certain areas.\nFor information about leaving Ukraine by car, see Transport information and risks ."
+        },
+        {
+          "heading": "Dual nationals",
+          "level": 3,
+          "parent_heading": "Leaving Ukraine",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#dual-nationals",
+          "text": "When returning to the UK, British citizens must carry a valid British passport or certificate of entitlement . See Dual citizenship .\nIf you are a dual British-Ukrainian national or you have the right to reside in the UK, and want to leave Ukraine, contact the State Border Guard Service of Ukraine on adpsu@dpsu.gov.ua for advice.\nUkrainian national and dual-national males aged 23 to 60 are prohibited from leaving the country. Dual-nationals have to comply to the same military conscription laws as Ukrainian mono-nationals.\nEven if you do not consider Ukrainian to be your primary nationality, the Ukrainian authorities may see you as a Ukrainian national: for example, if you have a Ukrainian parent, or if you were born in Ukraine.\nFor any information regarding nationality issues, you would need to seek advice from local authorities or legal experts.\nThe authorities in the countries bordering Ukraine set and enforce their entry rules. Before you travel, check the foreign travel advice for any countries you plan to travel through. If you need assistance from the UK government, contact the British Embassy in that country ."
+        },
+        {
+          "heading": "Assisted departure or evacuation",
+          "level": 3,
+          "parent_heading": "Leaving Ukraine",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#assisted-departure-or-evacuation",
+          "text": "If you are in Ukraine against FCDO advice, or need support to leave Ukraine, take advice from a private security company and take appropriate security measures.\nFCDO cannot endorse or recommend any private security companies. Research whether a service provider will be suitable for your requirements and meets code of conduct and safety standards. The Security in Complex Environments Group (SCEG) has several companies listed on their website. These companies have accredited certification for international standards.\nFCDO has not completed due diligence checks on these companies. FCDO does not accept any liability arising to any person for any loss or damage suffered through using these service providers or this information. FCDO is not able to provide financial assistance for employing private security or medical evacuation companies."
+        },
+        {
+          "heading": "British nationals fighting in Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#british-nationals-fighting-in-ukraine",
+          "text": "If you travel to Ukraine to fight, or to assist others engaged in the war, your activities may amount to offences under UK legislation. You could be prosecuted on your return to the UK.\nSince 18 May 2024, British nationals who join the International Legion or Ukraine Armed Forces have to serve at least six months and are not allowed to leave Ukraine during this period.\nBritish nationals fighting in Ukraine have been killed or captured. British nationals undertaking humanitarian work have also been detained by Russian authorities. The risk to life, or of maltreatment, is high.\nThe British Government’s ability to support you in these circumstances is very limited. It cannot facilitate your departure from Ukraine, your medical repatriation, or termination of your military contract. Find out more about FCDO consular assistance ."
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#travel-insurance",
+          "text": "If you choose to travel despite FCDO advice, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine#about-fcdo-travel-advice",
+          "text": "The FCDO provides advice about risks of travel to help British nationals make informed decisions. Find out more about FCDO travel advice ."
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth and Development Office (FCDO).\nAreas where FCDO advises against travel\nCrimea\nFCDO advises against all travel to Crimea.\nBorder with Belarus\nFCDO advises against all travel to within 50km of the border with Belarus in the following regions:\n- Volyn\n- Rivne\n- Zhytomyr\nThis is due to the ongoing presence of Russian and Belarusian military and security personnel on the Belarusian side of the border.\nAll other regions of Ukraine\nFCDO advises against all travel to all other regions of Ukraine (with the exception of some Western regions; see below).\nAreas where FCDO advises against all but essential travel\nFCDO advises against all but essential travel to the following regions in western Ukraine:\nAll parts:\n- Zakarpattia\n- Ivano-Frankivsk\n- Ternopil\n- Chernivtsi\n- Lviv\nParts further than 50km from the border with Belarus:\n(see Border with Belarus above)\n- Volyn\n- Rivne\n- Zhytomyr\nRussian invasion of Ukraine\nRussia continues to invade Ukraine. Russian missile and drone attacks take place frequently across the country. Attacks have killed and injured civilians and caused significant damage to civilian infrastructure, including residential, energy, industrial, rail and other related facilities. Russian military activity has intensified over the past year. Civilian casualties between January and August 2026 exceeded the total recorded in 2025.\nThere is an ongoing risk of harm to British nationals from Russian attacks across Ukraine, including from missiles and drones that hit unintended targets or from falling debris. While these are more frequent where FCDO advises against all travel, they can and do also happen in the western regions, where FCDO advises against all but essential travel.\nBritish nationals should exercise heightened awareness and be prepared to take shelter immediately when an air alert is announced. Be extra vigilant whilst travelling in urban centres.\nRussian missile and drone attacks have struck government and civilian infrastructure across Ukraine, including public buildings, energy facilities, transport hubs, other critical infrastructure, residential areas and defence industrial sites. Conferences and events attended by the Ukrainian government and military are more likely to be targeted.\nFollow the advice of local authorities, including responding to air raid alerts and train evacuation instructions. Be prepared to seek shelter immediately and remain there for extended periods.\nRussian attacks on the energy network may result in unscheduled blackouts or emergency power cuts with little notice. Rolling scheduled blackouts may be required in some areas. Electricity outages may also affect district heating and water supplies. Be aware that temperatures may drop below -20°C during winter.\nUkraine’s airspace remains closed.\nThe situation in Ukraine can change quickly. Local rules and measures may change at short notice or without notification. FCDO cannot confirm that all information on this page reflects the latest situation in Ukraine.\nSupport from the UK government\nWe continue to advise British nationals in regions where FCDO advises against all travel, to leave these areas, if they judge it safe to do so.\nThe British Embassy in Kyiv is unable to help you in person. FCDO cannot facilitate your departure from Ukraine or your evacuation.\nIf you are in Ukraine\nMartial law is in place. Follow the instructions of the Ukrainian authorities and check any measures in place in your location, as they will vary by region.\nIf you are in Ukraine, you should:\n- monitor local media for updates about security risks in your area\n- identify shelter locations in advance of any air alert\n- immediately take shelter if an air alert is announced\n- follow the directions of Ukrainian officials and first responders in the event of an emergency\n- take precautions including conserving water, food, and mobile phone charge and having warm clothing/sleeping bags to hand, and monitor local media for updates, including on power cut schedules\n- pay close attention to your personal security\n- avoid demonstrations and public gatherings\n- take extra care while moving around\n- know what curfews are in place\nThere are a number of air raid alert apps available, including “Air Alert” .\nGet travel advice updates\nMonitor travel advice regularly. Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram\nSee FCDO advice on how to deal with a crisis overseas .\nLeaving Ukraine\nExpect increased documentation checks, transport restrictions and increased security measures. Other measures could include additional border controls, restrictions on public events, curfews, restrictions on telephones, internet and broadcasting, and evacuations of certain areas.\nFor information about leaving Ukraine by car, see Transport information and risks .\nDual nationals\nWhen returning to the UK, British citizens must carry a valid British passport or certificate of entitlement . See Dual citizenship .\nIf you are a dual British-Ukrainian national or you have the right to reside in the UK, and want to leave Ukraine, contact the State Border Guard Service of Ukraine on adpsu@dpsu.gov.ua for advice.\nUkrainian national and dual-national males aged 23 to 60 are prohibited from leaving the country. Dual-nationals have to comply to the same military conscription laws as Ukrainian mono-nationals.\nEven if you do not consider Ukrainian to be your primary nationality, the Ukrainian authorities may see you as a Ukrainian national: for example, if you have a Ukrainian parent, or if you were born in Ukraine.\nFor any information regarding nationality issues, you would need to seek advice from local authorities or legal experts.\nThe authorities in the countries bordering Ukraine set and enforce their entry rules. Before you travel, check the foreign travel advice for any countries you plan to travel through. If you need assistance from the UK government, contact the British Embassy in that country .\nAssisted departure or evacuation\nIf you are in Ukraine against FCDO advice, or need support to leave Ukraine, take advice from a private security company and take appropriate security measures.\nFCDO cannot endorse or recommend any private security companies. Research whether a service provider will be suitable for your requirements and meets code of conduct and safety standards. The Security in Complex Environments Group (SCEG) has several companies listed on their website. These companies have accredited certification for international standards.\nFCDO has not completed due diligence checks on these companies. FCDO does not accept any liability arising to any person for any loss or damage suffered through using these service providers or this information. FCDO is not able to provide financial assistance for employing private security or medical evacuation companies.\nBritish nationals fighting in Ukraine\nIf you travel to Ukraine to fight, or to assist others engaged in the war, your activities may amount to offences under UK legislation. You could be prosecuted on your return to the UK.\nSince 18 May 2024, British nationals who join the International Legion or Ukraine Armed Forces have to serve at least six months and are not allowed to leave Ukraine during this period.\nBritish nationals fighting in Ukraine have been killed or captured. British nationals undertaking humanitarian work have also been detained by Russian authorities. The risk to life, or of maltreatment, is high.\nThe British Government’s ability to support you in these circumstances is very limited. It cannot facilitate your departure from Ukraine, your medical repatriation, or termination of your military contract. Find out more about FCDO consular assistance .\nTravel insurance\nIf you choose to travel despite FCDO advice, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe FCDO provides advice about risks of travel to help British nationals make informed decisions. Find out more about FCDO travel advice .",
+      "text_sha256": "40a0788ac12770a60482950b15c4038dd771c0b28f0e9fe03a63ebed2f56ad48",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:17:58.663051+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Ukraine",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-22T00:00:00+00:00",
+        "updated_at": "2026-10-02T09:30:25+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security",
+          "text": "You should also read FCDO ’s overall travel advice and regional risks advice ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Ukraine",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#terrorism-in-ukraine",
+          "text": "Terrorist attacks in Ukraine cannot be ruled out."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#political-situation",
+          "text": "A state of emergency, put in place by the Government of Ukraine in February 2022, remains in effect, and martial law is in force throughout Ukraine."
+        },
+        {
+          "heading": "Unexploded weapons",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#unexploded-weapons",
+          "text": "There is a hazard from unexploded weapons throughout Ukraine, but particularly in the South and East of the country along the current conflict frontlines, and in areas where ground fighting occurred (particularly since 2022). Drone and missile strikes occur frequently across Ukraine and can deposit unexploded weapons in public areas. This includes cluster munitions, which scatter round the landing site and can cause delayed explosions. Flooding in the Kherson Oblast, following the destruction of the Kakhovka Dam in June 2023, spread unexploded weapons across the region.\nIf you come across an unexploded weapon, such as a landmine, do not approach it or touch it. Make a note of where you saw it and notify the authorities on 101. Beware of more unexploded weapons nearby."
+        },
+        {
+          "heading": "Zaporizhzhia Nuclear Power Plant",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#zaporizhzhia-nuclear-power-plant",
+          "text": "Explosions continue to be reported near the area of the Zaporizhzhia Nuclear Power Plant indicating ongoing military activity. There have been no reports of any radiation release."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#crime",
+          "text": "Before the full-scale invasion, serious crime against foreigners was relatively rare, but incidents did occur, with some cases being racially motivated.\nIf you are a victim of crime, report it to the police by calling 102. FCDO has a list of local translators in Ukraine . We cannot confirm whether these translators are still offering services during Russia’s invasion of Ukraine."
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#protecting-your-belongings",
+          "text": "Be alert to the possibility of street crime and petty theft. Foreigners may appear to be lucrative targets.\nTheft of and from vehicles is common. Do not leave documents or money in your vehicle."
+        },
+        {
+          "heading": "Drink and food spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#drink-and-food-spiking",
+          "text": "Do not leave drinks or food unattended as they could be spiked. Beware of accepting drinks from casual acquaintances."
+        },
+        {
+          "heading": "Scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#scams",
+          "text": "Cloning of credit and debit cards is common. Be aware of who is around you when using ATMs and do not let your card out of your sight during transactions."
+        },
+        {
+          "heading": "Cyber attacks",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#cyber-attacks",
+          "text": "Ukraine is a target for large cyber-attacks which disrupt basic services and risk data security, including personal data. In March 2025, a large-scale attack targeted Ukraine’s national railway operator Ukrzaliznytsia, impacting ticket purchasing.\nIn December 2023, there was a high-impact cyber attack on Ukrainian networks. Ukraine’s largest mobile network operator, Kyivstar, suffered a cyber attack which left users without a mobile signal or the ability to use the internet. It also disrupted air raid apps, some banks, ATMs, and point-of-sale terminals. The Ukrainian bank Monobank was also targeted, disrupting access to the bank’s website."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Language",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#language",
+          "text": "Ukrainian officials generally only speak Ukrainian and Russian."
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#personal-id",
+          "text": "Carry your passport at all times to use as identification and to demonstrate your legal status in Ukraine if asked by the police. Police should identify themselves and show identification. If you’re detained because you have not been able to present your passport, ask for an official report."
+        },
+        {
+          "heading": "Access to money",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#access-to-money",
+          "text": "ATMs are available and credit cards are widely used in cities. However, as a result of the current invasion of Ukraine by Russia, ATMs might not be refilled with cash and some bank cards might not be accepted. During power cuts, ATMs and card terminals may not work.\nMake sure you have sufficient cash in local currency. US dollars and euros are the easiest currencies to exchange in Ukraine. You may be able to exchange sterling, but in fewer places. Scottish and Northern Irish notes are not accepted. Only use official exchange booths and make sure you’re given a receipt. You’ll need to present your passport to exchange currency worth 150,000 Ukrainian hryvnia or more. You’ll need the receipt to exchange money back on departure.\nThere is a risk that cyber attacks could disrupt mobile, internet and banking services."
+        },
+        {
+          "heading": "Alcohol and smoking",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#alcohol-and-smoking",
+          "text": "It is illegal to smoke or drink alcohol in public places, including on public transport, at bus stops, underground crossings, cultural, sports and governmental establishments, playgrounds and parks."
+        },
+        {
+          "heading": "Illegal drugs and prison sentences",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#illegal-drugs-and-prison-sentences",
+          "text": "Penalties for being caught in possession of drugs are severe."
+        },
+        {
+          "heading": "Using cameras in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#using-cameras-in-secure-areas",
+          "text": "Do not take photographs near government or military establishments."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#lgbt-travellers",
+          "text": "Although same-sex relationships are not illegal, public attitudes are less tolerant than in the UK and showing affection in public may receive negative attention. There’s no provision under Ukrainian legislation guaranteeing freedom from discrimination on the grounds of sexual orientation. Read more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Surrogacy",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#surrogacy",
+          "text": "Due to the security challenges across all of Ukraine, we must currently advise against commissioning any surrogacy arrangements there. Further information about surrogacy overseas can be found here.\nCommissioning a surrogacy will not automatically mean that the child holds British citizenship. If you want to bring your child born through surrogacy from Ukraine to the UK, you must apply for a full British passport .\nThe FCDO cannot facilitate your departure from Ukraine.\nIf you are considering changing your surrogacy arrangements, or making a new arrangement with a Ukrainian woman in another country, check surrogacy advice for that country also."
+        },
+        {
+          "heading": "Transport information and risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#transport-information-and-risks",
+          "text": "Due to the Russian invasion of Ukraine, expect disruption to travel and transport networks. Only travel if you judge it is safe to do so. We cannot confirm which services are operating. Where possible, check before travelling."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#taxis",
+          "text": "Unregulated taxi drivers can overcharge. Use official taxis, which have the name and telephone number of the taxi company on the side of the door and on the top of the taxi."
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Ukraine, see information on driving abroad and read the RAC’s Ukraine guide .\nYou must have a 1968 international driving permit ( IDP ) as well as your UK driving licence to drive in Ukraine. The 1949 IDP is not accepted any more. You cannot buy an IDP outside the UK, so get one before you travel.\nYou need to carry a green card to drive in Ukraine. A green card is proof that you have vehicle insurance when driving abroad.\nYou must carry original vehicle registration papers, ownership documents and insurance papers at all times. You must show them when crossing borders and if you are stopped by the police. This also applies to rental vehicles. If you do not have these papers when stopped by the police they have the right to impound your vehicle and charge you for this."
+        },
+        {
+          "heading": "Car hire",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#car-hire",
+          "text": "If you intend to rent a vehicle for your travel in Ukraine, check with the car hire company and insurance company about their policy on renting cars in Ukraine and any other country you will pass through, especially non-EU countries. Ensure they provide you with a rental agreement permitting you to cross the Ukrainian border."
+        },
+        {
+          "heading": "Driving standards",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#driving-standards",
+          "text": "Roads are of variable quality and routes may be affected by the ongoing invasion. Avoid night-time travel wherever possible.\nLocal driving standards are poor. Street lights are weak and road users often ignore speed limits, traffic lights and road signs. Drivers frequently make turns and change lane without indicating. There are a high number of traffic accidents, including fatalities. Speeding, drink driving and infrequent use of helmets, seat belts and child restraints in vehicles are the main contributing factors.\nIf you have a road accident, you must wait for the police to assess the accident. Call the police on 102. Local officials generally only speak Ukrainian and Russian."
+        },
+        {
+          "heading": "Driving regulations",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#driving-regulations",
+          "text": "It is illegal to drive with any alcohol content in your blood.\nPolice can stop vehicles and give fines for minor offences such as illegal parking or jumping a red light. They may carry a credit card terminal to collect payment on the spot, or fines can be paid online or at a bank within 15 days. See payment options (in Ukrainian). The police officer should give their name and rank, explain why you have been stopped and make an administrative offence report. The police may film interactions with members of the public."
+        },
+        {
+          "heading": "Leaving Ukraine by car",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#leaving-ukraine-by-car",
+          "text": "You can leave Ukraine by car through most border crossing points, but Ukraine’s border crossings with Russia and Belarus are closed to regular traffic.\nThere could be long queues at the border crossing points with EU member states and Moldova. Have a good supply of food, water, warm clothing, medication and fuel.\nThe State Border Guard Service of Ukraine (SBGSU) website has a map showing the border crossing locations . The State Customs Service lists waiting times at border crossing points .\nAt the border crossing, the SBGSU will check:\n- car registration documents\n- the insurance documents for the vehicle (green card)\nFor more information see the SBGSU website or call the SBGSU hotline on 1598 from a Ukrainian mobile.\nIf you leave the country in a vehicle registered in the UK, which you temporarily imported to Ukraine, you will have to provide your import customs declaration when leaving.\nYou may need additional documents. For further information on leaving Ukraine by car, contact the State Customs Service of Ukraine (site in Ukrainian)."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#rail-travel",
+          "text": "If you travel by train, make sure your belongings are secure. Do not agree to look after the luggage of a fellow traveller or allow it to be stored in your compartment."
+        },
+        {
+          "heading": "Air travel",
+          "level": 3,
+          "parent_heading": "Transport information and risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#air-travel",
+          "text": "Ukraine’s air space is closed."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Flooding",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security#flooding",
+          "text": "Floods can cause travel disruption and damage to property and infrastructure. Check weather warnings from Ukraine’s Hydrometeorological Center before travel and follow the advice of the local authorities."
+        }
+      ],
+      "text": "You should also read FCDO ’s overall travel advice and regional risks advice .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Ukraine\nTerrorist attacks in Ukraine cannot be ruled out.\nPolitical situation\nA state of emergency, put in place by the Government of Ukraine in February 2022, remains in effect, and martial law is in force throughout Ukraine.\nUnexploded weapons\nThere is a hazard from unexploded weapons throughout Ukraine, but particularly in the South and East of the country along the current conflict frontlines, and in areas where ground fighting occurred (particularly since 2022). Drone and missile strikes occur frequently across Ukraine and can deposit unexploded weapons in public areas. This includes cluster munitions, which scatter round the landing site and can cause delayed explosions. Flooding in the Kherson Oblast, following the destruction of the Kakhovka Dam in June 2023, spread unexploded weapons across the region.\nIf you come across an unexploded weapon, such as a landmine, do not approach it or touch it. Make a note of where you saw it and notify the authorities on 101. Beware of more unexploded weapons nearby.\nZaporizhzhia Nuclear Power Plant\nExplosions continue to be reported near the area of the Zaporizhzhia Nuclear Power Plant indicating ongoing military activity. There have been no reports of any radiation release.\nCrime\nBefore the full-scale invasion, serious crime against foreigners was relatively rare, but incidents did occur, with some cases being racially motivated.\nIf you are a victim of crime, report it to the police by calling 102. FCDO has a list of local translators in Ukraine . We cannot confirm whether these translators are still offering services during Russia’s invasion of Ukraine.\nProtecting your belongings\nBe alert to the possibility of street crime and petty theft. Foreigners may appear to be lucrative targets.\nTheft of and from vehicles is common. Do not leave documents or money in your vehicle.\nDrink and food spiking\nDo not leave drinks or food unattended as they could be spiked. Beware of accepting drinks from casual acquaintances.\nScams\nCloning of credit and debit cards is common. Be aware of who is around you when using ATMs and do not let your card out of your sight during transactions.\nCyber attacks\nUkraine is a target for large cyber-attacks which disrupt basic services and risk data security, including personal data. In March 2025, a large-scale attack targeted Ukraine’s national railway operator Ukrzaliznytsia, impacting ticket purchasing.\nIn December 2023, there was a high-impact cyber attack on Ukrainian networks. Ukraine’s largest mobile network operator, Kyivstar, suffered a cyber attack which left users without a mobile signal or the ability to use the internet. It also disrupted air raid apps, some banks, ATMs, and point-of-sale terminals. The Ukrainian bank Monobank was also targeted, disrupting access to the bank’s website.\nLaws and cultural differences\nLanguage\nUkrainian officials generally only speak Ukrainian and Russian.\nPersonal ID\nCarry your passport at all times to use as identification and to demonstrate your legal status in Ukraine if asked by the police. Police should identify themselves and show identification. If you’re detained because you have not been able to present your passport, ask for an official report.\nAccess to money\nATMs are available and credit cards are widely used in cities. However, as a result of the current invasion of Ukraine by Russia, ATMs might not be refilled with cash and some bank cards might not be accepted. During power cuts, ATMs and card terminals may not work.\nMake sure you have sufficient cash in local currency. US dollars and euros are the easiest currencies to exchange in Ukraine. You may be able to exchange sterling, but in fewer places. Scottish and Northern Irish notes are not accepted. Only use official exchange booths and make sure you’re given a receipt. You’ll need to present your passport to exchange currency worth 150,000 Ukrainian hryvnia or more. You’ll need the receipt to exchange money back on departure.\nThere is a risk that cyber attacks could disrupt mobile, internet and banking services.\nAlcohol and smoking\nIt is illegal to smoke or drink alcohol in public places, including on public transport, at bus stops, underground crossings, cultural, sports and governmental establishments, playgrounds and parks.\nIllegal drugs and prison sentences\nPenalties for being caught in possession of drugs are severe.\nUsing cameras in secure areas\nDo not take photographs near government or military establishments.\nLGBT+ travellers\nAlthough same-sex relationships are not illegal, public attitudes are less tolerant than in the UK and showing affection in public may receive negative attention. There’s no provision under Ukrainian legislation guaranteeing freedom from discrimination on the grounds of sexual orientation. Read more advice for LGBT+ travellers .\nSurrogacy\nDue to the security challenges across all of Ukraine, we must currently advise against commissioning any surrogacy arrangements there. Further information about surrogacy overseas can be found here.\nCommissioning a surrogacy will not automatically mean that the child holds British citizenship. If you want to bring your child born through surrogacy from Ukraine to the UK, you must apply for a full British passport .\nThe FCDO cannot facilitate your departure from Ukraine.\nIf you are considering changing your surrogacy arrangements, or making a new arrangement with a Ukrainian woman in another country, check surrogacy advice for that country also.\nTransport information and risks\nDue to the Russian invasion of Ukraine, expect disruption to travel and transport networks. Only travel if you judge it is safe to do so. We cannot confirm which services are operating. Where possible, check before travelling.\nTaxis\nUnregulated taxi drivers can overcharge. Use official taxis, which have the name and telephone number of the taxi company on the side of the door and on the top of the taxi.\nRoad travel\nIf you are planning to drive in Ukraine, see information on driving abroad and read the RAC’s Ukraine guide .\nYou must have a 1968 international driving permit ( IDP ) as well as your UK driving licence to drive in Ukraine. The 1949 IDP is not accepted any more. You cannot buy an IDP outside the UK, so get one before you travel.\nYou need to carry a green card to drive in Ukraine. A green card is proof that you have vehicle insurance when driving abroad.\nYou must carry original vehicle registration papers, ownership documents and insurance papers at all times. You must show them when crossing borders and if you are stopped by the police. This also applies to rental vehicles. If you do not have these papers when stopped by the police they have the right to impound your vehicle and charge you for this.\nCar hire\nIf you intend to rent a vehicle for your travel in Ukraine, check with the car hire company and insurance company about their policy on renting cars in Ukraine and any other country you will pass through, especially non-EU countries. Ensure they provide you with a rental agreement permitting you to cross the Ukrainian border.\nDriving standards\nRoads are of variable quality and routes may be affected by the ongoing invasion. Avoid night-time travel wherever possible.\nLocal driving standards are poor. Street lights are weak and road users often ignore speed limits, traffic lights and road signs. Drivers frequently make turns and change lane without indicating. There are a high number of traffic accidents, including fatalities. Speeding, drink driving and infrequent use of helmets, seat belts and child restraints in vehicles are the main contributing factors.\nIf you have a road accident, you must wait for the police to assess the accident. Call the police on 102. Local officials generally only speak Ukrainian and Russian.\nDriving regulations\nIt is illegal to drive with any alcohol content in your blood.\nPolice can stop vehicles and give fines for minor offences such as illegal parking or jumping a red light. They may carry a credit card terminal to collect payment on the spot, or fines can be paid online or at a bank within 15 days. See payment options (in Ukrainian). The police officer should give their name and rank, explain why you have been stopped and make an administrative offence report. The police may film interactions with members of the public.\nLeaving Ukraine by car\nYou can leave Ukraine by car through most border crossing points, but Ukraine’s border crossings with Russia and Belarus are closed to regular traffic.\nThere could be long queues at the border crossing points with EU member states and Moldova. Have a good supply of food, water, warm clothing, medication and fuel.\nThe State Border Guard Service of Ukraine (SBGSU) website has a map showing the border crossing locations . The State Customs Service lists waiting times at border crossing points .\nAt the border crossing, the SBGSU will check:\n- car registration documents\n- the insurance documents for the vehicle (green card)\nFor more information see the SBGSU website or call the SBGSU hotline on 1598 from a Ukrainian mobile.\nIf you leave the country in a vehicle registered in the UK, which you temporarily imported to Ukraine, you will have to provide your import customs declaration when leaving.\nYou may need additional documents. For further information on leaving Ukraine by car, contact the State Customs Service of Ukraine (site in Ukrainian).\nRail travel\nIf you travel by train, make sure your belongings are secure. Do not agree to look after the luggage of a fellow traveller or allow it to be stored in your compartment.\nAir travel\nUkraine’s air space is closed.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nFlooding\nFloods can cause travel disruption and damage to property and infrastructure. Check weather warnings from Ukraine’s Hydrometeorological Center before travel and follow the advice of the local authorities.",
+      "text_sha256": "9f90f1eeaafb6a5051c4d1805ab0fa6667a17a5a87f63fde324b8425050ac734",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:17:59.487919+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Ukraine",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-22T00:00:00+00:00",
+        "updated_at": "2026-10-02T09:30:25+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
+        },
+        {
+          "text": "FCDO advises against all but essential travel to parts of Ukraine.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks",
+          "text": "This section has safety advice for regions of Ukraine. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "Crimea and eastern Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks#crimea-and-eastern-ukraine-",
+          "text": "FCDO advises against all travel to all regions in eastern Ukraine, including any Ukrainian territories which are temporarily under Russian control. FCDO is not able to provide in-person assistance to anyone in these regions."
+        },
+        {
+          "heading": "Border with Belarus",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks#border-with-belarus-",
+          "text": "FCDO advises against all travel to within 50km of the border with Belarus in the regions of:\n- Volyn\n- Rivne\n- Zhytomyr\nThis is due to the ongoing presence of Russian and Belarusian military and security personnel on the Belarusian side of the border."
+        },
+        {
+          "heading": "All other regions of Ukraine",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks#all-other-regions-of-ukraine",
+          "text": "FCDO advises against all travel to all other regions of Ukraine except for specific regions of western Ukraine (see below). This includes any areas temporarily under Russian control such as Zaporizhzhia and Kherson regions."
+        },
+        {
+          "heading": "Western regions",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks#western-regions",
+          "text": "FCDO advises against all but essential travel to the regions of:\n- Zakarpattia\n- Ivano-Frankivsk\n- Ternopil\n- Chernivtsi\n- Lviv\n- Volyn\n- Rivne\n- Zhytomyr\nIn the event of attacks, follow the advice of the local authorities, including responding to air raid sirens."
+        },
+        {
+          "heading": "To enter or exit Crimea",
+          "level": 3,
+          "parent_heading": "Western regions",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks#to-enter-or-exit-crimea",
+          "text": "In theory foreign nationals need to provide their passport and a special permit issued by the territorial body of the State Migration Service of Ukraine . However, due to the ongoing war in Ukraine, it is not currently possible for foreign nationals to enter or exit Crimea.\nThe Crimean sea ports of Kerch, Sevastopol, Feodosia, Yalta and Yevpatoria have been designated by the Ukrainian authorities as closed to international shipping."
+        }
+      ],
+      "text": "This section has safety advice for regions of Ukraine. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nCrimea and eastern Ukraine\nFCDO advises against all travel to all regions in eastern Ukraine, including any Ukrainian territories which are temporarily under Russian control. FCDO is not able to provide in-person assistance to anyone in these regions.\nBorder with Belarus\nFCDO advises against all travel to within 50km of the border with Belarus in the regions of:\n- Volyn\n- Rivne\n- Zhytomyr\nThis is due to the ongoing presence of Russian and Belarusian military and security personnel on the Belarusian side of the border.\nAll other regions of Ukraine\nFCDO advises against all travel to all other regions of Ukraine except for specific regions of western Ukraine (see below). This includes any areas temporarily under Russian control such as Zaporizhzhia and Kherson regions.\nWestern regions\nFCDO advises against all but essential travel to the regions of:\n- Zakarpattia\n- Ivano-Frankivsk\n- Ternopil\n- Chernivtsi\n- Lviv\n- Volyn\n- Rivne\n- Zhytomyr\nIn the event of attacks, follow the advice of the local authorities, including responding to air raid sirens.\nTo enter or exit Crimea\nIn theory foreign nationals need to provide their passport and a special permit issued by the territorial body of the State Migration Service of Ukraine . However, due to the ongoing war in Ukraine, it is not currently possible for foreign nationals to enter or exit Crimea.\nThe Crimean sea ports of Kerch, Sevastopol, Feodosia, Yalta and Yevpatoria have been designated by the Ukrainian authorities as closed to international shipping.",
+      "text_sha256": "3f9f75895a49a91b1cd56a13ada1dcf7a97ca6f7763722f52dc8d2c31247c3b0",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:59.698095+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

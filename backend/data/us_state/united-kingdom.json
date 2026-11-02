@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "country": "United Kingdom",
+  "country_slug": "united-kingdom",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.942152+00:00",
+  "source_dates": {
+    "updated_at": "2026-09-09",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "United Kingdom - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "United Kingdom - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-09-09",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gbr.html",
+          "text": "Exercise increased caution in the United Kingdom due to terrorism .\nThere is risk of terrorist violence, including terrorist attacks and other activity in the United Kingdom. Visit the U.S. Department of State's country reports on terrorism to learn more.\nThere is also risk of isolated violence by dissident groups in Northern Ireland. These groups mainly target police and military.\nPetty crime is common, especially in popular tourist locations. Stay aware of your surroundings. Most crimes against foreigners are crimes of opportunity, like purse or cellphone snatching and pickpocketing."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in the United Kingdom due to terrorism .\nThere is risk of terrorist violence, including terrorist attacks and other activity in the United Kingdom. Visit the U.S. Department of State's country reports on terrorism to learn more.\nThere is also risk of isolated violence by dissident groups in Northern Ireland. These groups mainly target police and military.\nPetty crime is common, especially in popular tourist locations. Stay aware of your surroundings. Most crimes against foreigners are crimes of opportunity, like purse or cellphone snatching and pickpocketing."
+    }
+  },
+  "errors": []
+}

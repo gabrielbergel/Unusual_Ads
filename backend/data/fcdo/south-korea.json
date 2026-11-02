@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "country_slug": "south-korea",
+  "country": "South Korea",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
+  "collected_at": "2026-10-11T16:35:55.606302+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-12T00:00:00+00:00",
+    "updated_at": "2026-05-14T11:06:39+01:00",
+    "still_current_at": "2026-10-11"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "South Korea",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-12T00:00:00+00:00",
+        "updated_at": "2026-05-14T11:06:39+01:00",
+        "still_current_at": "2026-10-11"
+      },
+      "latest_update": "Updated information about submitting e-Arrivals cards when arriving in Korea (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Global travel impacts due to escalation in the Middle East",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea#global-travelimpactsdue-to-escalation-in-the-middle-east",
+          "text": "Escalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts"
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Global travel impacts due to escalation in the Middle East\nEscalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "5a43c0da742f29aa7160b2c753c94e59d08ec2f2d1576836baec479a9ef1b228",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security"
+      },
+      "collected_at": "2026-10-11T16:35:54.816011+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "South Korea",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-12T00:00:00+00:00",
+        "updated_at": "2026-05-14T11:06:39+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in South Korea",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#terrorism-in-south-korea",
+          "text": "Although there’s no recent history of terrorism in South Korea, attacks cannot be ruled out."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#political-situation",
+          "text": "The level of tension and the security situation on the Korean Peninsula can change with little notice. Tensions can rise after missile tests by North Korea and during the regular South Korean-US military exercises, which take place throughout the year. Follow the advice of local authorities and keep up to date with developments, which will be reported on news broadcasts.\nThe demilitarised zone ( DMZ ) separates North Korea and South Korea. Peace has been maintained under an armistice agreement, but no formal peace treaty has ever been signed. If you’re in the area of the DMZ , you should exercise caution and follow the advice of the local authorities."
+        },
+        {
+          "heading": "National service",
+          "level": 3,
+          "parent_heading": "Political situation",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#national-service",
+          "text": "If you are a British male of Korean origin whose name appears on the Korean family register, you may be liable for military service even if you are travelling on your British passport."
+        },
+        {
+          "heading": "Demonstrations",
+          "level": 3,
+          "parent_heading": "Political situation",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#demonstrations",
+          "text": "Public demonstrations in South Korea are common, particularly at times of elevated political tensions. These gatherings are mostly peaceful and well-policed. Be aware that under Korean law, it is illegal for foreign nationals to take part in political activities when in the country. While in South Korea, pay attention to media reporting on political tensions and planned demonstrations, follow the advice of local authorities, and avoid large public gatherings."
+        },
+        {
+          "heading": "Civil emergency exercises and advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#civil-emergency-exercises-and-advice",
+          "text": "South Korean authorities sometimes hold civil emergency exercises. You’ll hear sirens to mark the start of the exercise. All vehicles must stop and sometimes people will have to descend into designated metro stations or basements. You do not need to participate but do follow any instructions from officials during these exercises."
+        },
+        {
+          "heading": "Contingency planning",
+          "level": 3,
+          "parent_heading": "Civil emergency exercises and advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#contingency-planning",
+          "text": "The government’s Emergency Ready App, available on iOS and Android , explains the possible civil emergency alerts which would be pushed to your mobile in an emergency.\nAs part of your own contingency planning, make sure you have easy access to your passport and other important documents such as nationality documents and birth and marriage certificates, as well as any essential medication. Consider saving the contact details for the embassy so that you can access them quickly if needed. Make sure to share your contact details with your family and friends."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#crime",
+          "text": "Crime against foreigners is rare but there are occasional thefts. Take extra care of passports, credit cards and money in crowded areas and in areas visited by foreigners, such as Itaewon.\nWhile most reported crimes are thefts, there have been cases of assault, including sexual assault, particularly around bars and nightlife areas. Take care when travelling alone at night and only use legitimate taxis or public transport."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#personal-id",
+          "text": "It is a legal requirement to carry some form of identification, but people are rarely asked to show it."
+        },
+        {
+          "heading": "Illegal drugs and prison sentences",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#illegal-drugs-and-prison-sentences",
+          "text": "If you’re convicted of possession, use or trafficking of illegal drugs you can face a long jail sentence and heavy fines. This applies even to personal use of small amounts of marijuana. British nationals have been detained solely on the basis of drug tests."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#road-travel",
+          "text": "If you are planning to drive in South Korea, see information on driving abroad and read the Korea Tourism Organization’s driving in Korea guidance . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both the 1949 international driving permit ( IDP ) and your UK driving licence with you in the car when you drive in South Korea. You cannot buy an IDP outside the UK, so get one before you travel.\nThe police take the position that car and motorbike drivers are at fault in accidents involving cyclists or pedestrians. If you injure someone in an accident, you are likely to face criminal charges and heavy penalties, even if guilt is not proved.\nThe legal limit for alcohol in South Korea is less than half the limit in England, and penalties for drink-driving include prison and fines."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#taxis",
+          "text": "Taxi drivers tend to speak little or no English. It is helpful to have your destination written in Korean – if possible with a map."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "If there is a natural disaster, or the threat of one, the South Korean government will publish updates in Korean and English to the Natural Disaster Safety Portal .\nThe government’s Emergency Ready App, available on iOS and Android , explains the possible alerts which would be pushed to your mobile.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Typhoons",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#typhoons",
+          "text": "The typhoon season normally runs from June to November. Monitor the progress of approaching storms with the Korea Meteorological Administration or call 131 in Korea to get an accurate weather forecast in English. Always follow any advice given by the local authorities."
+        },
+        {
+          "heading": "Flooding and landslides",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#flooding-and-landslides",
+          "text": "South Korea has heavy rainfall across the country during the summer rainy season, usually in June and July. Torrential rain may cause flooding near rivers and creeks, including in built-up areas. Flash floods are common in areas downstream from large reservoirs or rivers, even after relatively short periods of intense rainfall. Landslides are possible in hilly and mountainous areas.\nMonitor forecasts for heavy rainfall with the Korea Meteorological Administration and follow any advice given by the local authorities."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#earthquakes",
+          "text": "Strong earthquakes are unusual in South Korea but do happen. Most earthquakes in South Korea are relatively weak. The Korea Meteorological Administration publishes information on earthquakes.\nRead up on the any guidance from local authorities on safety procedures in an earthquake and check the safety tips from the Seoul Metropolitan Government ."
+        },
+        {
+          "heading": "Forest fires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/south-korea/safety-and-security#forest-fires",
+          "text": "Forest fires may occur in South Korea. Pay attention to warnings from local authorities and follow any safety instructions that they issue. Korean-language emergency alerts will automatically be sent to your mobile phone if you are in an affected area, and English-language translations of emergency alerts can be accessed on the National Disaster and Safety Portal and in the Emergency Ready App .\nYou can track the location and progress of fires through the Korea Forest Service website in English and Korean ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in South Korea\nAlthough there’s no recent history of terrorism in South Korea, attacks cannot be ruled out.\nPolitical situation\nThe level of tension and the security situation on the Korean Peninsula can change with little notice. Tensions can rise after missile tests by North Korea and during the regular South Korean-US military exercises, which take place throughout the year. Follow the advice of local authorities and keep up to date with developments, which will be reported on news broadcasts.\nThe demilitarised zone ( DMZ ) separates North Korea and South Korea. Peace has been maintained under an armistice agreement, but no formal peace treaty has ever been signed. If you’re in the area of the DMZ , you should exercise caution and follow the advice of the local authorities.\nNational service\nIf you are a British male of Korean origin whose name appears on the Korean family register, you may be liable for military service even if you are travelling on your British passport.\nDemonstrations\nPublic demonstrations in South Korea are common, particularly at times of elevated political tensions. These gatherings are mostly peaceful and well-policed. Be aware that under Korean law, it is illegal for foreign nationals to take part in political activities when in the country. While in South Korea, pay attention to media reporting on political tensions and planned demonstrations, follow the advice of local authorities, and avoid large public gatherings.\nCivil emergency exercises and advice\nSouth Korean authorities sometimes hold civil emergency exercises. You’ll hear sirens to mark the start of the exercise. All vehicles must stop and sometimes people will have to descend into designated metro stations or basements. You do not need to participate but do follow any instructions from officials during these exercises.\nContingency planning\nThe government’s Emergency Ready App, available on iOS and Android , explains the possible civil emergency alerts which would be pushed to your mobile in an emergency.\nAs part of your own contingency planning, make sure you have easy access to your passport and other important documents such as nationality documents and birth and marriage certificates, as well as any essential medication. Consider saving the contact details for the embassy so that you can access them quickly if needed. Make sure to share your contact details with your family and friends.\nCrime\nCrime against foreigners is rare but there are occasional thefts. Take extra care of passports, credit cards and money in crowded areas and in areas visited by foreigners, such as Itaewon.\nWhile most reported crimes are thefts, there have been cases of assault, including sexual assault, particularly around bars and nightlife areas. Take care when travelling alone at night and only use legitimate taxis or public transport.\nLaws and cultural differences\nPersonal ID\nIt is a legal requirement to carry some form of identification, but people are rarely asked to show it.\nIllegal drugs and prison sentences\nIf you’re convicted of possession, use or trafficking of illegal drugs you can face a long jail sentence and heavy fines. This applies even to personal use of small amounts of marijuana. British nationals have been detained solely on the basis of drug tests.\nTransport risks\nRoad travel\nIf you are planning to drive in South Korea, see information on driving abroad and read the Korea Tourism Organization’s driving in Korea guidance . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both the 1949 international driving permit ( IDP ) and your UK driving licence with you in the car when you drive in South Korea. You cannot buy an IDP outside the UK, so get one before you travel.\nThe police take the position that car and motorbike drivers are at fault in accidents involving cyclists or pedestrians. If you injure someone in an accident, you are likely to face criminal charges and heavy penalties, even if guilt is not proved.\nThe legal limit for alcohol in South Korea is less than half the limit in England, and penalties for drink-driving include prison and fines.\nTaxis\nTaxi drivers tend to speak little or no English. It is helpful to have your destination written in Korean – if possible with a map.\nExtreme weather and natural disasters\nIf there is a natural disaster, or the threat of one, the South Korean government will publish updates in Korean and English to the Natural Disaster Safety Portal .\nThe government’s Emergency Ready App, available on iOS and Android , explains the possible alerts which would be pushed to your mobile.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nTyphoons\nThe typhoon season normally runs from June to November. Monitor the progress of approaching storms with the Korea Meteorological Administration or call 131 in Korea to get an accurate weather forecast in English. Always follow any advice given by the local authorities.\nFlooding and landslides\nSouth Korea has heavy rainfall across the country during the summer rainy season, usually in June and July. Torrential rain may cause flooding near rivers and creeks, including in built-up areas. Flash floods are common in areas downstream from large reservoirs or rivers, even after relatively short periods of intense rainfall. Landslides are possible in hilly and mountainous areas.\nMonitor forecasts for heavy rainfall with the Korea Meteorological Administration and follow any advice given by the local authorities.\nEarthquakes\nStrong earthquakes are unusual in South Korea but do happen. Most earthquakes in South Korea are relatively weak. The Korea Meteorological Administration publishes information on earthquakes.\nRead up on the any guidance from local authorities on safety procedures in an earthquake and check the safety tips from the Seoul Metropolitan Government .\nForest fires\nForest fires may occur in South Korea. Pay attention to warnings from local authorities and follow any safety instructions that they issue. Korean-language emergency alerts will automatically be sent to your mobile phone if you are in an affected area, and English-language translations of emergency alerts can be accessed on the National Disaster and Safety Portal and in the Emergency Ready App .\nYou can track the location and progress of fires through the Korea Forest Service website in English and Korean .",
+      "text_sha256": "1c1bf5f648ebb0dab8b04514326e8dc54c315f07fdb04d4eb8752f0e8e82c6bb",
+      "linked_pages": {},
+      "collected_at": "2026-10-11T16:35:55.606284+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

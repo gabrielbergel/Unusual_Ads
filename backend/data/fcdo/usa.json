@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "country_slug": "usa",
+  "country": "USA",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/usa",
+  "collected_at": "2026-10-11T16:34:56.780718+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-06T00:00:00+00:00",
+    "updated_at": "2026-08-18T10:29:04+01:00",
+    "still_current_at": "2026-10-11"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "USA",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/usa",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-06T00:00:00+00:00",
+        "updated_at": "2026-08-18T10:29:04+01:00",
+        "still_current_at": "2026-10-11"
+      },
+      "latest_update": "Updated information about US Hurricane season predictions (‘Safety and security’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa",
+          "text": "This travel advice also covers American Samoa, Guam, Northern Mariana Islands, Puerto Rico, and United States Virgin Islands."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "This travel advice also covers American Samoa, Guam, Northern Mariana Islands, Puerto Rico, and United States Virgin Islands.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "4137ce3d18916d1e4ef57f19d739a88a3b9b3ce95bb76b2ea922d733868bec89",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security"
+      },
+      "collected_at": "2026-10-11T16:34:55.968914+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "USA",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-06T00:00:00+00:00",
+        "updated_at": "2026-08-18T10:29:04+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in the USA",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#terrorism-in-the-usa",
+          "text": "Terrorists are very likely to try and carry out attacks in the US.\nTerrorism attacks could be indiscriminate, including in places visited by tourists and foreign nationals such as:\n- crowded places and mass gatherings\n- transportation networks\n- sporting and cultural events\n- places of worship and religious sites\n- hospitals and clinics, schools and universities\nStay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities. The US Department of Homeland Security provides alerts within the US and its territories. If there is a life threatening emergency, call 911. US authorities regularly report that they have disrupted planned attacks and made arrests. Report suspicious activity to local law enforcement authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#protecting-your-belongings",
+          "text": "Do not leave passports in rental cars, especially not in the boot. Gangs may target vehicles driven by people who look like tourists."
+        },
+        {
+          "heading": "Violent crime",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#violent-crime",
+          "text": "Violent crime and gun crime rarely affect tourists, but take care in unfamiliar areas. Try not to walk through quieter areas alone, especially at night. You can find public advisories and information about recent incidents on local law enforcement websites.\nMass shooting incidents can happen but are a very small percentage of murders. The US Department of Homeland Security has advice on what to do in an active shooter incident .\nResearch your destination before you travel and follow the advice of local authorities. Crime linked to illegal drugs is a major issue in Mexican states bordering Arizona, California, New Mexico and Texas. Some foreign nationals have been victims of crime in the border regions, but there is no evidence they were targeted because of their nationality."
+        },
+        {
+          "heading": "Protests",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#protests",
+          "text": "Protests are common and can become violent. Follow the instructions of local authorities who may introduce curfews or emergency orders. If you attend peaceful protests or mass gatherings:\n- be mindful of your surroundings\n- move away if there are signs of trouble\n- follow the instructions of local authorities"
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#laws-and-cultural-differences",
+          "text": "US states may have different laws. While you are in a state, you are subject to both that state’s laws as well as national (federal) law. Not adhering to all US state and federal law can put your visa status and future travel to the US at risk."
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#personal-id",
+          "text": "Always carry a passport showing you have permission to enter or remain in the US."
+        },
+        {
+          "heading": "Alcohol laws",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#alcohol-laws",
+          "text": "The national legal age for buying and drinking alcohol is 21 across the US."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through airports. US law prohibits the importation, exportation, manufacture, sale or transportation of drug paraphernalia. If you are convicted of any of these offenses, you will be subject to fines and imprisonment.\nAirports in USA have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers. All persons arriving at a port-of-entry to the United States are subject to inspection by U.S. Customs and Border Protection (CBP) officers.\nCheck state laws to make sure you follow laws on possession and use of controlled substances. The US Department of Justice provides a list of all controlled substances ."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#lgbt-travellers",
+          "text": "The US is a very diverse society and attitudes towards LGBT+ people differ hugely across the country. Check state and local laws for the areas you plan to travel to. Refer to entry requirements which may apply to LGBT+ travellers (see entry requirements ).\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Outdoor Activities",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#outdoor-activities",
+          "text": "If you’re taking part in organised outdoor activities, check that the company is reputable and has documented safety procedures.\nFor sports activities like skiing, potholing and mountaineering, and for sports classed as particularly dangerous (for example off-piste skiing, mountain biking, climbing or paragliding), your insurance should include:\n- mountain rescue services\n- helicopter costs\n- repatriation to your country of residence or possible transfer to neighbouring countries for treatment"
+        },
+        {
+          "heading": "Hiking",
+          "level": 3,
+          "parent_heading": "Outdoor Activities",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#hiking",
+          "text": "- Check weather forecasts and conditions and make sure you’re properly equipped for the worst-case scenario with items such as a map, compass, GPS and telecommunication equipment.\n- Risks are greater if you undertake any activity alone. You may want to hire a guide for expert advice. Always leave copies of your itinerary with someone.\n- Check the US National Park Service website for additional advice."
+        },
+        {
+          "heading": "Winter sports",
+          "level": 3,
+          "parent_heading": "Outdoor Activities",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#winter-sports",
+          "text": "- Read about preparing for winter sports abroad .\n- Take advice on weather and avalanche conditions before you travel. Follow local skiing laws and regulations.\n- Off-piste skiing is very dangerous and can invalidate your travel insurance. Avalanches are a risk in some areas. Follow safety instructions carefully and go with a qualified guide. Check ahead on the National Avalanche Center website"
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#road-travel",
+          "text": "If you are planning to drive in the US, see information on driving abroad and check the driving rules in the states you’ll be visiting .\nYou can use a UK photocard driving licence to drive in the US. You may need to get the 1949 version of the international driving permit ( IDP ) as well. IDP requirements vary in each state. For more information, consult individual states’ Department of Motor Vehicles as well as the American Automobile Association (AAA) .\nYou cannot buy an IDP outside the UK, so get one before you travel.\nIf you still have a paper driving licence, you must take another form of photo ID, such as your passport. You can also exchange your paper driving licence for a photocard licence .\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP ."
+        },
+        {
+          "heading": "Vehicle safety",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#vehicle-safety",
+          "text": "When travelling by car, you should:\n- check weather conditions before a long car journey, particularly in mountainous, isolated or desert areas where services may be limited\n- not sleep in your car by the road or in rest areas\n- avoid leaving any items on display in your car\n- stay on main roads\n- use well-lit car parks\nIf you’re in an accident, ask any other drivers involved to follow you to a public place and call the police."
+        },
+        {
+          "heading": "Petrol stations",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#petrol-stations",
+          "text": "Petrol stations that do not display the price of fuel usually charge considerably more than the national average. They’re often close to tourist destinations and airports. Make sure you know the price of fuel before using these services."
+        },
+        {
+          "heading": "Air travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#air-travel",
+          "text": "Before you travel, check the security measures you’re likely to face at the airport on the Transportation Security Administration ( TSA ) website. If you have a medical condition or disability and need assistance, contact TSA Cares .\nTo monitor airport conditions in the US, check the Federal Aviation Administration website."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Snowstorms",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#snowstorms",
+          "text": "Snowstorms can disrupt critical infrastructure, and cause power cuts, or delays and cancellations in major transport hubs. Contact your travel company or airline before you travel."
+        },
+        {
+          "heading": "Hurricanes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#hurricanes",
+          "text": "The Atlantic hurricane season normally runs from June to November. The Pacific hurricane season normally runs from May to November. Hurricanes can affect coastal regions, Hawaii and Guam. The South Pacific tropical cyclone season normally runs from November to May and can affect American Samoa.\nThe US National Oceanic and Atmospheric Administration’s (NOAA) seasonal outlook predicts a “below-normal Atlantic hurricane season” and an “above-normal hurricane season in the central Pacific basin”, including the waters around Hawaii in 2026. Travellers to the USA during hurricane season should check the websites of local, State and Federal agencies (such as NOAA and the US National Hurricane Center ) for the latest forecasts and conditions. You should also be aware of the possibility of disruption to flights and other transport services.\nYou should:\n- monitor approaching storms on the US National Hurricane Center website\n- follow instructions from local authorities, including evacuation orders\n- visit the Federal Emergency Management Agency ( FEMA ) website for information on preparing for extreme weather and evacuatingCheck with your airline or travel agent about possible disruption to flights or airport services and follow their advice"
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#earthquakes",
+          "text": "While earthquakes can happen anywhere without warning in the US, Alaska, California, Hawaii, Oregon, Puerto Rico, Washington and the entire Mississippi River Valley are at higher risk for earthquakes.\nThe FEMA website has advice about what to do before, during and after an earthquake ."
+        },
+        {
+          "heading": "Tornadoes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#tornadoes",
+          "text": "Tornadoes can happen anytime depending on weather conditions. The FEMA website has advice about what to do before, during and after a tornado ."
+        },
+        {
+          "heading": "Volcanic eruptions",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#volcanic-eruptions-",
+          "text": "There is volcanic activity across parts of the US with Alaska, Hawaii, California, Washington and Oregon having the largest number of active volcanoes. You should follow the advice of local authorities, including any evacuation orders.\nThe FEMA website has advice about what to do before, during and after a volcanic eruption ."
+        },
+        {
+          "heading": "Wildfires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#wildfires",
+          "text": "Forest and brush fires (wildfires) are a danger in many dry areas, particularly in canyons, hills and forests. High winds can mean fires spread rapidly.\nYou should:\n- monitor local media and weather reports\n- follow the advice of local authorities, including any evacuation orders\n- be careful in areas recently affected by wildfires, as there may be mudslides during heavy rainfall\nFor more information visit the National Interagency Fire Center and Fire Research and Management Exchange System websites.\nFor information about wildfires in California, see the CAL FIRE website."
+        },
+        {
+          "heading": "Flash flooding",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#flash-flooding",
+          "text": "Flash floods can cause travel disruption and damage to property and infrastructure. Check weather warnings from the US’s National Weather Service (NOAA) before travel and follow the advice of the local authorities."
+        },
+        {
+          "heading": "Arctic travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/usa/safety-and-security#arctic-travel",
+          "text": "Parts of the US are in the Arctic Circle, including some very remote areas of land and sea. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in the USA\nTerrorists are very likely to try and carry out attacks in the US.\nTerrorism attacks could be indiscriminate, including in places visited by tourists and foreign nationals such as:\n- crowded places and mass gatherings\n- transportation networks\n- sporting and cultural events\n- places of worship and religious sites\n- hospitals and clinics, schools and universities\nStay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities. The US Department of Homeland Security provides alerts within the US and its territories. If there is a life threatening emergency, call 911. US authorities regularly report that they have disrupted planned attacks and made arrests. Report suspicious activity to local law enforcement authorities.\nCrime\nProtecting your belongings\nDo not leave passports in rental cars, especially not in the boot. Gangs may target vehicles driven by people who look like tourists.\nViolent crime\nViolent crime and gun crime rarely affect tourists, but take care in unfamiliar areas. Try not to walk through quieter areas alone, especially at night. You can find public advisories and information about recent incidents on local law enforcement websites.\nMass shooting incidents can happen but are a very small percentage of murders. The US Department of Homeland Security has advice on what to do in an active shooter incident .\nResearch your destination before you travel and follow the advice of local authorities. Crime linked to illegal drugs is a major issue in Mexican states bordering Arizona, California, New Mexico and Texas. Some foreign nationals have been victims of crime in the border regions, but there is no evidence they were targeted because of their nationality.\nProtests\nProtests are common and can become violent. Follow the instructions of local authorities who may introduce curfews or emergency orders. If you attend peaceful protests or mass gatherings:\n- be mindful of your surroundings\n- move away if there are signs of trouble\n- follow the instructions of local authorities\nLaws and cultural differences\nUS states may have different laws. While you are in a state, you are subject to both that state’s laws as well as national (federal) law. Not adhering to all US state and federal law can put your visa status and future travel to the US at risk.\nPersonal ID\nAlways carry a passport showing you have permission to enter or remain in the US.\nAlcohol laws\nThe national legal age for buying and drinking alcohol is 21 across the US.\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through airports. US law prohibits the importation, exportation, manufacture, sale or transportation of drug paraphernalia. If you are convicted of any of these offenses, you will be subject to fines and imprisonment.\nAirports in USA have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers. All persons arriving at a port-of-entry to the United States are subject to inspection by U.S. Customs and Border Protection (CBP) officers.\nCheck state laws to make sure you follow laws on possession and use of controlled substances. The US Department of Justice provides a list of all controlled substances .\nLGBT+ travellers\nThe US is a very diverse society and attitudes towards LGBT+ people differ hugely across the country. Check state and local laws for the areas you plan to travel to. Refer to entry requirements which may apply to LGBT+ travellers (see entry requirements ).\nRead more advice for LGBT+ travellers .\nOutdoor Activities\nIf you’re taking part in organised outdoor activities, check that the company is reputable and has documented safety procedures.\nFor sports activities like skiing, potholing and mountaineering, and for sports classed as particularly dangerous (for example off-piste skiing, mountain biking, climbing or paragliding), your insurance should include:\n- mountain rescue services\n- helicopter costs\n- repatriation to your country of residence or possible transfer to neighbouring countries for treatment\nHiking\n- Check weather forecasts and conditions and make sure you’re properly equipped for the worst-case scenario with items such as a map, compass, GPS and telecommunication equipment.\n- Risks are greater if you undertake any activity alone. You may want to hire a guide for expert advice. Always leave copies of your itinerary with someone.\n- Check the US National Park Service website for additional advice.\nWinter sports\n- Read about preparing for winter sports abroad .\n- Take advice on weather and avalanche conditions before you travel. Follow local skiing laws and regulations.\n- Off-piste skiing is very dangerous and can invalidate your travel insurance. Avalanches are a risk in some areas. Follow safety instructions carefully and go with a qualified guide. Check ahead on the National Avalanche Center website\nTransport risks\nRoad travel\nIf you are planning to drive in the US, see information on driving abroad and check the driving rules in the states you’ll be visiting .\nYou can use a UK photocard driving licence to drive in the US. You may need to get the 1949 version of the international driving permit ( IDP ) as well. IDP requirements vary in each state. For more information, consult individual states’ Department of Motor Vehicles as well as the American Automobile Association (AAA) .\nYou cannot buy an IDP outside the UK, so get one before you travel.\nIf you still have a paper driving licence, you must take another form of photo ID, such as your passport. You can also exchange your paper driving licence for a photocard licence .\nHire car companies often have stricter requirements for their customers, such as a year of driving experience, a higher minimum age and holding an IDP .\nVehicle safety\nWhen travelling by car, you should:\n- check weather conditions before a long car journey, particularly in mountainous, isolated or desert areas where services may be limited\n- not sleep in your car by the road or in rest areas\n- avoid leaving any items on display in your car\n- stay on main roads\n- use well-lit car parks\nIf you’re in an accident, ask any other drivers involved to follow you to a public place and call the police.\nPetrol stations\nPetrol stations that do not display the price of fuel usually charge considerably more than the national average. They’re often close to tourist destinations and airports. Make sure you know the price of fuel before using these services.\nAir travel\nBefore you travel, check the security measures you’re likely to face at the airport on the Transportation Security Administration ( TSA ) website. If you have a medical condition or disability and need assistance, contact TSA Cares .\nTo monitor airport conditions in the US, check the Federal Aviation Administration website.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nSnowstorms\nSnowstorms can disrupt critical infrastructure, and cause power cuts, or delays and cancellations in major transport hubs. Contact your travel company or airline before you travel.\nHurricanes\nThe Atlantic hurricane season normally runs from June to November. The Pacific hurricane season normally runs from May to November. Hurricanes can affect coastal regions, Hawaii and Guam. The South Pacific tropical cyclone season normally runs from November to May and can affect American Samoa.\nThe US National Oceanic and Atmospheric Administration’s (NOAA) seasonal outlook predicts a “below-normal Atlantic hurricane season” and an “above-normal hurricane season in the central Pacific basin”, including the waters around Hawaii in 2026. Travellers to the USA during hurricane season should check the websites of local, State and Federal agencies (such as NOAA and the US National Hurricane Center ) for the latest forecasts and conditions. You should also be aware of the possibility of disruption to flights and other transport services.\nYou should:\n- monitor approaching storms on the US National Hurricane Center website\n- follow instructions from local authorities, including evacuation orders\n- visit the Federal Emergency Management Agency ( FEMA ) website for information on preparing for extreme weather and evacuatingCheck with your airline or travel agent about possible disruption to flights or airport services and follow their advice\nEarthquakes\nWhile earthquakes can happen anywhere without warning in the US, Alaska, California, Hawaii, Oregon, Puerto Rico, Washington and the entire Mississippi River Valley are at higher risk for earthquakes.\nThe FEMA website has advice about what to do before, during and after an earthquake .\nTornadoes\nTornadoes can happen anytime depending on weather conditions. The FEMA website has advice about what to do before, during and after a tornado .\nVolcanic eruptions\nThere is volcanic activity across parts of the US with Alaska, Hawaii, California, Washington and Oregon having the largest number of active volcanoes. You should follow the advice of local authorities, including any evacuation orders.\nThe FEMA website has advice about what to do before, during and after a volcanic eruption .\nWildfires\nForest and brush fires (wildfires) are a danger in many dry areas, particularly in canyons, hills and forests. High winds can mean fires spread rapidly.\nYou should:\n- monitor local media and weather reports\n- follow the advice of local authorities, including any evacuation orders\n- be careful in areas recently affected by wildfires, as there may be mudslides during heavy rainfall\nFor more information visit the National Interagency Fire Center and Fire Research and Management Exchange System websites.\nFor information about wildfires in California, see the CAL FIRE website.\nFlash flooding\nFlash floods can cause travel disruption and damage to property and infrastructure. Check weather warnings from the US’s National Weather Service (NOAA) before travel and follow the advice of the local authorities.\nArctic travel\nParts of the US are in the Arctic Circle, including some very remote areas of land and sea. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice .",
+      "text_sha256": "eb2802ce89efce4ef3e32aea26c2c72ffd5919c06ae28166064f2b85ca2c6604",
+      "linked_pages": {},
+      "collected_at": "2026-10-11T16:34:56.780701+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

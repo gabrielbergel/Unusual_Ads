@@ -1,0 +1,47 @@
+[
+    {
+        "country":"Afghanistan",
+        "source":"UK Foreign Office",
+        "summary":"! Warning FCDO advises against all travel to Afghanistan.",
+        "url":"https:\/\/www.gov.uk\/foreign-travel-advice\/afghanistan",
+        "collected_at":"2025-12-16T09:30:44.583",
+        "daily_cost_usd":20,
+        "tier":"Very Cheap"
+    },
+    {
+        "country":"Albania",
+        "source":"UK Foreign Office",
+        "summary":"Texto vazio encontrado no container.",
+        "url":"https:\/\/www.gov.uk\/foreign-travel-advice\/albania",
+        "collected_at":"2025-12-16T09:30:47.291",
+        "daily_cost_usd":45,
+        "tier":"Cheap"
+    },
+    {
+        "country":"Algeria",
+        "source":"UK Foreign Office",
+        "summary":"! Warning FCDO advises against all travel to parts of Algeria.",
+        "url":"https:\/\/www.gov.uk\/foreign-travel-advice\/algeria",
+        "collected_at":"2025-12-16T09:30:50.024",
+        "daily_cost_usd":30,
+        "tier":"Very Cheap"
+    },
+    {
+        "country":"Andorra",
+        "source":"UK Foreign Office",
+        "summary":"Texto vazio encontrado no container.",
+        "url":"https:\/\/www.gov.uk\/foreign-travel-advice\/andorra",
+        "collected_at":"2025-12-16T09:30:52.725",
+        "daily_cost_usd":120,
+        "tier":"Expensive"
+    },
+    {
+        "country":"Angola",
+        "source":"UK Foreign Office",
+        "summary":"! Warning FCDO advises against all but essential travel to parts of Angola.",
+        "url":"https:\/\/www.gov.uk\/foreign-travel-advice\/angola",
+        "collected_at":"2025-12-16T09:30:54.463",
+        "daily_cost_usd":100,
+        "tier":"Expensive"
+    }
+]

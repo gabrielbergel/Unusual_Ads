@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "country": "Bulgaria",
+  "country_slug": "bulgaria",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.935924+00:00",
+  "source_dates": {
+    "updated_at": "2025-10-09",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 1,
+  "official_warnings": [
+    {
+      "text": "Bulgaria - Level 1: Exercise Normal Precautions",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Bulgaria - Level 1: Exercise Normal Precautions",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2025-10-09",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgr.html",
+          "text": "Exercise normal precaution in Bulgaria\nBulgaria is generally a safe destination for travelers."
+        }
+      ],
+      "text": "Travel Advisory\nExercise normal precaution in Bulgaria\nBulgaria is generally a safe destination for travelers."
+    }
+  },
+  "errors": []
+}

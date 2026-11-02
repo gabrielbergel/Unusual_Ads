@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "country_slug": "estonia",
+  "country": "Estonia",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/estonia",
+  "collected_at": "2026-10-27T22:15:03.087421+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-07T00:00:00+00:00",
+    "updated_at": "2026-08-11T10:18:21+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Estonia",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/estonia",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-07T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:18:21+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "18dd076351e91d6bb5973900eba96b2886a06147cbd928ca94e042e339c5a970",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:15:02.874769+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Estonia",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-07T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:18:21+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Estonia",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#terrorism-in-estonia",
+          "text": "Although there’s no recent history of terrorism in Estonia, attacks cannot be ruled out.\nAttacks could be indiscriminate including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#crime",
+          "text": "Pickpockets can be a problem in bars and nightclubs in Tallinn’s Old Town."
+        },
+        {
+          "heading": "Drink spiking, alcohol and sexual assault",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#drink-spiking-alcohol-and-sexual-assault",
+          "text": "Attacks or assault, including sexual assaults, are rare but do occur. The risk is highest late at night around popular nightlife locations. To reduce your personal risk:\n- save the location of your accommodation on your maps app, so it’s easier to find at the end of the night\n- set up a WhatsApp group to keep in touch with others in your group\n- keep an eye on each other’s drinks to make sure they do not get spiked\n- do not let a friend walk back to their hotel alone\n- do not give a drunk person more alcohol\nAlcohol and drugs can reduce your vigilance, making you less in control. If you drink, know your limit. Drinks served in bars in Estonia are often stronger than those in the UK.\nReport anything that does not feel right to local authorities or hotel or club management."
+        },
+        {
+          "heading": "Taxi safety",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#taxi-safety",
+          "text": "Always use pre-arranged taxis or official taxis with ‘TAKSO’ signage. Do not accept lifts from unmarked vehicles or with strangers.\nIf you use an app, check that the car details match the car assigned to you. See ‘ transport risks ’ for more details."
+        },
+        {
+          "heading": "Bank card skimming",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#bank-card-skimming",
+          "text": "Keep cards in sight when paying in shops and restaurants. Read more about how to avoid card skimming ."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, are strictly prohibited, even in very small quantities. Severe penalties apply for possessing, using, buying, or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Estonia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity is legal in Estonia, and same-sex marriages have been recognised since 1 January 2024.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Estonia, see information on driving abroad and check the rules of the road in the RAC’s Estonia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive in Estonia with a UK driving licence. You must have the original V5C vehicle registration document with you. Check for more details on the Estonian state portal .\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Estonia, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience or a higher minimum age.\nDo not drink and drive. If you are tested and found to have more than a quarter of England’s legal limit of alcohol in your body, you may get a fine and possible imprisonment."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#taxis",
+          "text": "Do not hail unmarked taxis – they’re illegal. Make sure the taxi has:\n- a price list on the back window\n- the driver’s licence in a visible place\n- a working meter\n- ‘TAKSO’ signage (for taxis at taxi ranks)\nYou can also use taxi apps like Bolt, Forus and Uber."
+        },
+        {
+          "heading": "Drone incidents",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security#drone-incidents",
+          "text": "Some Ukrainian drones aimed at Russia have crossed into Estonian airspace. Follow official guidance as necessary."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Estonia\nAlthough there’s no recent history of terrorism in Estonia, attacks cannot be ruled out.\nAttacks could be indiscriminate including in places visited by foreign nationals. Stay aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nCrime\nPickpockets can be a problem in bars and nightclubs in Tallinn’s Old Town.\nDrink spiking, alcohol and sexual assault\nAttacks or assault, including sexual assaults, are rare but do occur. The risk is highest late at night around popular nightlife locations. To reduce your personal risk:\n- save the location of your accommodation on your maps app, so it’s easier to find at the end of the night\n- set up a WhatsApp group to keep in touch with others in your group\n- keep an eye on each other’s drinks to make sure they do not get spiked\n- do not let a friend walk back to their hotel alone\n- do not give a drunk person more alcohol\nAlcohol and drugs can reduce your vigilance, making you less in control. If you drink, know your limit. Drinks served in bars in Estonia are often stronger than those in the UK.\nReport anything that does not feel right to local authorities or hotel or club management.\nTaxi safety\nAlways use pre-arranged taxis or official taxis with ‘TAKSO’ signage. Do not accept lifts from unmarked vehicles or with strangers.\nIf you use an app, check that the car details match the car assigned to you. See ‘ transport risks ’ for more details.\nBank card skimming\nKeep cards in sight when paying in shops and restaurants. Read more about how to avoid card skimming .\nLaws and cultural differences\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in very small quantities. Severe penalties apply for possessing, using, buying, or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Estonia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex sexual activity is legal in Estonia, and same-sex marriages have been recognised since 1 January 2024.\nRead more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Estonia, see information on driving abroad and check the rules of the road in the RAC’s Estonia guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can drive in Estonia with a UK driving licence. You must have the original V5C vehicle registration document with you. Check for more details on the Estonian state portal .\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Estonia, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience or a higher minimum age.\nDo not drink and drive. If you are tested and found to have more than a quarter of England’s legal limit of alcohol in your body, you may get a fine and possible imprisonment.\nTaxis\nDo not hail unmarked taxis – they’re illegal. Make sure the taxi has:\n- a price list on the back window\n- the driver’s licence in a visible place\n- a working meter\n- ‘TAKSO’ signage (for taxis at taxi ranks)\nYou can also use taxi apps like Bolt, Forus and Uber.\nDrone incidents\nSome Ukrainian drones aimed at Russia have crossed into Estonian airspace. Follow official guidance as necessary.",
+      "text_sha256": "f02470c054570dd1c59cfb72587a5ebf94f8f9790feb88f301a079f81edfeab7",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:15:03.087403+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

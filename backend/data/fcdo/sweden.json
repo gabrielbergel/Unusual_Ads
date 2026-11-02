@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "country_slug": "sweden",
+  "country": "Sweden",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/sweden",
+  "collected_at": "2026-10-27T22:17:40.601545+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-18T00:00:00+00:00",
+    "updated_at": "2026-08-11T10:23:29+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Sweden",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/sweden",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-18T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:23:29+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden#about-fcdo-travel-advice-",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "addc8e8680868ab918a5ae0d1baa82e0828b884ab8e38584eecc2504a63c2e8c",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:39.901910+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Sweden",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-18T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:23:29+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Sweden",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#terrorism-in-sweden",
+          "text": "Terrorists are likely to try to carry out attacks in Sweden.\nAttacks could be indiscriminate, including in places frequented by foreign nationals.\nThe authorities in Sweden have successfully disrupted a number of planned attacks and made a number of arrests."
+        },
+        {
+          "heading": "Political demonstrations",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#political-demonstrations",
+          "text": "Demonstrations in Sweden are usually peaceful. Avoid demonstrations wherever possible and follow the advice of the local authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#protecting-your-belongings",
+          "text": "Take particular care of your belongings in major cities as pickpockets often target tourists for passports and cash.\nViolent crime does occur. Gang-related crime, including knife crime, shootings and explosions, has been reported in Malmö, Stockholm and Gothenburg."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#laws-and-cultural-differences",
+          "text": "Paying for sex is illegal, from 1 July 2025 this will also include the purchase of sexual acts online\nPhysical punishment of children is illegal."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Sweden have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity is legal in Sweden. Read more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Sweden, see information on driving abroad and check the rules of the road in the RAC’s Sweden guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou need a UK driving licence to drive in Sweden. Hire car companies often have stricter requirements for their customers, such as a year of driving experience and a minimum age.\nIf you are visiting Sweden, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nDuring winter, snow and ice on the roads cause accidents daily. From 1 December to 31 March, and any other times designated by the police, all vehicles must have winter tyres."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": ""
+        },
+        {
+          "heading": "Arctic travel",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security#arctic-travel",
+          "text": "Parts of Sweden are in the Arctic Circle, including some very remote areas of land. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice ."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Sweden\nTerrorists are likely to try to carry out attacks in Sweden.\nAttacks could be indiscriminate, including in places frequented by foreign nationals.\nThe authorities in Sweden have successfully disrupted a number of planned attacks and made a number of arrests.\nPolitical demonstrations\nDemonstrations in Sweden are usually peaceful. Avoid demonstrations wherever possible and follow the advice of the local authorities.\nCrime\nProtecting your belongings\nTake particular care of your belongings in major cities as pickpockets often target tourists for passports and cash.\nViolent crime does occur. Gang-related crime, including knife crime, shootings and explosions, has been reported in Malmö, Stockholm and Gothenburg.\nLaws and cultural differences\nPaying for sex is illegal, from 1 July 2025 this will also include the purchase of sexual acts online\nPhysical punishment of children is illegal.\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Sweden have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex sexual activity is legal in Sweden. Read more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Sweden, see information on driving abroad and check the rules of the road in the RAC’s Sweden guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou need a UK driving licence to drive in Sweden. Hire car companies often have stricter requirements for their customers, such as a year of driving experience and a minimum age.\nIf you are visiting Sweden, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nDuring winter, snow and ice on the roads cause accidents daily. From 1 December to 31 March, and any other times designated by the police, all vehicles must have winter tyres.\nExtreme weather and natural disasters\nArctic travel\nParts of Sweden are in the Arctic Circle, including some very remote areas of land. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice .",
+      "text_sha256": "3b4ea133225489c048705430d6ab4c7f8ef769d3657a284b28463fda2f1fedca",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:17:40.601527+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

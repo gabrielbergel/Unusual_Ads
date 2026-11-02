@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "country": "Mexico",
+  "country_slug": "mexico",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-11T17:16:16.136168+00:00",
+  "source_dates": {
+    "updated_at": "2026-05-29",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "Mexico Travel Advisory - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Mexico Travel Advisory - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-05-29",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+          "text": "Exercise increased caution in Mexico due to terrorism, crime, and kidnapping. Some areas have increased risk. Read the entire Travel Advisory.\n- Many violent crimes take place in Mexico. They include homicide, kidnapping, carjacking, sexual assault, and robbery. There is a risk of terrorist violence, including terrorist attacks and other activity in Mexico. Visit the U.S. Department of State’s country reports on terrorism to learn more.\n- The U.S. government has limited ability to help in many parts of Mexico, a large country in which conditions can vary widely from state to state and even within a state. U.S. government employees may not travel to certain high-risk areas, which may be within states that include low-risk areas.\n- Due to security risks, U.S. citizens should follow the same restrictions as U.S. government employees while traveling.\n- Emergency services are limited or unavailable in remote or rural areas.\n- If you encounter a road checkpoint, you should comply. Fleeing or ignoring instructions can lead to you being hurt or killed.\n- Check the maps of restricted areas ."
+        },
+        {
+          "heading": "U.S. government employee travel restrictions (U.S. citizens are strongly advised to follow):",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mex.html",
+          "text": "- May not travel between cities after dark.\n- Must rely on dispatched vehicles from regulated taxi stands or app-based services like Uber or Cabify and may not wave down taxis on the street.\n- Should avoid traveling alone, especially in remote areas.\n- May not drive between Mexican border cities and the interior of Mexico, with limited exceptions."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in Mexico due to terrorism, crime, and kidnapping. Some areas have increased risk. Read the entire Travel Advisory.\n- Many violent crimes take place in Mexico. They include homicide, kidnapping, carjacking, sexual assault, and robbery. There is a risk of terrorist violence, including terrorist attacks and other activity in Mexico. Visit the U.S. Department of State’s country reports on terrorism to learn more.\n- The U.S. government has limited ability to help in many parts of Mexico, a large country in which conditions can vary widely from state to state and even within a state. U.S. government employees may not travel to certain high-risk areas, which may be within states that include low-risk areas.\n- Due to security risks, U.S. citizens should follow the same restrictions as U.S. government employees while traveling.\n- Emergency services are limited or unavailable in remote or rural areas.\n- If you encounter a road checkpoint, you should comply. Fleeing or ignoring instructions can lead to you being hurt or killed.\n- Check the maps of restricted areas .\nU.S. government employee travel restrictions (U.S. citizens are strongly advised to follow):\n- May not travel between cities after dark.\n- Must rely on dispatched vehicles from regulated taxi stands or app-based services like Uber or Cabify and may not wave down taxis on the street.\n- Should avoid traveling alone, especially in remote areas.\n- May not drive between Mexican border cities and the interior of Mexico, with limited exceptions."
+    }
+  },
+  "errors": []
+}

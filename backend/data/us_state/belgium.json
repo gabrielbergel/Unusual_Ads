@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "country": "Belgium",
+  "country_slug": "belgium",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.935586+00:00",
+  "source_dates": {
+    "updated_at": "2026-07-23",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "Belgium - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Belgium - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-07-23",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bel.html",
+          "text": "Exercise increased caution in Belgium due to crime , terrorism , and unrest .\n- Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.\n- Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.\n- There is risk of terrorist violence, including terrorist attacks and other activity in Belgium.\n- Visit the U.S. Department of State's country reports on terrorism to learn more.\n- Large-scale, generally peaceful demonstrations related to the local political situation may occur. Demonstrations may disrupt transportation and other essential services.\n- Review our Travel Guidance for Belgium to learn how to prepare for a safe trip."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in Belgium due to crime , terrorism , and unrest .\n- Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings.\n- Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing.\n- There is risk of terrorist violence, including terrorist attacks and other activity in Belgium.\n- Visit the U.S. Department of State's country reports on terrorism to learn more.\n- Large-scale, generally peaceful demonstrations related to the local political situation may occur. Demonstrations may disrupt transportation and other essential services.\n- Review our Travel Guidance for Belgium to learn how to prepare for a safe trip."
+    }
+  },
+  "errors": []
+}

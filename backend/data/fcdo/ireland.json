@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "country_slug": "ireland",
+  "country": "Ireland",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/ireland",
+  "collected_at": "2026-10-27T22:15:48.311406+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-02-13T00:00:00+00:00",
+    "updated_at": "2026-09-04T10:53:16+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Ireland",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/ireland",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-13T00:00:00+00:00",
+        "updated_at": "2026-09-04T10:53:16+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Addition of information about ID requirements for travel between the UK and Ireland under the Common Travel Area (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Before you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "18dd076351e91d6bb5973900eba96b2886a06147cbd928ca94e042e339c5a970",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:15:47.615042+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Ireland",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-02-13T00:00:00+00:00",
+        "updated_at": "2026-09-04T10:53:16+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Ireland",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#terrorism-in-ireland",
+          "text": "Terrorist attacks in Ireland cannot be ruled out."
+        },
+        {
+          "heading": "Demonstrations",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#demonstrations",
+          "text": "Demonstrations, political gatherings, or marches can take place with little or no warning, particularly in cities.\nWhilst most demonstrations are peaceful, they can cause disruption, including to transport routes. If you’re near areas where they are taking place, you should remain aware of what is happening around you and follow the advice of the police and local authorities."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#crime",
+          "text": "Take precautions to reduce the risk of bag-snatching or pickpocketing. Avoid carrying valuables and large amounts of money. Lock your vehicle and park where possible in a secure car park. Most incidents occur in the larger cities."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#illegal-drugs",
+          "text": "Possession of even small quantities of drugs, including cannabis, carry severe penalties.\nYou should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport. Do not offer to carry any items for anyone else when entering or leaving Ireland.\nAirports in Ireland have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Ireland, see information on driving abroad and check the rules of the road in the RAC’s Ireland guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nIf you are visiting Ireland, you may be able to use your Blue Badge in some circumstances. Check local parking rules."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Ireland\nTerrorist attacks in Ireland cannot be ruled out.\nDemonstrations\nDemonstrations, political gatherings, or marches can take place with little or no warning, particularly in cities.\nWhilst most demonstrations are peaceful, they can cause disruption, including to transport routes. If you’re near areas where they are taking place, you should remain aware of what is happening around you and follow the advice of the police and local authorities.\nCrime\nTake precautions to reduce the risk of bag-snatching or pickpocketing. Avoid carrying valuables and large amounts of money. Lock your vehicle and park where possible in a secure car park. Most incidents occur in the larger cities.\nLaws and cultural differences\nIllegal drugs\nPossession of even small quantities of drugs, including cannabis, carry severe penalties.\nYou should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport. Do not offer to carry any items for anyone else when entering or leaving Ireland.\nAirports in Ireland have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nTransport risks\nRoad travel\nIf you are planning to drive in Ireland, see information on driving abroad and check the rules of the road in the RAC’s Ireland guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nIf you are visiting Ireland, you may be able to use your Blue Badge in some circumstances. Check local parking rules.",
+      "text_sha256": "d7c42f21b613a9d96ce5bd20a7764dbf28082f9123384dbe6d80fdbe2547e873",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:15:48.311389+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

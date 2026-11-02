@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "country_slug": "denmark",
+  "country": "Denmark",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/denmark",
+  "collected_at": "2026-10-27T22:14:57.305159+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-18T00:00:00+00:00",
+    "updated_at": "2026-08-11T10:18:28+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [],
+  "regional_page_status": "not_listed",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Denmark",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/denmark",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-18T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:18:28+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).",
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark",
+          "text": "This travel advice also covers the Faroe Islands and Greenland."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "This travel advice also covers the Faroe Islands and Greenland.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "00c1f3f863c1216d207dea77ecac82cd297ea5d36db2655619d61580ccad1378",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:14:57.096301+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Denmark",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-18T00:00:00+00:00",
+        "updated_at": "2026-08-11T10:18:28+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [],
+      "sections": [
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Denmark",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#terrorism-in-denmark",
+          "text": "Terrorist attacks in Denmark cannot be ruled out.\nAttacks could be indiscriminate, including in places frequented by foreigners."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "Crime levels are generally low, but pickpockets and bag-snatchers operate in crowded areas, mainly in Copenhagen.\nThieves use a variety of methods to distract you, particularly on crowded public transport. They sometimes also operate in hotel lobbies, cafes and restaurants.\nKeep your personal belongings, including passports and money, safe. Keep an eye on luggage, including in the overhead baggage compartment, when travelling on trains to and from the airport.\nPickpocketing and bag-snatching are common in the following areas of Copenhagen:\n- the central station\n- Nørreport Station\n- the main shopping street, Strøget\n- other areas popular with tourists such as Christiania, Nyhavn and Kongens Nytorv\n- inside Copenhagen Kastrup Airport\nTake extra care in Christiania and Nørrebro, particularly late at night. There have been some instances of gang violence in these areas."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Dress code",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#dress-code",
+          "text": "It’s illegal to wear clothing that conceals your face in a public place in Denmark. There are legal exemptions – for example, face masks for health reasons. If you cover your face in public, you may get a fine of 1,000 krone (around £115). If you do it again, the fine can increase."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using, or smuggling illegal drugs, including when transiting through airports.\nYou should expect long jail sentences of up to 10 years and substantial heavy fines.\nAirports in Denmark have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#lgbt-travellers",
+          "text": "Same-sex relationships and marriage are legal in Denmark.\nRead advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Denmark, see information on driving abroad and check the rules of the road in the RAC’s Denmark guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Denmark. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience and a higher minimum age.\nCyclists often have the right of way. Always check cycle lanes before turning right. Pedestrians also often have right of way to cross ahead of you if you are turning at traffic lights.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Denmark, you may be able to use your Blue Badge in some circumstances. Check local parking rules."
+        },
+        {
+          "heading": "Bicycles and scooters",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#bicycles-and-scooters",
+          "text": "Many bicycle accidents happen when pedestrians do not give the right of way to bicycles. There are online guides in English on cycling in Denmark at Visit Copenhagen and the Danish Cyclists’ Federation (’Cyklistforbundet’).\nElectric scooters are subject to road traffic rules. If you hire and use a scooter under the influence of alcohol, you could be prosecuted for drink-driving and you may be fined."
+        },
+        {
+          "heading": "Arctic travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#arctic-travel",
+          "text": "Greenland is in the Arctic Circle, and most of it is very remote. Emergency medical assistance and search and rescue services are limited in these areas. See Arctic travel safety advice ."
+        },
+        {
+          "heading": "Greenland",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#greenland",
+          "text": "Travel between towns is by air, sea or dogsled only. Arctic weather can affect travel, and you should be prepared for delays and cancellations.\nDuring busy periods or when there is travel disruption, there may be no accommodation available unless you have booked ahead.\nSupply chains are limited and travel times are long. Make sure you travel with sufficient prescription medication for all of your time in Greenland."
+        },
+        {
+          "heading": "The Faroe Islands",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security#the-faroe-islands",
+          "text": "Smaller roads may be unpaved and winding.\nThe weather can change quickly, and you should prepare appropriately for the activity you are planning."
+        }
+      ],
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Denmark\nTerrorist attacks in Denmark cannot be ruled out.\nAttacks could be indiscriminate, including in places frequented by foreigners.\nCrime\nProtecting yourself and your belongings\nCrime levels are generally low, but pickpockets and bag-snatchers operate in crowded areas, mainly in Copenhagen.\nThieves use a variety of methods to distract you, particularly on crowded public transport. They sometimes also operate in hotel lobbies, cafes and restaurants.\nKeep your personal belongings, including passports and money, safe. Keep an eye on luggage, including in the overhead baggage compartment, when travelling on trains to and from the airport.\nPickpocketing and bag-snatching are common in the following areas of Copenhagen:\n- the central station\n- Nørreport Station\n- the main shopping street, Strøget\n- other areas popular with tourists such as Christiania, Nyhavn and Kongens Nytorv\n- inside Copenhagen Kastrup Airport\nTake extra care in Christiania and Nørrebro, particularly late at night. There have been some instances of gang violence in these areas.\nLaws and cultural differences\nDress code\nIt’s illegal to wear clothing that conceals your face in a public place in Denmark. There are legal exemptions – for example, face masks for health reasons. If you cover your face in public, you may get a fine of 1,000 krone (around £115). If you do it again, the fine can increase.\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using, or smuggling illegal drugs, including when transiting through airports.\nYou should expect long jail sentences of up to 10 years and substantial heavy fines.\nAirports in Denmark have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex relationships and marriage are legal in Denmark.\nRead advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Denmark, see information on driving abroad and check the rules of the road in the RAC’s Denmark guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Denmark. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience and a higher minimum age.\nCyclists often have the right of way. Always check cycle lanes before turning right. Pedestrians also often have right of way to cross ahead of you if you are turning at traffic lights.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Denmark, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nBicycles and scooters\nMany bicycle accidents happen when pedestrians do not give the right of way to bicycles. There are online guides in English on cycling in Denmark at Visit Copenhagen and the Danish Cyclists’ Federation (’Cyklistforbundet’).\nElectric scooters are subject to road traffic rules. If you hire and use a scooter under the influence of alcohol, you could be prosecuted for drink-driving and you may be fined.\nArctic travel\nGreenland is in the Arctic Circle, and most of it is very remote. Emergency medical assistance and search and rescue services are limited in these areas. See Arctic travel safety advice .\nGreenland\nTravel between towns is by air, sea or dogsled only. Arctic weather can affect travel, and you should be prepared for delays and cancellations.\nDuring busy periods or when there is travel disruption, there may be no accommodation available unless you have booked ahead.\nSupply chains are limited and travel times are long. Make sure you travel with sufficient prescription medication for all of your time in Greenland.\nThe Faroe Islands\nSmaller roads may be unpaved and winding.\nThe weather can change quickly, and you should prepare appropriately for the activity you are planning.",
+      "text_sha256": "ca4ff0952a6ca9777fa6efcc8c74b0fd8faa257d93c464d3043a9547900641cd",
+      "linked_pages": {},
+      "collected_at": "2026-10-27T22:14:57.305142+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

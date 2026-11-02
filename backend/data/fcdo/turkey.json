@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "country_slug": "turkey",
+  "country": "Turkey",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+  "collected_at": "2026-10-27T22:17:52.846459+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-20T00:00:00+00:00",
+    "updated_at": "2026-10-27T16:07:12+00:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of Turkey.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/turkey"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Turkey",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-20T00:00:00+00:00",
+        "updated_at": "2026-10-27T16:07:12+00:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information about regional tensions (‘Warnings and insurance’ page).",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Turkey.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#areas-where-fcdo-advises-against-travel",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Turkey-Syria border",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#turkey-syria-border",
+          "text": "FCDO advises against all travel to within 10km of the border with Syria due to fighting and a heightened risk of terrorism. If you are in Syria, follow FCDO Travel Advice for Syria . The FCDO cannot facilitate entry for British nationals into Turkey from Syria.\nFind out more about why FCDO advises against travel ."
+        },
+        {
+          "heading": "Support from the UK government",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#supportfrom-the-uk-government",
+          "text": "While 24-hour consular assistance is available by phone or online, in-person consular support is severely limited in areas where we advise against travel."
+        },
+        {
+          "heading": "Regional tensions",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#regional-tensions",
+          "text": "The context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited to, organisations, businesses, facilities, and institutions. There have been strikes and retaliatory attacks by Iran and others across the region against civilian and US military infrastructure.\nBritish nationals in, or planning to travel through, the Middle East should be prepared for possible flight cancellations, airspace closures, and travel disruptions. You should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- follow advice from the local authorities\n- monitor local and international media for the latest information, including updates relating to airports and airspace which could close at short notice\n- stay away from areas around security or military facilities\n- keep your departure plans under review, and ensure your travel documents are up to date\n- if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling debris caused by intercepts, and you are safest inside a secure structure. Do not approach or touch any drone or missile fragments or unusual objects"
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide and any specific travel advice that applies to you:\n- women travellers\n- disabled travellers\n- LGBT+ travellers\n- solo and independent travel\n- volunteering and adventure travel"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help British nationals make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Areas where FCDO advises against travel\nYour travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nTurkey-Syria border\nFCDO advises against all travel to within 10km of the border with Syria due to fighting and a heightened risk of terrorism. If you are in Syria, follow FCDO Travel Advice for Syria . The FCDO cannot facilitate entry for British nationals into Turkey from Syria.\nFind out more about why FCDO advises against travel .\nSupport from the UK government\nWhile 24-hour consular assistance is available by phone or online, in-person consular support is severely limited in areas where we advise against travel.\nRegional tensions\nThe context in the Middle East remains deeply unpredictable and the risk of sudden escalation is high. Since conflict began in early 2026, Iran has stated its intention to target locations associated with the US and Israel, including, but not limited to, organisations, businesses, facilities, and institutions. There have been strikes and retaliatory attacks by Iran and others across the region against civilian and US military infrastructure.\nBritish nationals in, or planning to travel through, the Middle East should be prepared for possible flight cancellations, airspace closures, and travel disruptions. You should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- follow advice from the local authorities\n- monitor local and international media for the latest information, including updates relating to airports and airspace which could close at short notice\n- stay away from areas around security or military facilities\n- keep your departure plans under review, and ensure your travel documents are up to date\n- if advised to take shelter, stay indoors or find the nearest safe building or designated shelter. An interior stairwell or a room with as few external walls or windows as possible may provide additional protection. The greatest risk is from falling debris caused by intercepts, and you are safest inside a secure structure. Do not approach or touch any drone or missile fragments or unusual objects\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide and any specific travel advice that applies to you:\n- women travellers\n- disabled travellers\n- LGBT+ travellers\n- solo and independent travel\n- volunteering and adventure travel\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help British nationals make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "fc0362fb042010546218cd2b044024d4be93a42e037b8e3025dcd9e6b7847b7f",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:17:52.325372+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Turkey",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-20T00:00:00+00:00",
+        "updated_at": "2026-10-27T16:07:12+00:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Turkey.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
+          "text": "This guide also has safety advice for regions of Turkey ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Turkey",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#terrorism-in-turkey",
+          "text": "Terrorists are likely to try to carry out attacks in Turkey.\nMost terrorist attacks have occurred in southeast Turkey, Ankara and Istanbul. You should remain aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nSee Regional risks for details about the areas in south-east Turkey where FCDO advises against travel.\nThere have been several attacks involving knives, firearms and explosives. Attacks could be indiscriminate including in places visited by foreign nationals, such as:\n- public buildings\n- places of worship\n- airports\n- large public gatherings, including major events, public holidays, religious occasions\nExamples of recent attacks include:\n- in April 2026, two police officers were injured after three gunmen opened fire near a building housing the Israeli Consulate in Istanbul\n- in September 2025, three police officers were killed and three people injured in an attack on a police station by a lone gunman in Izmir\n- in October 2024, five people were killed and 22 injured in an attack on the Turkish Aerospace Industries’ facility in Kahramankazan, 40km northwest of central Ankara\n- in February 2024, one person was killed in an armed attack on the Çağlayan courthouse in Istanbul by the terrorist group DHKP/C\n- in January 2024, one person was killed by two gunmen in the Santa Maria Catholic Church in Sariyer, in an attack claimed by Daesh\n- in 2022, six people were killed in an explosion in central Istanbul\nExtremist groups based in Syria, including Daesh and Al-Qaeda linked groups, have the capacity to carry out attacks in Turkey. Daesh has previously targeted border crossings and nearby locations on the Syrian side of the border."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#political-situation",
+          "text": "Regular demonstrations and protests are currently taking place in Istanbul and other cities across Turkey. Demonstrations may become violent. The police response has included use of tear gas and water cannons.\nEvents in Israel and Palestine have led to heightened tensions in the region and in locations across Turkey. Demonstrations continue to occur outside diplomatic missions connected to the conflict in major cities, particularly Israeli diplomatic missions in Ankara and Istanbul.\nAvoid all demonstrations and leave the area if one develops. Local transport routes may be disrupted."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#crime",
+          "text": ""
+        },
+        {
+          "heading": "Protecting yourself and your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#protecting-yourself-and-your-belongings",
+          "text": "Street robbery and pickpocketing are common in the major tourist areas of Istanbul. Be aware of your personal belongings and make sure they are always secure."
+        },
+        {
+          "heading": "Counterfeit banknotes",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#counterfeit-banknotes",
+          "text": "Banks and money exchanges may not accept 50 or 100 US dollar bills, due to a reported surge in counterfeit banknotes of these denominations in Turkey. You should not accept these banknotes where possible."
+        },
+        {
+          "heading": "Drink and food spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#drink-and-food-spiking",
+          "text": "Be wary of strangers approaching you to change money, or to take you to a restaurant or nightclub. If strangers offer you food and drink these could be spiked. Buy your own drinks and always keep sight of them."
+        },
+        {
+          "heading": "Methanol poisoning",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#methanol-poisoning",
+          "text": "There has been an increase in cases of serious illness caused by alcoholic drinks containing methanol in popular travel destinations around the world.\nIn Turkey, including Ankara and Istanbul, people have died or suffered serious illness after drinking illegally produced local spirits and counterfeit bottles of branded alcohol.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Drink Spiking and methanol poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking."
+        },
+        {
+          "heading": "Sexual assault",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#sexual-assault",
+          "text": "Among the 4.27 million British travellers that visited Turkey in 2025, 29 cases of sexual assault, including rape, were reported to British consular staff. The majority of cases that have been reported took place during the tourist season in coastal resort areas. Often these crimes were committed by someone the victim may have met during the day, with a significant number being by hotel or spa staff. There have also been sexual attacks on minors visiting toilet facilities alone. Be extra vigilant in these situations.\nTake extra precautions:\n- make sure children and young people are always accompanied by known and trusted people and not left alone with hotel or excursion staff\n- use reputable providers for any services and excursions, carry out research beforehand, including by consulting your tour operator if you have one\n- don’t unnecessarily share personal details such as, information about your accommodation, personal contact information or social media accounts\nSee advice for women travelling abroad and information for British nationals affected by rape or sexual assault abroad\nIf you experience sexual harassment or assault, or if you feel threatened or unsafe, report it as soon as possible to the hotel and to the Turkish police or gendarmerie. Call 112 for police. Contact your nearest British Consulate for Consular support."
+        },
+        {
+          "heading": "Taxi safety",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#taxi-safety",
+          "text": "Accepting lifts from drivers of unofficial taxis is highly risky. Find a registered taxi, note the registration number before entering and ensure the fare is metered. App-based taxis and pre-booked taxis are also widely available."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "E-sims",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#e-sims",
+          "text": "Access to some e-sim services is restricted in Turkey. Check with your provider before travelling."
+        },
+        {
+          "heading": "Ramadan",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#ramadan",
+          "text": "Ramadan is a holy month for Muslims in Turkey. The next Ramadan will likely begin between early February and early March in 2027 and will last for 29 or 30 days. Get more advice when you arrive from your tour guide, hotel or business contacts.\nDuring this time, it may cause offence if you:\n- eat, drink, smoke or chew gum in public in the daytime, including in your car\n- play loud music or dance\n- swear in public\nYou should also:\n- check opening hours of shops and restaurants\n- be aware that if hotels and restaurants are providing food or drink in fasting hours, they may separate you from Islamic guests, for example with screens\n- follow local dress codes – clothing that does not meet local dress codes may cause more offence at this time\n- be aware that driving may be erratic, particularly when people are trying to get home at dusk\n- be patient and show tolerance – fasting can cause tiredness, particularly during the late afternoon and early evening"
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#personal-id",
+          "text": "It is illegal not to carry some form of photographic ID in Turkey. Always carry your passport or residence permit. In some busy areas, especially Istanbul, the authorities may stop people for ID checks. There are also several police checkpoints on main roads across Turkey. Cooperate with officials conducting checks."
+        },
+        {
+          "heading": "Children and accommodation",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#children-and-accommodation",
+          "text": "There are some reports of hotels refusing to check-in children aged 17 and under who are not accompanied by a parent or guardian, unless written parental consent has been provided (and in some cases notarised). Check with your accommodation provider in advance."
+        },
+        {
+          "heading": "Dress code",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#dress-code",
+          "text": "Dress modestly if you’re visiting a mosque or a religious shrine to avoid causing offence."
+        },
+        {
+          "heading": "Personal injury claims",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#personal-injury-claims",
+          "text": "There are reports of tourists being encouraged to submit a claim for personal injury if they have experienced gastric illness in Turkey. Find out what you can do if you have suffered a personal injury on the Citizens Advice website . Only make a claim if you have genuinely suffered from injury or illness. If you make a false or fraudulent claim, you may face legal proceedings in the UK or Turkey."
+        },
+        {
+          "heading": "Smoking bans",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#smoking-bans",
+          "text": "Smoking is illegal on public transport and in all indoor workplaces and public places. Smoking is restricted in some outdoor areas where cultural, artistic, sports or entertainment activities are held."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long prison sentence of 4 to 24 years and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through airports.\nAirports in Turkey have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Stray dogs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#stray-dogs",
+          "text": "Most towns and cities have stray dogs. Packs congregate in parks and wastelands and can be aggressive. Take care and do not approach stray dogs. If you’re bitten, get medical advice immediately. Rabies and other animal borne diseases are present in Turkey."
+        },
+        {
+          "heading": "Sale of antiquities",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#sale-of-antiquities",
+          "text": "Buying or exporting antiquities is illegal. You could be fined and receive a prison sentence of 5 to 12 years. Some historical items found at local markets and in antique shops can be sold within Turkey but are illegal to export. Confirm the status of antique items before you buy them."
+        },
+        {
+          "heading": "Using cameras",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#using-cameras",
+          "text": "Do not take photographs of or near military or official installations. Ask for permission before photographing people."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity is legal in Turkey. However, some parts of the country are socially conservative and public displays of affection may attract unwanted attention. Same-sex relationships are not legally recognised.\nSince 2015, authorities have banned or dispersed Pride events. Anti-LGBT+ statements by senior public figures have increased in recent years, and restrictions on LGBT+ organisations have increased. Turkish authorities have carried out operations against LGBT+ organisations and activists across the country.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Comments about the nation and flag",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#comments-about-the-nation-and-flag",
+          "text": "It is illegal to insult the Turkish nation or the national flag. Insulting the President or the founder of the Turkish Republic, Mustafa Kemal Atatürk, is also a criminal offence. These laws can apply to comments or images online no matter where you were or when you posted them. Defacing Turkish banknotes is also illegal. Offences under these laws are punishable by a prison sentence of between 6 months and 3 years."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": ""
+        },
+        {
+          "heading": "Extreme sports",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#extreme-sports",
+          "text": "If you do an extreme sport, check that adequate safety precautions are in place. British nationals have been injured and killed doing extreme sports. Only use reputable operators. Make sure you are given full instructions and training before your activity. Make sure your travel insurance covers you for all activities you do. Always read the details of your insurance cover, especially the small print and exclusions on your policy."
+        },
+        {
+          "heading": "Paragliding",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#paragliding",
+          "text": "Paragliding is an extreme sport and carries the risk of serious injury or death. British nationals have died or been seriously injured whilst paragliding in Turkey.\nMake sure you are given full instructions and training before your activity.\nIf you are near where paragliding activities take place, be aware that the landing area may be in a public area. Keep a reasonable distance from potential landing zones for your personal safety."
+        },
+        {
+          "heading": "Quad biking and mopeds",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#quad-biking-and-mopeds",
+          "text": "Quad biking is an extreme sport and carries the risk of serious injury or death. You need specific travel insurance to cover quad biking. Always read the details of your insurance cover, especially the small print and exclusions on your policy.\nMake sure you are given full instructions and training before your activity.\nInsurance sold by the hire company usually only provides third party insurance. It’s likely you will be charged for any damage to the rental vehicle and you may face arrest if you do not pay.\nIf you hire a moped you need a valid driving licence with at least category A1 - ‘light motorcycle’. Make sure the vehicle is in good condition. Drivers and passengers must wear helmets. Failure to do so may invalidate your insurance. If police stop you, they will fine you and take your licence."
+        },
+        {
+          "heading": "Jeep safaris",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#jeep-safaris",
+          "text": "Jeep safaris can be dangerous - there have been a number of reported accidents in recent years. If you join a jeep safari, use a reputable company who have adequate health and safety procedures and equipment. Always check that activities are covered by your insurance."
+        },
+        {
+          "heading": "Water sports",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#water-sports",
+          "text": "Book activities at a licensed water sports centre and before you start:\n- make sure the paperwork is completed\n- ask for a safety demonstration\n- make sure you know how to call for help"
+        },
+        {
+          "heading": "Swimming and beaches",
+          "level": 3,
+          "parent_heading": "Outdoor activities and adventure tourism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#swimming-and-beaches",
+          "text": "Every year, people drown in the sea and in swimming pools in Turkey. Always supervise children, even if they can swim or there is a lifeguard present.\nTake care when swimming in the sea. Some beaches may have strong undercurrents.\nHidden rocks or shallow depths can cause serious injury or death. Do not dive into unknown water.\nFollow local advice if jellyfish or urchins are present. See further information on the Turkish Marine Research Foundation’s page.\nMany beaches have a flag system. Make sure you understand the system and follow any warnings (a red flag means you must not enter the water). Follow instructions from lifeguards. Take extra care and seek local advice if there are no lifeguards, flags, or signs.\nSee further tips on ABTA’s swim safe pages and Water Safety on Holiday from the Royal Life Saving Society."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#road-travel",
+          "text": "If you are planning to drive in Turkey, see information on driving abroad .\nYou need a 1968 international driving permit (IDP) or a UK driving licence notarised in Turkish to drive in Turkey. The 1949 IDP is not accepted any more. You cannot buy an IDP outside the UK, so get one before you travel. You must also carry a green card to show you have third party insurance.\nIf you bring a vehicle registered in another country into Turkey, observe the Turkish customs regulations. Check if you need a UK sticker to drive your car outside the UK ."
+        },
+        {
+          "heading": "Driving conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#driving-conditions",
+          "text": "Take care when travelling by road, particularly at night. Approach checkpoints slowly and follow the instructions of security personnel. Roads between major cities are generally in excellent condition, but the road surface can be poor in remote areas. Accidents are common – mainly due to poor or reckless driving.\nIt is illegal to ride without a helmet on motorcycles and mopeds. You may get a severe fine if you are not wearing a helmet.\nDo not drink and drive. The police fine drunk drivers and they could confiscate your licence for 6 months."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#earthquakes",
+          "text": "Many parts of Turkey regularly experience earthquakes and tremors. These can be high magnitude, cause damage to infrastructure, and pose a risk to life.\nA 6.2-magnitude earthquake which occurred in the Sea of Marmara in April 2025, was felt strongly in Istanbul. Be aware of the risk of aftershocks. See Turkey’s Disaster and Emergency Management Authority’s (AFAD) earthquake page for the latest information about seismic activity in Turkey.\nFollow advice from local authorities, tour operators and accommodation providers. See the US Federal Emergency Management Agency guidance about what to do before, during and after an earthquake ."
+        },
+        {
+          "heading": "Extreme temperatures",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#extreme-temperatures",
+          "text": "Extreme temperatures can affect many areas of Turkey over the summer months.\nThe NHS has information on how to cope in hot weather ."
+        },
+        {
+          "heading": "Wildfires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#wildfires",
+          "text": "Wildfires happen frequently in Turkey during summer.\nYou could get a fine or prison sentence for lighting a fire of any kind or discarding cigarettes in risk areas such as woodland. Look out for signs that tell you fires, barbeques, and smoking are prohibited.\nIf there is a wildfire in your area, local authorities may tell you to leave your accommodation. Follow the directions of local authorities.\nIf you see a wildfire, call emergency services on 112."
+        },
+        {
+          "heading": "Flooding",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security#flooding",
+          "text": "Severe rainstorms can cause flooding and landslides across Turkey, damaging roads and bridges. Some routes may become impassable, making it difficult to travel and reducing essential services.\nIf you’re in an affected area:\n- monitor local media\n- follow instructions of local authorities, including evacuation orders"
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Turkey .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Turkey\nTerrorists are likely to try to carry out attacks in Turkey.\nMost terrorist attacks have occurred in southeast Turkey, Ankara and Istanbul. You should remain aware of your surroundings, keep up to date with local media reports and follow the advice of local authorities.\nSee Regional risks for details about the areas in south-east Turkey where FCDO advises against travel.\nThere have been several attacks involving knives, firearms and explosives. Attacks could be indiscriminate including in places visited by foreign nationals, such as:\n- public buildings\n- places of worship\n- airports\n- large public gatherings, including major events, public holidays, religious occasions\nExamples of recent attacks include:\n- in April 2026, two police officers were injured after three gunmen opened fire near a building housing the Israeli Consulate in Istanbul\n- in September 2025, three police officers were killed and three people injured in an attack on a police station by a lone gunman in Izmir\n- in October 2024, five people were killed and 22 injured in an attack on the Turkish Aerospace Industries’ facility in Kahramankazan, 40km northwest of central Ankara\n- in February 2024, one person was killed in an armed attack on the Çağlayan courthouse in Istanbul by the terrorist group DHKP/C\n- in January 2024, one person was killed by two gunmen in the Santa Maria Catholic Church in Sariyer, in an attack claimed by Daesh\n- in 2022, six people were killed in an explosion in central Istanbul\nExtremist groups based in Syria, including Daesh and Al-Qaeda linked groups, have the capacity to carry out attacks in Turkey. Daesh has previously targeted border crossings and nearby locations on the Syrian side of the border.\nPolitical situation\nRegular demonstrations and protests are currently taking place in Istanbul and other cities across Turkey. Demonstrations may become violent. The police response has included use of tear gas and water cannons.\nEvents in Israel and Palestine have led to heightened tensions in the region and in locations across Turkey. Demonstrations continue to occur outside diplomatic missions connected to the conflict in major cities, particularly Israeli diplomatic missions in Ankara and Istanbul.\nAvoid all demonstrations and leave the area if one develops. Local transport routes may be disrupted.\nCrime\nProtecting yourself and your belongings\nStreet robbery and pickpocketing are common in the major tourist areas of Istanbul. Be aware of your personal belongings and make sure they are always secure.\nCounterfeit banknotes\nBanks and money exchanges may not accept 50 or 100 US dollar bills, due to a reported surge in counterfeit banknotes of these denominations in Turkey. You should not accept these banknotes where possible.\nDrink and food spiking\nBe wary of strangers approaching you to change money, or to take you to a restaurant or nightclub. If strangers offer you food and drink these could be spiked. Buy your own drinks and always keep sight of them.\nMethanol poisoning\nThere has been an increase in cases of serious illness caused by alcoholic drinks containing methanol in popular travel destinations around the world.\nIn Turkey, including Ankara and Istanbul, people have died or suffered serious illness after drinking illegally produced local spirits and counterfeit bottles of branded alcohol.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Drink Spiking and methanol poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking.\nSexual assault\nAmong the 4.27 million British travellers that visited Turkey in 2025, 29 cases of sexual assault, including rape, were reported to British consular staff. The majority of cases that have been reported took place during the tourist season in coastal resort areas. Often these crimes were committed by someone the victim may have met during the day, with a significant number being by hotel or spa staff. There have also been sexual attacks on minors visiting toilet facilities alone. Be extra vigilant in these situations.\nTake extra precautions:\n- make sure children and young people are always accompanied by known and trusted people and not left alone with hotel or excursion staff\n- use reputable providers for any services and excursions, carry out research beforehand, including by consulting your tour operator if you have one\n- don’t unnecessarily share personal details such as, information about your accommodation, personal contact information or social media accounts\nSee advice for women travelling abroad and information for British nationals affected by rape or sexual assault abroad\nIf you experience sexual harassment or assault, or if you feel threatened or unsafe, report it as soon as possible to the hotel and to the Turkish police or gendarmerie. Call 112 for police. Contact your nearest British Consulate for Consular support.\nTaxi safety\nAccepting lifts from drivers of unofficial taxis is highly risky. Find a registered taxi, note the registration number before entering and ensure the fare is metered. App-based taxis and pre-booked taxis are also widely available.\nLaws and cultural differences\nE-sims\nAccess to some e-sim services is restricted in Turkey. Check with your provider before travelling.\nRamadan\nRamadan is a holy month for Muslims in Turkey. The next Ramadan will likely begin between early February and early March in 2027 and will last for 29 or 30 days. Get more advice when you arrive from your tour guide, hotel or business contacts.\nDuring this time, it may cause offence if you:\n- eat, drink, smoke or chew gum in public in the daytime, including in your car\n- play loud music or dance\n- swear in public\nYou should also:\n- check opening hours of shops and restaurants\n- be aware that if hotels and restaurants are providing food or drink in fasting hours, they may separate you from Islamic guests, for example with screens\n- follow local dress codes – clothing that does not meet local dress codes may cause more offence at this time\n- be aware that driving may be erratic, particularly when people are trying to get home at dusk\n- be patient and show tolerance – fasting can cause tiredness, particularly during the late afternoon and early evening\nPersonal ID\nIt is illegal not to carry some form of photographic ID in Turkey. Always carry your passport or residence permit. In some busy areas, especially Istanbul, the authorities may stop people for ID checks. There are also several police checkpoints on main roads across Turkey. Cooperate with officials conducting checks.\nChildren and accommodation\nThere are some reports of hotels refusing to check-in children aged 17 and under who are not accompanied by a parent or guardian, unless written parental consent has been provided (and in some cases notarised). Check with your accommodation provider in advance.\nDress code\nDress modestly if you’re visiting a mosque or a religious shrine to avoid causing offence.\nPersonal injury claims\nThere are reports of tourists being encouraged to submit a claim for personal injury if they have experienced gastric illness in Turkey. Find out what you can do if you have suffered a personal injury on the Citizens Advice website . Only make a claim if you have genuinely suffered from injury or illness. If you make a false or fraudulent claim, you may face legal proceedings in the UK or Turkey.\nSmoking bans\nSmoking is illegal on public transport and in all indoor workplaces and public places. Smoking is restricted in some outdoor areas where cultural, artistic, sports or entertainment activities are held.\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long prison sentence of 4 to 24 years and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through airports.\nAirports in Turkey have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nStray dogs\nMost towns and cities have stray dogs. Packs congregate in parks and wastelands and can be aggressive. Take care and do not approach stray dogs. If you’re bitten, get medical advice immediately. Rabies and other animal borne diseases are present in Turkey.\nSale of antiquities\nBuying or exporting antiquities is illegal. You could be fined and receive a prison sentence of 5 to 12 years. Some historical items found at local markets and in antique shops can be sold within Turkey but are illegal to export. Confirm the status of antique items before you buy them.\nUsing cameras\nDo not take photographs of or near military or official installations. Ask for permission before photographing people.\nLGBT+ travellers\nSame-sex sexual activity is legal in Turkey. However, some parts of the country are socially conservative and public displays of affection may attract unwanted attention. Same-sex relationships are not legally recognised.\nSince 2015, authorities have banned or dispersed Pride events. Anti-LGBT+ statements by senior public figures have increased in recent years, and restrictions on LGBT+ organisations have increased. Turkish authorities have carried out operations against LGBT+ organisations and activists across the country.\nRead more advice for LGBT+ travellers .\nComments about the nation and flag\nIt is illegal to insult the Turkish nation or the national flag. Insulting the President or the founder of the Turkish Republic, Mustafa Kemal Atatürk, is also a criminal offence. These laws can apply to comments or images online no matter where you were or when you posted them. Defacing Turkish banknotes is also illegal. Offences under these laws are punishable by a prison sentence of between 6 months and 3 years.\nOutdoor activities and adventure tourism\nExtreme sports\nIf you do an extreme sport, check that adequate safety precautions are in place. British nationals have been injured and killed doing extreme sports. Only use reputable operators. Make sure you are given full instructions and training before your activity. Make sure your travel insurance covers you for all activities you do. Always read the details of your insurance cover, especially the small print and exclusions on your policy.\nParagliding\nParagliding is an extreme sport and carries the risk of serious injury or death. British nationals have died or been seriously injured whilst paragliding in Turkey.\nMake sure you are given full instructions and training before your activity.\nIf you are near where paragliding activities take place, be aware that the landing area may be in a public area. Keep a reasonable distance from potential landing zones for your personal safety.\nQuad biking and mopeds\nQuad biking is an extreme sport and carries the risk of serious injury or death. You need specific travel insurance to cover quad biking. Always read the details of your insurance cover, especially the small print and exclusions on your policy.\nMake sure you are given full instructions and training before your activity.\nInsurance sold by the hire company usually only provides third party insurance. It’s likely you will be charged for any damage to the rental vehicle and you may face arrest if you do not pay.\nIf you hire a moped you need a valid driving licence with at least category A1 - ‘light motorcycle’. Make sure the vehicle is in good condition. Drivers and passengers must wear helmets. Failure to do so may invalidate your insurance. If police stop you, they will fine you and take your licence.\nJeep safaris\nJeep safaris can be dangerous - there have been a number of reported accidents in recent years. If you join a jeep safari, use a reputable company who have adequate health and safety procedures and equipment. Always check that activities are covered by your insurance.\nWater sports\nBook activities at a licensed water sports centre and before you start:\n- make sure the paperwork is completed\n- ask for a safety demonstration\n- make sure you know how to call for help\nSwimming and beaches\nEvery year, people drown in the sea and in swimming pools in Turkey. Always supervise children, even if they can swim or there is a lifeguard present.\nTake care when swimming in the sea. Some beaches may have strong undercurrents.\nHidden rocks or shallow depths can cause serious injury or death. Do not dive into unknown water.\nFollow local advice if jellyfish or urchins are present. See further information on the Turkish Marine Research Foundation’s page.\nMany beaches have a flag system. Make sure you understand the system and follow any warnings (a red flag means you must not enter the water). Follow instructions from lifeguards. Take extra care and seek local advice if there are no lifeguards, flags, or signs.\nSee further tips on ABTA’s swim safe pages and Water Safety on Holiday from the Royal Life Saving Society.\nTransport risks\nRoad travel\nIf you are planning to drive in Turkey, see information on driving abroad .\nYou need a 1968 international driving permit (IDP) or a UK driving licence notarised in Turkish to drive in Turkey. The 1949 IDP is not accepted any more. You cannot buy an IDP outside the UK, so get one before you travel. You must also carry a green card to show you have third party insurance.\nIf you bring a vehicle registered in another country into Turkey, observe the Turkish customs regulations. Check if you need a UK sticker to drive your car outside the UK .\nDriving conditions\nTake care when travelling by road, particularly at night. Approach checkpoints slowly and follow the instructions of security personnel. Roads between major cities are generally in excellent condition, but the road surface can be poor in remote areas. Accidents are common – mainly due to poor or reckless driving.\nIt is illegal to ride without a helmet on motorcycles and mopeds. You may get a severe fine if you are not wearing a helmet.\nDo not drink and drive. The police fine drunk drivers and they could confiscate your licence for 6 months.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nMany parts of Turkey regularly experience earthquakes and tremors. These can be high magnitude, cause damage to infrastructure, and pose a risk to life.\nA 6.2-magnitude earthquake which occurred in the Sea of Marmara in April 2025, was felt strongly in Istanbul. Be aware of the risk of aftershocks. See Turkey’s Disaster and Emergency Management Authority’s (AFAD) earthquake page for the latest information about seismic activity in Turkey.\nFollow advice from local authorities, tour operators and accommodation providers. See the US Federal Emergency Management Agency guidance about what to do before, during and after an earthquake .\nExtreme temperatures\nExtreme temperatures can affect many areas of Turkey over the summer months.\nThe NHS has information on how to cope in hot weather .\nWildfires\nWildfires happen frequently in Turkey during summer.\nYou could get a fine or prison sentence for lighting a fire of any kind or discarding cigarettes in risk areas such as woodland. Look out for signs that tell you fires, barbeques, and smoking are prohibited.\nIf there is a wildfire in your area, local authorities may tell you to leave your accommodation. Follow the directions of local authorities.\nIf you see a wildfire, call emergency services on 112.\nFlooding\nSevere rainstorms can cause flooding and landslides across Turkey, damaging roads and bridges. Some routes may become impassable, making it difficult to travel and reducing essential services.\nIf you’re in an affected area:\n- monitor local media\n- follow instructions of local authorities, including evacuation orders",
+      "text_sha256": "b2500d509af33af8c62d90a44a355009f5acdd4cb3e68f04831b5b9aecb3ef99",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:17:52.639934+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Turkey",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-20T00:00:00+00:00",
+        "updated_at": "2026-10-27T16:07:12+00:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Turkey.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks",
+          "text": "This section has safety advice for regions of Turkey. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice ."
+        },
+        {
+          "heading": "Turkey-Syria border",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks#turkey-syria-border",
+          "text": "FCDO advises against all travel within 10km of the Turkey-Syria border.\nFighting in Syria continues in areas close to the Turkish border and there is a heightened risk of terrorism in the region. See Terrorism .\nDue to the ongoing conflict in Syria, roads in Hatay Province leading towards the border may be closed at short notice."
+        },
+        {
+          "heading": "Hakkari province, south-east Turkey",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks#hakkari-province-south-east-turkey",
+          "text": "In Hakkari province you must get permission from the local Governor’s Office to visit areas near the border with Iraq and Iran. If visiting with a travel agent or tour group, confirm with them whether you need an individual permit. Keep up to date with local media and follow the advice of the local authorities."
+        },
+        {
+          "heading": "Mount Ararat, eastern Turkey",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks#mount-ararat-eastern-turkey",
+          "text": "Mount Ararat, in Ağrı Province, is a special military zone. You must have permission from the Doğubayazıt government office and pay a fee. If visiting with a travel agent or tour group, confirm with them whether you need an individual permit.\nTake extra care if you’re travelling to this area. Keep up to date with local media and follow the advice of the local authorities."
+        }
+      ],
+      "text": "This section has safety advice for regions of Turkey. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice .\nTurkey-Syria border\nFCDO advises against all travel within 10km of the Turkey-Syria border.\nFighting in Syria continues in areas close to the Turkish border and there is a heightened risk of terrorism in the region. See Terrorism .\nDue to the ongoing conflict in Syria, roads in Hatay Province leading towards the border may be closed at short notice.\nHakkari province, south-east Turkey\nIn Hakkari province you must get permission from the local Governor’s Office to visit areas near the border with Iraq and Iran. If visiting with a travel agent or tour group, confirm with them whether you need an individual permit. Keep up to date with local media and follow the advice of the local authorities.\nMount Ararat, eastern Turkey\nMount Ararat, in Ağrı Province, is a special military zone. You must have permission from the Doğubayazıt government office and pay a fee. If visiting with a travel agent or tour group, confirm with them whether you need an individual permit.\nTake extra care if you’re travelling to this area. Keep up to date with local media and follow the advice of the local authorities.",
+      "text_sha256": "2e7e3d0534b5d44677eea1dbcfbd5174fe5c991f4ca5921a8d4af653ba7c025e",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:17:52.846440+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

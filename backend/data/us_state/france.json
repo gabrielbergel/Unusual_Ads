@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "country": "France",
+  "country_slug": "france",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-27T22:18:54.937018+00:00",
+  "source_dates": {
+    "updated_at": "2026-10-21",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "France - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "France - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-10-21",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fra.html",
+          "text": "Exercise increased caution in France due to terrorism and unrest .\nViolence and rioting have recently occurred in France and may continue. Avoid demonstrations and areas of unrest. Stay away from areas with large crowds or significant police activity.\nPickpocketing and phone thefts are common, especially in crowded places. Terrorist groups continue to plan possible attacks in France and may attack with little to no warning. There are also regular, peaceful protests and strikes in Paris and other cities throughout France.\nPickpocketing and phone thefts are frequent crimes. They can occur in crowded areas such as:\n- Airports\n- Subways and train cars\n- Tourist attractions\n- Train stations\nTerrorist groups continue to plan possible attacks in France. They may attack with little or no warning. Possible targets include:\n- Tourist locations\n- Transportation hubs and airports\n- Markets and shopping malls\n- Local government facilities\n- Hotels, restaurants, and clubs\n- Places of worship\n- Major sporting and cultural events\n- Educational institutions\n- Parks\n- Other public areas\nDemonstrations and strikes happen often in Paris and other cities in France.\n- Protests can disrupt transportation services.\n- Protests have turned violent or caused property damage.\n- Police may respond with force, including water cannons and tear gas."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in France due to terrorism and unrest .\nViolence and rioting have recently occurred in France and may continue. Avoid demonstrations and areas of unrest. Stay away from areas with large crowds or significant police activity.\nPickpocketing and phone thefts are common, especially in crowded places. Terrorist groups continue to plan possible attacks in France and may attack with little to no warning. There are also regular, peaceful protests and strikes in Paris and other cities throughout France.\nPickpocketing and phone thefts are frequent crimes. They can occur in crowded areas such as:\n- Airports\n- Subways and train cars\n- Tourist attractions\n- Train stations\nTerrorist groups continue to plan possible attacks in France. They may attack with little or no warning. Possible targets include:\n- Tourist locations\n- Transportation hubs and airports\n- Markets and shopping malls\n- Local government facilities\n- Hotels, restaurants, and clubs\n- Places of worship\n- Major sporting and cultural events\n- Educational institutions\n- Parks\n- Other public areas\nDemonstrations and strikes happen often in Paris and other cities in France.\n- Protests can disrupt transportation services.\n- Protests have turned violent or caused property damage.\n- Police may respond with force, including water cannons and tear gas."
+    }
+  },
+  "errors": []
+}

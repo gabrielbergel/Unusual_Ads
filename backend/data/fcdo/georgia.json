@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "country_slug": "georgia",
+  "country": "Georgia",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+  "collected_at": "2026-10-27T22:15:21.274113+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-01-22T00:00:00+00:00",
+    "updated_at": "2026-09-15T13:48:38+01:00",
+    "still_current_at": "2026-10-27"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of Georgia.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/georgia"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "Georgia",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-22T00:00:00+00:00",
+        "updated_at": "2026-09-15T13:48:38+01:00",
+        "still_current_at": "2026-10-27"
+      },
+      "latest_update": "Updated information about the political situation and driving conditions ('Safety and security' page).",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Georgia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#areas-where-fcdo-advises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "South Ossetia and Abkhazia",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#south-ossetia-and-abkhazia",
+          "text": "For security reasons, FCDO advises against all travel to the Russian occupied regions of:\n- South Ossetia\n- Abkhazia\nFCDO also advises against all but essential travel to areas immediately next to the administrative boundary lines with South Ossetia and Abkhazia.\nFCDO cannot provide face-to-face support to British nationals travelling in South Ossetia and Abkhazia, as UK government employees are restricted from travelling there.\nFind out more about why FCDO advises against travel ."
+        },
+        {
+          "heading": "Global travel impacts due to escalation in the Middle East",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#global-travel-impacts-due-to-escalation-in-the-middle-east",
+          "text": "Escalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\nIf you have been impacted by travel disruption and need to review your visa contact the Ministry of Foreign Affairs of Georgia ."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#about-fcdo-travel-advice",
+          "text": "The Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nSouth Ossetia and Abkhazia\nFor security reasons, FCDO advises against all travel to the Russian occupied regions of:\n- South Ossetia\n- Abkhazia\nFCDO also advises against all but essential travel to areas immediately next to the administrative boundary lines with South Ossetia and Abkhazia.\nFCDO cannot provide face-to-face support to British nationals travelling in South Ossetia and Abkhazia, as UK government employees are restricted from travelling there.\nFind out more about why FCDO advises against travel .\nGlobal travel impacts due to escalation in the Middle East\nEscalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\nIf you have been impacted by travel disruption and need to review your visa contact the Ministry of Foreign Affairs of Georgia .\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth & Development Office ( FCDO ) provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "58d28bb69d554d87a5eee84ae58251980a76d8e433b4d67273f4d12badb05dda",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:15:20.743563+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "Georgia",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-22T00:00:00+00:00",
+        "updated_at": "2026-09-15T13:48:38+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Georgia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
+          "text": "This guide also has safety advice for regions of Georgia ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad ."
+        },
+        {
+          "heading": "Terrorism in Georgia",
+          "level": 3,
+          "parent_heading": "Terrorism",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#terrorism-in-georgia",
+          "text": "Terrorist attacks in Georgia cannot be ruled out. Attacks could happen anywhere and affect western interests and places visited by foreigners, such as tourist sites and cultural events."
+        },
+        {
+          "heading": "Political situation",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#political-situation",
+          "text": "9 September marked the 650th consecutive day of protests. Some of these have led to violent confrontation between police and protesters. In Tbilisi the demonstrations are now mainly focused on the Parliament building on Rustaveli Avenue, but they can spread to other areas, particularly on Saturday evenings/nights and on the anniversaries of significant political events. Demonstrations also take place in other cities and towns. Demonstrations may lead to travel disruption.\nTensions can escalate without warning. You should:\n- check local media\n- avoid large gatherings and demonstrations\n- follow the advice of local authorities\nIf you participate or engage in political demonstrations, you may face additional questioning on exit or be refused re-entry to Georgia.\nIf you have unpaid fines, you may be refused exit until these are paid."
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#crime",
+          "text": "Crime levels are low. You should:\n- take sensible precautious to avoid pick-pocketing, particularly in crowded places\n- not leave valuables unattended\n- stay aware of your surroundings\n- always keep your mobile phone charged and with you\nGeorgian law protects everyone’s human rights and equality, but ethnic minorities and LGBT+ people may face discrimination. Harassment and assault based on race does take place. Those perceived as being part of or supporting the LGBT+ community may face harassment and assault.\nIf someone attempts to assault you or you feel threatened, call the emergency number 112 and ask for the police."
+        },
+        {
+          "heading": "Drink spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#drink-spiking",
+          "text": "There have been reports of drink spiking in Georgia. Be wary of strangers approaching you to take you to a restaurant or nightclub. If strangers offer you food and drink these items may contain drugs that could put you at risk. Buy your own drinks and always keep sight of them to avoid them being spiked.\nFor more information about spiking, read Travel Aware’s information on Spiking and methanol poisoning ."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Personal ID",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#personal-id",
+          "text": "You are not legally required to always carry ID, but if the police or a service provider (hotel, bank etc) ask you for ID you are expected to show your passport."
+        },
+        {
+          "heading": "Dress codes and behaviour in public",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#dress-codes-and-behaviour-in-public",
+          "text": "Tbilisi is a cosmopolitan city. There can be more conservative attitudes in rural areas. When travelling outside cities, be aware of cultural sensitivities around modest dress (particularly in places of worship) and showing affection in public."
+        },
+        {
+          "heading": "Money",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#money",
+          "text": "Prices may be quoted in US dollars and euros, but goods and services must be paid for in local currency (lari).\nTravellers’ cheques are rarely accepted. Outside major towns, you may not find ATMs or be able to use credit and debit cards. Take enough cash in lari if travelling to rural or remote areas."
+        },
+        {
+          "heading": "Illegal drugs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#illegal-drugs",
+          "text": "Illegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence of 5 to 25 years and heavy fines for possessing, using, or smuggling of illegal drugs, including when transiting through the airport.\nAirports in Georgia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers."
+        },
+        {
+          "heading": "Using cameras",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#using-cameras",
+          "text": "Do not photograph sensitive sites like military bases and power installations.\nBe aware of cultural sensitivities when photographing churches and other religious sites."
+        },
+        {
+          "heading": "Using Drones",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#using-drones",
+          "text": "You must register any drone with a video or audio recording system at the Georgian Civil Aviation Agency before it can be used in a public place. To register you need your passport and a valid email address. Foreign nationals cannot register drones online, so you will need to do this in person at the Civil Aviation Agency office.\nYou must get a special licence from the Civil Aviation Authority for any drone that weighs more than 250g but less than 25kg, even if it does not have a video or audio system."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual activity is legal in Georgia, and there are anti-discrimination laws, but same-sex relationships are still not widely accepted.\nShowing affection in public may result in discrimination or harassment. Homophobic harassment and assault take place.\nPride marches in 2019 and 2021 were cancelled because the police did not guarantee security. In 2023, a Pride event was cancelled after a violent protest.\nRead more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Surrogacy",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#surrogacy",
+          "text": "The Georgian Parliament is expected to adopt a law banning surrogacy for foreign couples soon. Keep up to date and get emails when we update Georgia travel advice .\nIf you’re visiting Georgia to arrange an international surrogacy, consider the risks and challenges involved. Surrogacy is a complex, lengthy process. You should:\n- make sure you’re aware of the facts and well-prepared before starting the process\n- get specialist legal advice on Georgian and UK laws before making any arrangements\n- read FCDO and Home Office guidance on surrogacy overseas\n- research clinics and hospitals thoroughly to make sure they are safe and reputable\nThe British Embassy cannot get involved in surrogacy arrangements or recommend hospitals or clinics.\nCommissioning a surrogacy will not automatically mean that the child holds British citizenship. To bring your child born through surrogacy from Georgia to the UK, you must apply for a full British passport . You need a Georgian birth certificate for this. Check the Public Service Hall and Service Development Agency websites and research the rules for leaving the country with children (some legal details are in Georgian only). You can stay visa-free in Georgia for a continuous period of up to one year. The Georgian Ministry of Foreign Affairs has more information."
+        },
+        {
+          "heading": "Trade with South Ossetia and Abkhazia",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#trade-with-south-ossetia-and-abkhazia",
+          "text": "Anyone trading with Abkhazia and South Ossetia must have a licence issued by the Georgia government. This includes buying and selling property and most financial transactions. Anyone trading without a licence may face penalties under Georgian civil and criminal law."
+        },
+        {
+          "heading": "Outdoor activities and adventure tourism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#outdoor-activities-and-adventure-tourism",
+          "text": "Make sure your travel insurance covers your activities.\nIf you get into trouble during hiking, skiing, adventure travel or extreme sports, the emergency response may be limited.\nOff-piste skiing is very dangerous. It can be difficult to get accurate information on mountain conditions, including avalanche risks. Read preparing for winter sports abroad .\nIf you’re doing extreme sports, consider going with specialist guides. Many insurance policies will not cover damage to rental equipment or skiing off-piste without a guide.\nBe aware that safety standards in Georgia may not be as high as those in the UK. For example, several people were injured when a ski lift at Gudauri malfunctioned in 2018 and a tourist helicopter crashed near Stepantsminda (Kazbegi) in 2019.\nIf you plan to hike close to the administrative boundary lines, consider hiring a professional guide."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#transport-risks",
+          "text": "Take usual precautions after dark in unfamiliar areas.\nStreet lighting away from main roads can be poor and pavements uneven. There may be occasional short power cuts – consider carrying a torch."
+        },
+        {
+          "heading": "Taxis",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#taxis",
+          "text": "Taxi provision and safety has improved significantly. To stay safe using taxis:\n- do not flag taxis in the street\n- try to pre-book taxis through an app\n- check the taxi has working seatbelts"
+        },
+        {
+          "heading": "Road travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#road-travel",
+          "text": "If you’re planning to drive in Georgia, see information on driving abroad and check the rules of the road in the RAC’s Georgia guide .\nYou can drive in Georgia with a UK driving licence for up to one year. If you’re hiring a car, check with the car hire company before you travel whether they will accept the UK licence or whether you will need a 1968 international driving permit (IDP) . You cannot buy an IDP outside the UK, so get one before you travel.\nDrink driving punishments can be severe. Georgia has a lower blood alcohol content limit than the UK, so avoid alcohol if driving."
+        },
+        {
+          "heading": "Driving conditions",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#driving-conditions",
+          "text": "Take care when driving, especially at night. Be aware that:\n- roads outside city centres are often badly lit and poor quality\n- stray livestock can be a hazard\n- road markings and the right of way can be confusing\n- many cars are poorly maintained\n- driving can be erratic\n- heavy rain, flooding and snow at higher altitudes can affect roads and bridges making travel difficult or impossible (particularly in remote areas)\n- landslides are common\nConstruction work is currently ongoing in the vicinity of central Tbilisi.\nIf you’re travelling outside Tbilisi, particularly in remote areas, make sure your vehicle is suitable for off-road driving and check weather conditions locally. Access to medical facilities may be limited in remote areas, and available facilities may not have modern medical equipment."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#rail-travel",
+          "text": "Take usual precautions with your personal safety and belongings. Compartments on sleeper trains usually have locks.\nThere is a daily train service between Georgia and Azerbaijan."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "Find out what you can do to prepare for and respond to extreme weather and natural hazards ."
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#earthquakes",
+          "text": "There are frequent small earthquakes in Georgia. The most recent significant earthquake took place in 2022 – a 6.2 magnitude earthquake struck 104km south-west of Tbilisi.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
+        },
+        {
+          "heading": "Wildfires",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security#wildfires",
+          "text": "Lightning and wildfires are a risk in summer, particularly in the mountains."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of Georgia .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Georgia\nTerrorist attacks in Georgia cannot be ruled out. Attacks could happen anywhere and affect western interests and places visited by foreigners, such as tourist sites and cultural events.\nPolitical situation\n9 September marked the 650th consecutive day of protests. Some of these have led to violent confrontation between police and protesters. In Tbilisi the demonstrations are now mainly focused on the Parliament building on Rustaveli Avenue, but they can spread to other areas, particularly on Saturday evenings/nights and on the anniversaries of significant political events. Demonstrations also take place in other cities and towns. Demonstrations may lead to travel disruption.\nTensions can escalate without warning. You should:\n- check local media\n- avoid large gatherings and demonstrations\n- follow the advice of local authorities\nIf you participate or engage in political demonstrations, you may face additional questioning on exit or be refused re-entry to Georgia.\nIf you have unpaid fines, you may be refused exit until these are paid.\nCrime\nCrime levels are low. You should:\n- take sensible precautious to avoid pick-pocketing, particularly in crowded places\n- not leave valuables unattended\n- stay aware of your surroundings\n- always keep your mobile phone charged and with you\nGeorgian law protects everyone’s human rights and equality, but ethnic minorities and LGBT+ people may face discrimination. Harassment and assault based on race does take place. Those perceived as being part of or supporting the LGBT+ community may face harassment and assault.\nIf someone attempts to assault you or you feel threatened, call the emergency number 112 and ask for the police.\nDrink spiking\nThere have been reports of drink spiking in Georgia. Be wary of strangers approaching you to take you to a restaurant or nightclub. If strangers offer you food and drink these items may contain drugs that could put you at risk. Buy your own drinks and always keep sight of them to avoid them being spiked.\nFor more information about spiking, read Travel Aware’s information on Spiking and methanol poisoning .\nLaws and cultural differences\nPersonal ID\nYou are not legally required to always carry ID, but if the police or a service provider (hotel, bank etc) ask you for ID you are expected to show your passport.\nDress codes and behaviour in public\nTbilisi is a cosmopolitan city. There can be more conservative attitudes in rural areas. When travelling outside cities, be aware of cultural sensitivities around modest dress (particularly in places of worship) and showing affection in public.\nMoney\nPrices may be quoted in US dollars and euros, but goods and services must be paid for in local currency (lari).\nTravellers’ cheques are rarely accepted. Outside major towns, you may not find ATMs or be able to use credit and debit cards. Take enough cash in lari if travelling to rural or remote areas.\nIllegal drugs\nIllegal drugs, including cannabis, carry severe penalties. You should expect a long jail sentence of 5 to 25 years and heavy fines for possessing, using, or smuggling of illegal drugs, including when transiting through the airport.\nAirports in Georgia have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nUsing cameras\nDo not photograph sensitive sites like military bases and power installations.\nBe aware of cultural sensitivities when photographing churches and other religious sites.\nUsing Drones\nYou must register any drone with a video or audio recording system at the Georgian Civil Aviation Agency before it can be used in a public place. To register you need your passport and a valid email address. Foreign nationals cannot register drones online, so you will need to do this in person at the Civil Aviation Agency office.\nYou must get a special licence from the Civil Aviation Authority for any drone that weighs more than 250g but less than 25kg, even if it does not have a video or audio system.\nLGBT+ travellers\nSame-sex sexual activity is legal in Georgia, and there are anti-discrimination laws, but same-sex relationships are still not widely accepted.\nShowing affection in public may result in discrimination or harassment. Homophobic harassment and assault take place.\nPride marches in 2019 and 2021 were cancelled because the police did not guarantee security. In 2023, a Pride event was cancelled after a violent protest.\nRead more advice for LGBT+ travellers .\nSurrogacy\nThe Georgian Parliament is expected to adopt a law banning surrogacy for foreign couples soon. Keep up to date and get emails when we update Georgia travel advice .\nIf you’re visiting Georgia to arrange an international surrogacy, consider the risks and challenges involved. Surrogacy is a complex, lengthy process. You should:\n- make sure you’re aware of the facts and well-prepared before starting the process\n- get specialist legal advice on Georgian and UK laws before making any arrangements\n- read FCDO and Home Office guidance on surrogacy overseas\n- research clinics and hospitals thoroughly to make sure they are safe and reputable\nThe British Embassy cannot get involved in surrogacy arrangements or recommend hospitals or clinics.\nCommissioning a surrogacy will not automatically mean that the child holds British citizenship. To bring your child born through surrogacy from Georgia to the UK, you must apply for a full British passport . You need a Georgian birth certificate for this. Check the Public Service Hall and Service Development Agency websites and research the rules for leaving the country with children (some legal details are in Georgian only). You can stay visa-free in Georgia for a continuous period of up to one year. The Georgian Ministry of Foreign Affairs has more information.\nTrade with South Ossetia and Abkhazia\nAnyone trading with Abkhazia and South Ossetia must have a licence issued by the Georgia government. This includes buying and selling property and most financial transactions. Anyone trading without a licence may face penalties under Georgian civil and criminal law.\nOutdoor activities and adventure tourism\nMake sure your travel insurance covers your activities.\nIf you get into trouble during hiking, skiing, adventure travel or extreme sports, the emergency response may be limited.\nOff-piste skiing is very dangerous. It can be difficult to get accurate information on mountain conditions, including avalanche risks. Read preparing for winter sports abroad .\nIf you’re doing extreme sports, consider going with specialist guides. Many insurance policies will not cover damage to rental equipment or skiing off-piste without a guide.\nBe aware that safety standards in Georgia may not be as high as those in the UK. For example, several people were injured when a ski lift at Gudauri malfunctioned in 2018 and a tourist helicopter crashed near Stepantsminda (Kazbegi) in 2019.\nIf you plan to hike close to the administrative boundary lines, consider hiring a professional guide.\nTransport risks\nTake usual precautions after dark in unfamiliar areas.\nStreet lighting away from main roads can be poor and pavements uneven. There may be occasional short power cuts – consider carrying a torch.\nTaxis\nTaxi provision and safety has improved significantly. To stay safe using taxis:\n- do not flag taxis in the street\n- try to pre-book taxis through an app\n- check the taxi has working seatbelts\nRoad travel\nIf you’re planning to drive in Georgia, see information on driving abroad and check the rules of the road in the RAC’s Georgia guide .\nYou can drive in Georgia with a UK driving licence for up to one year. If you’re hiring a car, check with the car hire company before you travel whether they will accept the UK licence or whether you will need a 1968 international driving permit (IDP) . You cannot buy an IDP outside the UK, so get one before you travel.\nDrink driving punishments can be severe. Georgia has a lower blood alcohol content limit than the UK, so avoid alcohol if driving.\nDriving conditions\nTake care when driving, especially at night. Be aware that:\n- roads outside city centres are often badly lit and poor quality\n- stray livestock can be a hazard\n- road markings and the right of way can be confusing\n- many cars are poorly maintained\n- driving can be erratic\n- heavy rain, flooding and snow at higher altitudes can affect roads and bridges making travel difficult or impossible (particularly in remote areas)\n- landslides are common\nConstruction work is currently ongoing in the vicinity of central Tbilisi.\nIf you’re travelling outside Tbilisi, particularly in remote areas, make sure your vehicle is suitable for off-road driving and check weather conditions locally. Access to medical facilities may be limited in remote areas, and available facilities may not have modern medical equipment.\nRail travel\nTake usual precautions with your personal safety and belongings. Compartments on sleeper trains usually have locks.\nThere is a daily train service between Georgia and Azerbaijan.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nThere are frequent small earthquakes in Georgia. The most recent significant earthquake took place in 2022 – a 6.2 magnitude earthquake struck 104km south-west of Tbilisi.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .\nWildfires\nLightning and wildfires are a risk in summer, particularly in the mountains.",
+      "text_sha256": "63c0ef20cbc56ca07acc2c2799cce8404a894bc5ad6edf80e8034f4879c57ef2",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
+      },
+      "collected_at": "2026-10-27T22:15:21.058567+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "Georgia",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-01-22T00:00:00+00:00",
+        "updated_at": "2026-09-15T13:48:38+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of Georgia.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks",
+          "text": "This section has safety advice for regions of Georgia. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice ."
+        },
+        {
+          "heading": "South Ossetia and Abkhazia",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks#south-ossetia-and-abkhazia",
+          "text": "For security reasons, FCDO advises against all travel to the Russian occupied regions of:\n- South Ossetia\n- Abkhazia\nFCDO also advises against all but essential travel to areas immediately next to the administrative boundary lines with South Ossetia and Abkhazia.\nThe administrative boundary lines with the Russian occupied regions of Abkhazia and South Ossetia are generally unmarked and away from roads. Take care not to cross the lines – you could be arrested by the region’s self-declared authorities.\nThe Georgia and UK governments do not recognise the unilateral declarations of independence by the Russian occupied regions of South Ossetia and Abkhazia. Following international law, the Georgian government claims the right to exercise sovereignty in these territories. The UK government, along with almost all other states, recognises Georgia’s right to do this.\nConsular support is not available in Abkhazia and South Ossetia."
+        },
+        {
+          "heading": "Buying property in South Ossetia and Abkhazia",
+          "level": 3,
+          "parent_heading": "South Ossetia and Abkhazia",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks#buying-property-in-south-ossetia-and-abkhazia",
+          "text": "Ownership of many properties in these regions is disputed. There are thousands of claims to property ownership from people displaced by conflicts following the collapse of the USSR.\nBuying these properties could have serious financial and legal implications, including legal proceedings in Georgia’s courts and enforcement of court judgements elsewhere in Europe. If territorial disputes are settled, this could have consequences. For example, property may need to be returned to its original owners (property restitution)."
+        },
+        {
+          "heading": "Travel to and from Russia",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks#travel-to-and-from-russia",
+          "text": "It is illegal under Georgian law to enter Georgia from Russia through South Ossetia or Abkhazia. If you do this, you could get heavy fines or a prison sentence of up to 4 years. If your passport has entry or exit stamps from the self-declared authorities in these regions, Georgian authorities may see this as illegal entry through an unrecognised border crossing.\nIf you’re considering entering Russia by crossing Georgia-Russia land borders, check Russia travel advice . FCDO advises against all travel to Russia."
+        },
+        {
+          "heading": "Unexploded weapons in border and boundary areas",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks#unexploded-weapons-in-border-and-boundary-areas",
+          "text": "There is some risk from unexploded weapons:\n- along the administrative boundary lines with South Ossetia and Abkhazia\n- near the border with Azerbaijan (Red Bridge area in particular)\nAreas where there might be unexploded weapons are not always marked. Go with a local guide or tour group if visiting these areas."
+        },
+        {
+          "heading": "Border with Azerbaijan",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks#border-with-azerbaijan",
+          "text": "The land border with Azerbaijan has been closed since the start of the COVID-19 pandemic.\nIf you visit the Udabno caves at the Davit Gareja monastery site, take care not to cross the Georgia-Azerbaijan border. It is unmarked in this area and disputed. There are border guides in the area – seek their advice if you’re unsure."
+        }
+      ],
+      "text": "This section has safety advice for regions of Georgia. It only covers regions where FCDO has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nSouth Ossetia and Abkhazia\nFor security reasons, FCDO advises against all travel to the Russian occupied regions of:\n- South Ossetia\n- Abkhazia\nFCDO also advises against all but essential travel to areas immediately next to the administrative boundary lines with South Ossetia and Abkhazia.\nThe administrative boundary lines with the Russian occupied regions of Abkhazia and South Ossetia are generally unmarked and away from roads. Take care not to cross the lines – you could be arrested by the region’s self-declared authorities.\nThe Georgia and UK governments do not recognise the unilateral declarations of independence by the Russian occupied regions of South Ossetia and Abkhazia. Following international law, the Georgian government claims the right to exercise sovereignty in these territories. The UK government, along with almost all other states, recognises Georgia’s right to do this.\nConsular support is not available in Abkhazia and South Ossetia.\nBuying property in South Ossetia and Abkhazia\nOwnership of many properties in these regions is disputed. There are thousands of claims to property ownership from people displaced by conflicts following the collapse of the USSR.\nBuying these properties could have serious financial and legal implications, including legal proceedings in Georgia’s courts and enforcement of court judgements elsewhere in Europe. If territorial disputes are settled, this could have consequences. For example, property may need to be returned to its original owners (property restitution).\nTravel to and from Russia\nIt is illegal under Georgian law to enter Georgia from Russia through South Ossetia or Abkhazia. If you do this, you could get heavy fines or a prison sentence of up to 4 years. If your passport has entry or exit stamps from the self-declared authorities in these regions, Georgian authorities may see this as illegal entry through an unrecognised border crossing.\nIf you’re considering entering Russia by crossing Georgia-Russia land borders, check Russia travel advice . FCDO advises against all travel to Russia.\nUnexploded weapons in border and boundary areas\nThere is some risk from unexploded weapons:\n- along the administrative boundary lines with South Ossetia and Abkhazia\n- near the border with Azerbaijan (Red Bridge area in particular)\nAreas where there might be unexploded weapons are not always marked. Go with a local guide or tour group if visiting these areas.\nBorder with Azerbaijan\nThe land border with Azerbaijan has been closed since the start of the COVID-19 pandemic.\nIf you visit the Udabno caves at the Davit Gareja monastery site, take care not to cross the Georgia-Azerbaijan border. It is unmarked in this area and disputed. There are border guides in the area – seek their advice if you’re unsure.",
+      "text_sha256": "e81a27e775b11b9a2eca1fbe146fdedcbfab3419f35f253b38cc7f59f2475c0d",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
+      },
+      "collected_at": "2026-10-27T22:15:21.274096+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "country": "Brazil",
+  "country_slug": "brazil",
+  "source": "U.S. Department of State / Travel.State.gov",
+  "source_origin": "us",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+  "feed_url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+  "document_scope": "official_advisory_feed",
+  "collection_status": "ok",
+  "collected_at": "2026-10-11T17:16:16.130797+00:00",
+  "source_dates": {
+    "updated_at": "2026-08-31",
+    "published_at": null,
+    "still_current_at": null
+  },
+  "official_level": 2,
+  "official_warnings": [
+    {
+      "text": "Brazil - Level 2: Exercise Increased Caution",
+      "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+      "source_origin": "us"
+    }
+  ],
+  "pages": {
+    "travel-advisory": {
+      "title": "Brazil - Level 2: Exercise Increased Caution",
+      "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+      "language": "en",
+      "source_origin": "us",
+      "source_dates": {
+        "updated_at": "2026-08-31",
+        "published_at": null,
+        "still_current_at": null
+      },
+      "sections": [
+        {
+          "heading": "Travel Advisory",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+          "text": "Exercise increased caution in Brazil due to crime and kidnapping . Some areas have increased risk. Read the entire Travel Advisory."
+        },
+        {
+          "heading": "Crime",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+          "text": "Violent crime occurs in urban areas, day and night. Crimes include murder, armed robbery, and carjacking.\n- Gang activity and organized crime are widespread. and are often tied to the illegal drug trade.\n- Assaults are common, including with sedatives or drugs placed in drinks, especially in Rio de Janeiro.\n- Criminals target foreigners through dating apps or at bars before drugging and robbing their victims.\nU.S. government employees working in Brazil need special authorization to travel to the following areas due to safety risks:\n- Within 100 miles/160 km of Brazil’s land borders (except travel to the Foz do Iguacu and Pantanal),\n- informal housing developments in Brazil and,\n- the Administrative Regions of Ceilandia, Santa Maria, Sao Sebastiao, and Paranoa between 6:00 p.m. and 6:00 a.m.\nU.S. government employees are advised not to use municipal buses in Brazil due to serious risks of robbery and assault, especially at night."
+        },
+        {
+          "heading": "Kidnapping",
+          "level": 3,
+          "parent_heading": null,
+          "source_url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bra.html",
+          "text": "Kidnapping for ransom involving U.S. citizens is rare but occasionally occurs. Brazilians are most often targeted, but foreigners remain vulnerable. U.S. businesses frequently arrange enhanced security for senior executives in São Paulo and other major cities.\nOrganized criminal groups sometimes target individuals observed withdrawing money from ATMs or leaving banks. Use ATMs in secure locations such as shopping malls or major hotels. Express kidnapping — in which criminals force victims at gunpoint to withdraw cash from multiple ATMs or transfer funds via banking apps (commonly Pix) — is an ongoing threat to both locals and foreigners.\nTo reduce your risk, vary your routes and travel times; park in well-lit, guarded garages, as criminals often confront victims at their vehicles; and limit the number of bank and credit cards you carry to reduce potential losses\nDo Not Travel to :\n- International land borders due to crime and kidnapping.\n- Informal housing developments (favelas, vilas, comunidades or conglomerados) due to crime.\n- Brasilia’s Satellite cities due to crime."
+        }
+      ],
+      "text": "Travel Advisory\nExercise increased caution in Brazil due to crime and kidnapping . Some areas have increased risk. Read the entire Travel Advisory.\nCrime\nViolent crime occurs in urban areas, day and night. Crimes include murder, armed robbery, and carjacking.\n- Gang activity and organized crime are widespread. and are often tied to the illegal drug trade.\n- Assaults are common, including with sedatives or drugs placed in drinks, especially in Rio de Janeiro.\n- Criminals target foreigners through dating apps or at bars before drugging and robbing their victims.\nU.S. government employees working in Brazil need special authorization to travel to the following areas due to safety risks:\n- Within 100 miles/160 km of Brazil’s land borders (except travel to the Foz do Iguacu and Pantanal),\n- informal housing developments in Brazil and,\n- the Administrative Regions of Ceilandia, Santa Maria, Sao Sebastiao, and Paranoa between 6:00 p.m. and 6:00 a.m.\nU.S. government employees are advised not to use municipal buses in Brazil due to serious risks of robbery and assault, especially at night.\nKidnapping\nKidnapping for ransom involving U.S. citizens is rare but occasionally occurs. Brazilians are most often targeted, but foreigners remain vulnerable. U.S. businesses frequently arrange enhanced security for senior executives in São Paulo and other major cities.\nOrganized criminal groups sometimes target individuals observed withdrawing money from ATMs or leaving banks. Use ATMs in secure locations such as shopping malls or major hotels. Express kidnapping — in which criminals force victims at gunpoint to withdraw cash from multiple ATMs or transfer funds via banking apps (commonly Pix) — is an ongoing threat to both locals and foreigners.\nTo reduce your risk, vary your routes and travel times; park in well-lit, guarded garages, as criminals often confront victims at their vehicles; and limit the number of bank and credit cards you carry to reduce potential losses\nDo Not Travel to :\n- International land borders due to crime and kidnapping.\n- Informal housing developments (favelas, vilas, comunidades or conglomerados) due to crime.\n- Brasilia’s Satellite cities due to crime."
+    }
+  },
+  "errors": []
+}

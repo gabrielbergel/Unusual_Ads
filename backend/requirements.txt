@@ -1,0 +1,8 @@
+# Dependências identificadas no MVP. Instalação será validada na etapa 2.
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-dotenv>=1,<2
+pandas>=2.2,<3
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+# IA usa a API REST oficial através de requests; sem SDK legado.

@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "country_slug": "india",
+  "country": "India",
+  "source": "FCDO / GOV.UK",
+  "url": "https://www.gov.uk/foreign-travel-advice/india",
+  "collected_at": "2026-10-11T16:36:02.522056+00:00",
+  "collection_status": "ok",
+  "source_dates": {
+    "published_at": "2013-03-18T15:39:35+00:00",
+    "updated_at": "2026-10-07T11:56:27+01:00",
+    "still_current_at": "2026-10-11"
+  },
+  "official_warnings": [
+    {
+      "text": "FCDO advises against all travel to parts of India.",
+      "source_url": "https://www.gov.uk/foreign-travel-advice/india"
+    }
+  ],
+  "regional_page_status": "collected",
+  "pages": {
+    "warnings-and-insurance": {
+      "status": "ok",
+      "country": "India",
+      "title": "Warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/india",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:39:35+00:00",
+        "updated_at": "2026-10-07T11:56:27+01:00",
+        "still_current_at": "2026-10-11"
+      },
+      "latest_update": "This travel advice has been reviewed for accuracy, with minor amendments made throughout, including updated information on access permits, scams, trekking in India, air and rail travel, India-Pakistan border area and Western India and healthcare in India (‘Entry requirements’,‘Safety and security’ and ‘Health’ pages).",
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of India.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Warnings and insurance",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india",
+          "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO)."
+        },
+        {
+          "heading": "Areas where FCDO advises against travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#areas-where-fcdo-advises-against-travel",
+          "text": ""
+        },
+        {
+          "heading": "India-Pakistan border area",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#india-pakistan-border-area",
+          "text": "FCDO advises against all travel within 10km of the India-Pakistan border. The Wagah-Attari border crossing is closed except for the daily border retreat ceremony."
+        },
+        {
+          "heading": "Union Territory of Jammu and Kashmir",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#union-territory-of-jammu-and-kashmir",
+          "text": "FCDO advises against all travel to the Union Territory of Jammu and Kashmir (including Pahalgam, Gulmarg, Sonamarg, the city of Srinagar and the Jammu-Srinagar national highway), except for:\n- travel by air to and from the city of Jammu\n- travel within the city of Jammu"
+        },
+        {
+          "heading": "Manipur",
+          "level": 3,
+          "parent_heading": "Areas where FCDO advises against travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#manipur",
+          "text": "FCDO advises against all but essential travel to the state of Manipur including the capital, Imphal. Curfews and restrictions continue in parts of Manipur following ongoing ethnic violence since May 2023.\nFind out more about why FCDO advises against travel to these regions ."
+        },
+        {
+          "heading": "Global travel impacts due to escalation in the Middle East",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#global-travel-impacts-due-to-escalation-in-the-middle-east",
+          "text": "Escalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\n- If you have been impacted by travel disruption and need to review your Indian visa contact the nearest Foreigners Regional Registration Office (FRRO). See e-FRRO Home (website not accessible outside India)."
+        },
+        {
+          "heading": "Before you travel",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#before-you-travel",
+          "text": "No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad"
+        },
+        {
+          "heading": "Travel insurance",
+          "level": 3,
+          "parent_heading": "Before you travel",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#travel-insurance",
+          "text": "If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency."
+        },
+        {
+          "heading": "About FCDO travel advice",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#about-fcdo-travel-advice",
+          "text": "FCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice ."
+        },
+        {
+          "heading": "Get travel advice updates",
+          "level": 3,
+          "parent_heading": "About FCDO travel advice",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india#get-travel-advice-updates",
+          "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
+        }
+      ],
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nIndia-Pakistan border area\nFCDO advises against all travel within 10km of the India-Pakistan border. The Wagah-Attari border crossing is closed except for the daily border retreat ceremony.\nUnion Territory of Jammu and Kashmir\nFCDO advises against all travel to the Union Territory of Jammu and Kashmir (including Pahalgam, Gulmarg, Sonamarg, the city of Srinagar and the Jammu-Srinagar national highway), except for:\n- travel by air to and from the city of Jammu\n- travel within the city of Jammu\nManipur\nFCDO advises against all but essential travel to the state of Manipur including the capital, Imphal. Curfews and restrictions continue in parts of Manipur following ongoing ethnic violence since May 2023.\nFind out more about why FCDO advises against travel to these regions .\nGlobal travel impacts due to escalation in the Middle East\nEscalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\n- check travel advice for any countries or territories you are transiting through\n- check for the latest updates from your airline or tour operator\n- review your travel insurance policy for coverage\n- monitor local and international media for the latest information and sign up for travel advice email alerts\n- If you have been impacted by travel disruption and need to review your Indian visa contact the nearest Foreigners Regional Registration Office (FRRO). See e-FRRO Home (website not accessible outside India).\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "512ba18804a2e75a882cd065897071101ac8fc5b60afb082bf0cfe924df4a9d2",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/india/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:36:00.935803+00:00"
+    },
+    "safety-and-security": {
+      "status": "ok",
+      "country": "India",
+      "title": "Safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:39:35+00:00",
+        "updated_at": "2026-10-07T11:56:27+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of India.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Safety and security",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+          "text": "This guide also has safety advice for regions of India ."
+        },
+        {
+          "heading": "Terrorism",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#terrorism",
+          "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorists are very likely to try to carry out attacks in India.\nThere is a heightened risk of terrorism in some Indian regions. Read our advice on regional risks in India for more information.\nTerrorist and insurgent groups operating in India include:\n- Lashkar-e-Taiba (LeT), Jaish-e-Mohammed (JeM) and associated proxy groups such as The Resistance Front in Indian-administered Kashmir\n- Naxalite (Maoist or Left Wing Extremism) groups active in some of the India’s eastern, southern and central states\n- Khalistani extremists operating mainly in Punjab\n- Daesh, Al Qa’ida in the Indian Subcontinent ( AQIS ) and other groups may also be planning attacks\nTerrorist attacks have targeted Indian government interests and civilians, including tourists and foreign nationals. Security has been strengthened, including at major hotels and transport hubs. However, terrorist attacks could be indiscriminate, including in places visited by foreign nationals, such as:\n- restaurants, hotels, bars, shopping centres and markets\n- stations and airports\n- places of worship and tourist attractions\n- festivals, sports venues and beaches\nTake particular care during periods of national or religious significance, such as:\n- Republic Day (26 January)\n- Independence Day (15 August)\n- Diwali (usually in October or November)\n- Eid (date changes each year)\nStay aware of your surroundings and keep up to date with local media reports. It is advisable to always carry identity documents and follow the advice of local authorities."
+        },
+        {
+          "heading": "Demonstrations and mass gatherings",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#demonstrations-and-mass-gatherings",
+          "text": "Strikes (sometimes referred to as ‘bandh’ or ‘hartal’), political rallies and demonstrations happen frequently and can become violent. The risks are higher during elections and after the death of party or government leaders. Protests can happen at short notice, especially around days of national importance.\nLocal authorities may impose curfews and other restrictions. Transport and public services including mobile networks and internet may be disrupted. Stampedes have occurred during some events with large crowds like sporting events, parades or religious gatherings resulting in death and injuries.\nYou should:\n- avoid protests or demonstrations, rallies and large gatherings including at religious sites\n- follow the advice of the local authorities and your travel company\n- monitor local media and follow any curfew restrictions"
+        },
+        {
+          "heading": "Crime",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#crime",
+          "text": "If you’re the victim of crime in India, call:\n- police helpline: 100\n- national emergency number: 112\n- women helpline: 1091"
+        },
+        {
+          "heading": "Protecting your belongings",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#protecting-your-belongings",
+          "text": "Keep a copy of your passport complete with your emergency contact details, visa and flight ticket separately from originals when travelling. Leave copies at home where others can access them, and store copies electronically. If your passport is lost or stolen, tell the police immediately and get a police report. You will need the police report for your exit visa application.\nTake care of your possessions on buses, trains and in crowds. Criminals may ride past on motorbikes and snatch valuables.\nBe cautious in tourist areas, where scammers, pickpockets and ticket touts target foreign nationals."
+        },
+        {
+          "heading": "Scams",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#scams",
+          "text": "Cybercrime, internet scamming, card skimming and confidence scams are common. These scams come in many forms and can cause great financial loss.\nCriminals often use the details of British High Commissions and Embassies. Be cautious and check the authenticity of details before responding.\nIf you’re a victim, report it to local police and obtain a copy of the report for your insurer. You can also report a cybercrime on the National Cybercrime Helpline by dialling 1930 and make a complaint on the national portal"
+        },
+        {
+          "heading": "Drink and food spiking",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#drink-and-food-spiking",
+          "text": "Be wary of accepting drinks or food from strangers or leaving drinks unattended. There have been reports of spiked drinks and food, with British nationals being robbed or assaulted."
+        },
+        {
+          "heading": "Methanol poisoning",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#methanol-poisoning",
+          "text": "There has been an increase in cases of serious illness caused by alcoholic drinks containing methanol in popular travel destinations around the world.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Drink Spiking and Methanol Poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking."
+        },
+        {
+          "heading": "Sexual assault",
+          "level": 3,
+          "parent_heading": "Crime",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#sexual-assault",
+          "text": "There is a risk of sexual assault, including attacks on female foreign national visitors in tourist areas and cities.\nFemale travellers often experience verbal and physical harassment by individuals or groups of men. Serious sexual attacks involving both Indian and foreign nationals have been reported. British women have been victims of sexual assault, including rape, in multiple states in India. Avoid isolated areas, including beaches, when alone at any time of day.\nSee advice for women travelling abroad ."
+        },
+        {
+          "heading": "Laws and cultural differences",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#laws-and-cultural-differences",
+          "text": ""
+        },
+        {
+          "heading": "Dress code",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#dress-code",
+          "text": "Respect local dress code and customs, particularly when visiting religious sites and rural areas."
+        },
+        {
+          "heading": "Alcohol laws and bans",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#alcohol-laws-and-bans",
+          "text": "Laws on alcohol, including buying, drinking and the legal drinking age, vary by state. Get advice from your travel agent, hotel or the authorities about the laws in areas you are visiting.\nIt is illegal to drink alcohol in public places, such as parks.\nIn some states, foreign nationals and non-resident Indians can buy 30-day alcohol permits.\nThere is often a ban on the sale of alcohol during major religious festivals, national holidays and elections. Police can carry out vehicle checks during this period.\nThe consumption, production or transportation of alcohol is illegal in:\n- Bihar\n- Gujarat\n- Mizoram\n- Nagaland\n- Union Territory of Lakshadweep\nIf you drink or possess alcohol in these states, you could be arrested and held without bail. You could face a prison sentence of 5 to 10 years."
+        },
+        {
+          "heading": "Smoking and vapes bans",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#smoking-and-vapes-bans",
+          "text": "It is illegal to smoke in most public places. Only smoke in designated smoking areas.\nVapes and related products are banned. You cannot buy vapes in India or bring them into the country."
+        },
+        {
+          "heading": "Illegal drugs and prison sentences",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#illegal-drugs-and-prison-sentences",
+          "text": "Do not get involved with any illegal drugs. Drugs are not categorised as they would be in the UK, into Class A, B and C and possession of any illegal drug could lead to sentencing. You could face a minimum sentence of 6 months for possession of small amounts deemed for personal consumption only, up to a 10-year sentence for other amounts. The judicial process is slow, and you could be detained for several years while your case is processed."
+        },
+        {
+          "heading": "Using cameras and binoculars in secure areas",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#using-cameras-and-binoculars-in-secure-areas",
+          "text": "Activities involving cameras and binoculars, like photography, birdwatching or plane spotting, may be misunderstood. Be particularly careful near military sites, government buildings, airports and railway stations."
+        },
+        {
+          "heading": "Satellite phones and other devices",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#satellite-phones-and-other-devices",
+          "text": "It is illegal to possess and operate satellite phones and GPS devices in India without a licence, even if you are only transiting through India. This may also cover other satellite-enabled devices, including handheld or cycling GPSs. You can be fined or arrested for possession of these devices without permission and the item can be confiscated.\nA number of British nationals have been arrested or detained for bringing satellite phones and other satellite-enabled navigational devices into the country without prior permission. Contact the Indian Department of Telecommunication to request a licence . Further information is also available at the Bureau of Civil Aviation Security ."
+        },
+        {
+          "heading": "Swimming safety",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#swimming-safety",
+          "text": "There are strong currents in rivers and off many coasts and people drown every year. Most beaches do not have warning signs, flags or lifesaving equipment. Take local advice and follow warnings and instructions issued by lifeguards. Emergency service standards may differ from those in the UK.\nSee water safety on holiday from the Royal Life Saving Society."
+        },
+        {
+          "heading": "Trekking in India",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#trekking-in-india",
+          "text": "Trekkers should:\n- travel in groups\n- use reputable local guides and stay on established routes\n- check if you need any special permits\nLeave details of where you’re going and when you expect to return with your accommodation. You are extremely unlikely to have a phone signal in the mountains, so make sure your accommodation provider registers your whereabouts using the online C-form .\nIt is illegal to possess or operate satellite phones or GPS devices without prior permission of the Indian authorities. Contact the Indian Department of Telecommunication to request a licence .\nHazards when trekking exist throughout the year, especially above 3,000 metres, including:\n- altitude sickness\n- sudden weather changes, including thunderstorms\n- avalanches and snow drifts\n- landslides, flooding and rock falls\nMake sure your insurance policy covers you for altitudes over 2,400m and mountain rescue and helicopter costs.\nWhile commercial ground-based search and rescue (SAR) teams generally do not operate at base stations above 3,000m, commercial helicopters do. This would require insurance. In some border areas only the Indian Air Force can carry out air rescues. However, they are under no obligation to perform them and only carry out rescues during working hours."
+        },
+        {
+          "heading": "LGBT+ travellers",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#lgbt-travellers",
+          "text": "Same-sex sexual relationships are legal in India. However same-sex marriage is illegal. Indian society is conservative. This includes attitudes to LGBT+ people, which can be less accepting than in the UK. There is a risk of harassment and discrimination, especially outside of big cities. Showing affection in public may attract unwanted and negative attention.\nSee more advice for LGBT+ travellers ."
+        },
+        {
+          "heading": "Child custody and family law",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#child-custody-and-family-law",
+          "text": "Indian family law is different from UK law. Special caution is needed when child custody becomes an issue. In case of dispute, consult a lawyer in India to find out more about the relevant laws.\nCommercial surrogacy is illegal for foreign nationals in India. Overseas Citizens of India (OCI) should seek legal guidance on non-commercial (altruistic) surrogacy."
+        },
+        {
+          "heading": "Wildlife, animal products and souvenirs",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#wildlife-animal-products-and-souvenirs",
+          "text": "It is illegal to buy, sell, kill or capture any protected wild animal or trade its parts without a licence. India has a strong legal framework to regulate and restrict wildlife trade and is also a signatory to the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES). If you’re caught purchasing or trafficking these illegally, you will be prosecuted and receive a prison sentence or fine."
+        },
+        {
+          "heading": "Sexual offences against children",
+          "level": 3,
+          "parent_heading": "Laws and cultural differences",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#sexual-offences-against-children",
+          "text": "There are severe penalties for any form of sexual offence against a child. There is a minimum jail term of 20 years, which may go up to life in prison or a death sentence, for anyone convicted of raping a child aged 12 or under."
+        },
+        {
+          "heading": "Transport risks",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#transport-risks",
+          "text": ""
+        },
+        {
+          "heading": "Driving in India",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#driving-in-india",
+          "text": "If you are planning to drive in India, see information on driving abroad .\nYou’ll need to have both the 1949 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nRules on how long you can drive on a UK licence vary from state to state."
+        },
+        {
+          "heading": "Road safety",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#road-safety",
+          "text": "India has a high death rate from road accidents. Comply with the police if they are at the scene. If the police are not present, it could be unsafe to remain at the scene. If safe to do so, go to the nearest police station.\nDriving can be dangerous in urban and rural areas due to wandering livestock. Accidents involving cows can draw crowds and potentially lead to violence. Anyone in the vehicle involved may be attacked or targeted for extortion. It is common to use your horn or flash your headlights frequently to announce your presence on the road.\nAvoid travelling at night and in fog as accidents are common due to low visibility and there is a higher risk of crime at night. Always travel in a well-maintained vehicle.\nIf you travel by motorbike, wear a helmet and proper footwear.\nBuses are often driven fast and recklessly. Accidents are common.\nBe careful when crossing streets, even in marked pedestrian areas and especially at night, as vehicles sometimes drive on the wrong side of the road."
+        },
+        {
+          "heading": "Taxis and rickshaws",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#taxis-and-rickshaws",
+          "text": "Avoid travelling alone and hailing taxis on the street, especially at night. App-based taxis like Uber and Ola are widely available, including in all airport terminal buildings. Pre-paid taxi services are also available and many hotels offer transfers. If a hotel driver is collecting you at the airport by, make sure they properly identify themselves before you set off.\nIf you book a taxi online, there’s usually a way to share journey details with your contacts who can then follow your location.\nSeatbelts are not common in 3-wheel taxis (autos) or in the back seats of taxis. Try to use taxis that have seatbelts."
+        },
+        {
+          "heading": "Air travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#air-travel",
+          "text": "When travelling through an airport, allow enough time to complete check-in and security procedures, as your baggage may need to go through screening equipment and checks. Allow time for transiting between flights if you need to change from international terminals to domestic terminals, even if using the airport shuttle service. Some places, e.g. Mumbai and Goa, have two airports located at a considerable distance from each other. Check your airport when booking your flights, especially if you are transiting through these places.\nIf you arrive on a charter flight booked through a tour operator, you can only fly into and out of the country with the same charter operator. Chartered flight passengers are not allowed to fly into or out of the country using a scheduled airline."
+        },
+        {
+          "heading": "Rail travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#rail-travel",
+          "text": "Train travel in India is generally safe, however accidents happen and have previously resulted in death and serious injury. There are police or guards on trains and stations if you need help. You must carry valid ID.\nWhen travelling by train:\n- do not accept food or drinks from strangers\n- take care of your passport and valuables as thefts are common\n- avoid people at railway stations offering tickets and tours as you may be scammed"
+        },
+        {
+          "heading": "Sea travel",
+          "level": 3,
+          "parent_heading": "Transport risks",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#sea-travel",
+          "text": "Tourist boats and other small craft rarely carry life-saving equipment.\nAlthough piracy has not so far affected India’s territorial waters, it poses a significant threat in parts of the Indian Ocean. Mariners should follow shipping industry guidelines on precautions to take.\nShips and crew must have the necessary authorisation and paperwork before entering Indian territorial waters and follow Indian laws and regulations. If carrying weapons on board ships in Indian territorial waters, you must follow Indian laws and regulations."
+        },
+        {
+          "heading": "Extreme weather and natural disasters",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#extreme-weather-and-natural-disasters",
+          "text": "India can experience extreme weather events that threaten life and disrupt infrastructure, including buildings, roads and communications.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou should:\n- plan your travel so that you are aware of seasonal weather events, such as monsoon rains\n- follow the advice of local authorities and your travel company\n- check the Indian Meteorological Department for weather updates"
+        },
+        {
+          "heading": "Monsoons",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#monsoons",
+          "text": "The monsoon season in India usually runs from June to November. Monsoon rains can cause:\n- flash flooding and landslides, which can often occur with limited warning, sometimes leading to significant loss of life and property, particularly in mountainous areas\n- towns and villages to be cut off\n- road closures affecting transport links\n- disruption in big cities due to flooding\n- disruption to services including telephone lines, internet services and electricity"
+        },
+        {
+          "heading": "Cyclones and tropical storms",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#cyclones-and-tropical-storms",
+          "text": "Tropical cyclones are a risk in India, particularly in:\n- the east coast of India, from September to December\n- the Bay of Bengal, from April to June and September to December\n- south India, from June to November\nTropical cyclones can cause:\n- high winds: buildings can be damaged or destroyed; trees, power and telephone lines fall; flying debris becomes dangerous\n- storm surges: a tropical cyclone can cause a temporary rise in sea level of several metres which can flood coastal areas and damage buildings on the shoreline\n- very heavy rainfall: this can cause localised or widespread flooding and mudslides"
+        },
+        {
+          "heading": "Earthquakes",
+          "level": 3,
+          "parent_heading": "Extreme weather and natural disasters",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security#earthquakes",
+          "text": "Several parts of India lie on highly active fault zones, including areas of the north and north-east. The most active are along the length of the Himalayas. Tremors are common in these regions and can cause landslides. Limited emergency response vehicles, equipment and medical facilities could increase an earthquake’s impact.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
+        }
+      ],
+      "text": "This guide also has safety advice for regions of India .\nTerrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorists are very likely to try to carry out attacks in India.\nThere is a heightened risk of terrorism in some Indian regions. Read our advice on regional risks in India for more information.\nTerrorist and insurgent groups operating in India include:\n- Lashkar-e-Taiba (LeT), Jaish-e-Mohammed (JeM) and associated proxy groups such as The Resistance Front in Indian-administered Kashmir\n- Naxalite (Maoist or Left Wing Extremism) groups active in some of the India’s eastern, southern and central states\n- Khalistani extremists operating mainly in Punjab\n- Daesh, Al Qa’ida in the Indian Subcontinent ( AQIS ) and other groups may also be planning attacks\nTerrorist attacks have targeted Indian government interests and civilians, including tourists and foreign nationals. Security has been strengthened, including at major hotels and transport hubs. However, terrorist attacks could be indiscriminate, including in places visited by foreign nationals, such as:\n- restaurants, hotels, bars, shopping centres and markets\n- stations and airports\n- places of worship and tourist attractions\n- festivals, sports venues and beaches\nTake particular care during periods of national or religious significance, such as:\n- Republic Day (26 January)\n- Independence Day (15 August)\n- Diwali (usually in October or November)\n- Eid (date changes each year)\nStay aware of your surroundings and keep up to date with local media reports. It is advisable to always carry identity documents and follow the advice of local authorities.\nDemonstrations and mass gatherings\nStrikes (sometimes referred to as ‘bandh’ or ‘hartal’), political rallies and demonstrations happen frequently and can become violent. The risks are higher during elections and after the death of party or government leaders. Protests can happen at short notice, especially around days of national importance.\nLocal authorities may impose curfews and other restrictions. Transport and public services including mobile networks and internet may be disrupted. Stampedes have occurred during some events with large crowds like sporting events, parades or religious gatherings resulting in death and injuries.\nYou should:\n- avoid protests or demonstrations, rallies and large gatherings including at religious sites\n- follow the advice of the local authorities and your travel company\n- monitor local media and follow any curfew restrictions\nCrime\nIf you’re the victim of crime in India, call:\n- police helpline: 100\n- national emergency number: 112\n- women helpline: 1091\nProtecting your belongings\nKeep a copy of your passport complete with your emergency contact details, visa and flight ticket separately from originals when travelling. Leave copies at home where others can access them, and store copies electronically. If your passport is lost or stolen, tell the police immediately and get a police report. You will need the police report for your exit visa application.\nTake care of your possessions on buses, trains and in crowds. Criminals may ride past on motorbikes and snatch valuables.\nBe cautious in tourist areas, where scammers, pickpockets and ticket touts target foreign nationals.\nScams\nCybercrime, internet scamming, card skimming and confidence scams are common. These scams come in many forms and can cause great financial loss.\nCriminals often use the details of British High Commissions and Embassies. Be cautious and check the authenticity of details before responding.\nIf you’re a victim, report it to local police and obtain a copy of the report for your insurer. You can also report a cybercrime on the National Cybercrime Helpline by dialling 1930 and make a complaint on the national portal\nDrink and food spiking\nBe wary of accepting drinks or food from strangers or leaving drinks unattended. There have been reports of spiked drinks and food, with British nationals being robbed or assaulted.\nMethanol poisoning\nThere has been an increase in cases of serious illness caused by alcoholic drinks containing methanol in popular travel destinations around the world.\nEven small amounts of methanol can kill. It is not possible to identify methanol in alcoholic drinks by taste or smell. See Travel Aware Drink Spiking and Methanol Poisoning for information about how to reduce the risks.\nSeek urgent medical attention if you or someone you are travelling with show the signs of methanol poisoning after drinking.\nSexual assault\nThere is a risk of sexual assault, including attacks on female foreign national visitors in tourist areas and cities.\nFemale travellers often experience verbal and physical harassment by individuals or groups of men. Serious sexual attacks involving both Indian and foreign nationals have been reported. British women have been victims of sexual assault, including rape, in multiple states in India. Avoid isolated areas, including beaches, when alone at any time of day.\nSee advice for women travelling abroad .\nLaws and cultural differences\nDress code\nRespect local dress code and customs, particularly when visiting religious sites and rural areas.\nAlcohol laws and bans\nLaws on alcohol, including buying, drinking and the legal drinking age, vary by state. Get advice from your travel agent, hotel or the authorities about the laws in areas you are visiting.\nIt is illegal to drink alcohol in public places, such as parks.\nIn some states, foreign nationals and non-resident Indians can buy 30-day alcohol permits.\nThere is often a ban on the sale of alcohol during major religious festivals, national holidays and elections. Police can carry out vehicle checks during this period.\nThe consumption, production or transportation of alcohol is illegal in:\n- Bihar\n- Gujarat\n- Mizoram\n- Nagaland\n- Union Territory of Lakshadweep\nIf you drink or possess alcohol in these states, you could be arrested and held without bail. You could face a prison sentence of 5 to 10 years.\nSmoking and vapes bans\nIt is illegal to smoke in most public places. Only smoke in designated smoking areas.\nVapes and related products are banned. You cannot buy vapes in India or bring them into the country.\nIllegal drugs and prison sentences\nDo not get involved with any illegal drugs. Drugs are not categorised as they would be in the UK, into Class A, B and C and possession of any illegal drug could lead to sentencing. You could face a minimum sentence of 6 months for possession of small amounts deemed for personal consumption only, up to a 10-year sentence for other amounts. The judicial process is slow, and you could be detained for several years while your case is processed.\nUsing cameras and binoculars in secure areas\nActivities involving cameras and binoculars, like photography, birdwatching or plane spotting, may be misunderstood. Be particularly careful near military sites, government buildings, airports and railway stations.\nSatellite phones and other devices\nIt is illegal to possess and operate satellite phones and GPS devices in India without a licence, even if you are only transiting through India. This may also cover other satellite-enabled devices, including handheld or cycling GPSs. You can be fined or arrested for possession of these devices without permission and the item can be confiscated.\nA number of British nationals have been arrested or detained for bringing satellite phones and other satellite-enabled navigational devices into the country without prior permission. Contact the Indian Department of Telecommunication to request a licence . Further information is also available at the Bureau of Civil Aviation Security .\nSwimming safety\nThere are strong currents in rivers and off many coasts and people drown every year. Most beaches do not have warning signs, flags or lifesaving equipment. Take local advice and follow warnings and instructions issued by lifeguards. Emergency service standards may differ from those in the UK.\nSee water safety on holiday from the Royal Life Saving Society.\nTrekking in India\nTrekkers should:\n- travel in groups\n- use reputable local guides and stay on established routes\n- check if you need any special permits\nLeave details of where you’re going and when you expect to return with your accommodation. You are extremely unlikely to have a phone signal in the mountains, so make sure your accommodation provider registers your whereabouts using the online C-form .\nIt is illegal to possess or operate satellite phones or GPS devices without prior permission of the Indian authorities. Contact the Indian Department of Telecommunication to request a licence .\nHazards when trekking exist throughout the year, especially above 3,000 metres, including:\n- altitude sickness\n- sudden weather changes, including thunderstorms\n- avalanches and snow drifts\n- landslides, flooding and rock falls\nMake sure your insurance policy covers you for altitudes over 2,400m and mountain rescue and helicopter costs.\nWhile commercial ground-based search and rescue (SAR) teams generally do not operate at base stations above 3,000m, commercial helicopters do. This would require insurance. In some border areas only the Indian Air Force can carry out air rescues. However, they are under no obligation to perform them and only carry out rescues during working hours.\nLGBT+ travellers\nSame-sex sexual relationships are legal in India. However same-sex marriage is illegal. Indian society is conservative. This includes attitudes to LGBT+ people, which can be less accepting than in the UK. There is a risk of harassment and discrimination, especially outside of big cities. Showing affection in public may attract unwanted and negative attention.\nSee more advice for LGBT+ travellers .\nChild custody and family law\nIndian family law is different from UK law. Special caution is needed when child custody becomes an issue. In case of dispute, consult a lawyer in India to find out more about the relevant laws.\nCommercial surrogacy is illegal for foreign nationals in India. Overseas Citizens of India (OCI) should seek legal guidance on non-commercial (altruistic) surrogacy.\nWildlife, animal products and souvenirs\nIt is illegal to buy, sell, kill or capture any protected wild animal or trade its parts without a licence. India has a strong legal framework to regulate and restrict wildlife trade and is also a signatory to the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES). If you’re caught purchasing or trafficking these illegally, you will be prosecuted and receive a prison sentence or fine.\nSexual offences against children\nThere are severe penalties for any form of sexual offence against a child. There is a minimum jail term of 20 years, which may go up to life in prison or a death sentence, for anyone convicted of raping a child aged 12 or under.\nTransport risks\nDriving in India\nIf you are planning to drive in India, see information on driving abroad .\nYou’ll need to have both the 1949 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nRules on how long you can drive on a UK licence vary from state to state.\nRoad safety\nIndia has a high death rate from road accidents. Comply with the police if they are at the scene. If the police are not present, it could be unsafe to remain at the scene. If safe to do so, go to the nearest police station.\nDriving can be dangerous in urban and rural areas due to wandering livestock. Accidents involving cows can draw crowds and potentially lead to violence. Anyone in the vehicle involved may be attacked or targeted for extortion. It is common to use your horn or flash your headlights frequently to announce your presence on the road.\nAvoid travelling at night and in fog as accidents are common due to low visibility and there is a higher risk of crime at night. Always travel in a well-maintained vehicle.\nIf you travel by motorbike, wear a helmet and proper footwear.\nBuses are often driven fast and recklessly. Accidents are common.\nBe careful when crossing streets, even in marked pedestrian areas and especially at night, as vehicles sometimes drive on the wrong side of the road.\nTaxis and rickshaws\nAvoid travelling alone and hailing taxis on the street, especially at night. App-based taxis like Uber and Ola are widely available, including in all airport terminal buildings. Pre-paid taxi services are also available and many hotels offer transfers. If a hotel driver is collecting you at the airport by, make sure they properly identify themselves before you set off.\nIf you book a taxi online, there’s usually a way to share journey details with your contacts who can then follow your location.\nSeatbelts are not common in 3-wheel taxis (autos) or in the back seats of taxis. Try to use taxis that have seatbelts.\nAir travel\nWhen travelling through an airport, allow enough time to complete check-in and security procedures, as your baggage may need to go through screening equipment and checks. Allow time for transiting between flights if you need to change from international terminals to domestic terminals, even if using the airport shuttle service. Some places, e.g. Mumbai and Goa, have two airports located at a considerable distance from each other. Check your airport when booking your flights, especially if you are transiting through these places.\nIf you arrive on a charter flight booked through a tour operator, you can only fly into and out of the country with the same charter operator. Chartered flight passengers are not allowed to fly into or out of the country using a scheduled airline.\nRail travel\nTrain travel in India is generally safe, however accidents happen and have previously resulted in death and serious injury. There are police or guards on trains and stations if you need help. You must carry valid ID.\nWhen travelling by train:\n- do not accept food or drinks from strangers\n- take care of your passport and valuables as thefts are common\n- avoid people at railway stations offering tickets and tours as you may be scammed\nSea travel\nTourist boats and other small craft rarely carry life-saving equipment.\nAlthough piracy has not so far affected India’s territorial waters, it poses a significant threat in parts of the Indian Ocean. Mariners should follow shipping industry guidelines on precautions to take.\nShips and crew must have the necessary authorisation and paperwork before entering Indian territorial waters and follow Indian laws and regulations. If carrying weapons on board ships in Indian territorial waters, you must follow Indian laws and regulations.\nExtreme weather and natural disasters\nIndia can experience extreme weather events that threaten life and disrupt infrastructure, including buildings, roads and communications.\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nYou should:\n- plan your travel so that you are aware of seasonal weather events, such as monsoon rains\n- follow the advice of local authorities and your travel company\n- check the Indian Meteorological Department for weather updates\nMonsoons\nThe monsoon season in India usually runs from June to November. Monsoon rains can cause:\n- flash flooding and landslides, which can often occur with limited warning, sometimes leading to significant loss of life and property, particularly in mountainous areas\n- towns and villages to be cut off\n- road closures affecting transport links\n- disruption in big cities due to flooding\n- disruption to services including telephone lines, internet services and electricity\nCyclones and tropical storms\nTropical cyclones are a risk in India, particularly in:\n- the east coast of India, from September to December\n- the Bay of Bengal, from April to June and September to December\n- south India, from June to November\nTropical cyclones can cause:\n- high winds: buildings can be damaged or destroyed; trees, power and telephone lines fall; flying debris becomes dangerous\n- storm surges: a tropical cyclone can cause a temporary rise in sea level of several metres which can flood coastal areas and damage buildings on the shoreline\n- very heavy rainfall: this can cause localised or widespread flooding and mudslides\nEarthquakes\nSeveral parts of India lie on highly active fault zones, including areas of the north and north-east. The most active are along the length of the Himalayas. Tremors are common in these regions and can cause landslides. Limited emergency response vehicles, equipment and medical facilities could increase an earthquake’s impact.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "38b13726b98973631ddf2f98b6c03b8bd647c4e4c1f22837caca71f0ed67172d",
+      "linked_pages": {
+        "regional-risks": "https://www.gov.uk/foreign-travel-advice/india/regional-risks"
+      },
+      "collected_at": "2026-10-11T16:36:01.773638+00:00"
+    },
+    "regional-risks": {
+      "status": "ok",
+      "country": "India",
+      "title": "Regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks",
+      "language": "en",
+      "source_dates": {
+        "published_at": "2013-03-18T15:39:35+00:00",
+        "updated_at": "2026-10-07T11:56:27+01:00",
+        "still_current_at": null
+      },
+      "latest_update": null,
+      "warnings": [
+        {
+          "text": "FCDO advises against all travel to parts of India.",
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Regional risks",
+          "level": 1,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks",
+          "text": "This section has safety advice for regions of India. It only covers regions where the Foreign, Commonwealth and Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice for India."
+        },
+        {
+          "heading": "India-Pakistan border area and western India",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#india-pakistan-border-area-and-western-india",
+          "text": "FCDO advises against all travel within 10km of the India-Pakistan border. The Wagah-Attari border crossing is closed for tourist transit except for the daily border retreat ceremony. If you have plans to travel to India from Pakistan using any land borders, make alternate plans and follow the advice of local authorities\nThe India-Pakistan border in Gujarat and Rajasthan is unmarked in some areas. Approaching it away from an official crossing point could be dangerous. Where it is unmarked, you could enter Pakistan illegally."
+        },
+        {
+          "heading": "Union Territory of Jammu and Kashmir",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#union-territory-of-jammu-and-kashmir",
+          "text": "FCDO advises against all travel to the Union Territory of Jammu and Kashmir (including Pahalgam, Gulmarg, Sonamarg, the city of Srinagar and the Jammu-Srinagar national highway), except for:\n- travel by air to and from the city of Jammu\n- travel within the city of Jammu\nThere have been frequent terrorist incidents in Jammu and Kashmir. There is a continuing threat, towards Indian government targets and civilians including tourists and foreign nationals. See Terrorism .\nThere is a heavy security presence in the Kashmir Valley. This, combined with violent protests and operations by security forces, has resulted in a number of deaths and serious casualties.\nThe authorities can impose and lift curfews and other restrictions frequently and quickly. Stay vigilant, monitor local media, and follow the advice of local authorities and your travel company.\nForeign nationals are vulnerable in rural districts and outside the main population centres and tourist areas. There is a risk of unpredictable violence, including bombings, grenade attacks, shootings and kidnapping. The long-standing policy of the UK government is not to make substantive concessions to hostage takers. The level of consular assistance that the British High Commission in India can provide in Jammu and Kashmir is severely limited."
+        },
+        {
+          "heading": "Manipur",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#manipur",
+          "text": "FCDO advises against all but essential travel to the state of Manipur due to ongoing ethnic violence since May 2023.\nThere may be curfews and other restrictions including transport disruptions and the suspension of internet services at short notice in some parts of the state.\nSome insurgent groups are active in north-east India including in the state of Manipur.\nYou should:\n- avoid protests or large gatherings\n- follow the advice of the local authorities and your travel company\n- monitor local media and follow any curfew restrictions"
+        },
+        {
+          "heading": "Other north-eastern states",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#other-north-eastern-states",
+          "text": "Sudden flareups and skirmishes may happen along inter-state borders in north-east India including Assam-Meghalaya borders. Please check with local authorities before traveling in the region.\nThere have been skirmishes on the India-Bangladesh border. Travellers are advised to check with local authorities that it is safe to travel before visiting these areas.\nProtests, blockades and large gatherings are common in India’s north-eastern states. They can happen without warning and occasionally result in disorder. Blockades and protests may disrupt traffic along the national highways connecting them with each other and with Assam.\nAvoid protests and leave as soon as possible if a crowd develops. Review your security arrangements carefully and follow the advice of local authorities."
+        },
+        {
+          "heading": "Chhattisgarh, Jharkhand, Odisha, Madhya Pradesh and Maharashtra",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#chhattisgarh-jharkhand-odisha-madhya-pradesh-and-maharashtra",
+          "text": "Naxalite (Maoist or Left Wing Extremism) insurgents target police officers, paramilitary forces and government officials leading to injuries and deaths. Seek advice from your travel provider and local authorities on LWE-affected areas if you plan to travel to these states. Ministry of Home Affairs ."
+        },
+        {
+          "heading": "Goa",
+          "level": 2,
+          "parent_heading": null,
+          "source_url": "https://www.gov.uk/foreign-travel-advice/india/regional-risks#goa",
+          "text": "Opportunistic criminals operate in Goa because of the high number of tourists.\nThere have been some serious incidents involving British nationals in recent years, including sexual assaults.\nIt is illegal to drink alcohol in public places in Goa. If you drink alcohol outside the limits of a licensed premises, you could be fined or given a prison sentence. You can drink within the limits of a registered beach shack or bar, for example, but not on an open beach or road."
+        }
+      ],
+      "text": "This section has safety advice for regions of India. It only covers regions where the Foreign, Commonwealth and Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice for India.\nIndia-Pakistan border area and western India\nFCDO advises against all travel within 10km of the India-Pakistan border. The Wagah-Attari border crossing is closed for tourist transit except for the daily border retreat ceremony. If you have plans to travel to India from Pakistan using any land borders, make alternate plans and follow the advice of local authorities\nThe India-Pakistan border in Gujarat and Rajasthan is unmarked in some areas. Approaching it away from an official crossing point could be dangerous. Where it is unmarked, you could enter Pakistan illegally.\nUnion Territory of Jammu and Kashmir\nFCDO advises against all travel to the Union Territory of Jammu and Kashmir (including Pahalgam, Gulmarg, Sonamarg, the city of Srinagar and the Jammu-Srinagar national highway), except for:\n- travel by air to and from the city of Jammu\n- travel within the city of Jammu\nThere have been frequent terrorist incidents in Jammu and Kashmir. There is a continuing threat, towards Indian government targets and civilians including tourists and foreign nationals. See Terrorism .\nThere is a heavy security presence in the Kashmir Valley. This, combined with violent protests and operations by security forces, has resulted in a number of deaths and serious casualties.\nThe authorities can impose and lift curfews and other restrictions frequently and quickly. Stay vigilant, monitor local media, and follow the advice of local authorities and your travel company.\nForeign nationals are vulnerable in rural districts and outside the main population centres and tourist areas. There is a risk of unpredictable violence, including bombings, grenade attacks, shootings and kidnapping. The long-standing policy of the UK government is not to make substantive concessions to hostage takers. The level of consular assistance that the British High Commission in India can provide in Jammu and Kashmir is severely limited.\nManipur\nFCDO advises against all but essential travel to the state of Manipur due to ongoing ethnic violence since May 2023.\nThere may be curfews and other restrictions including transport disruptions and the suspension of internet services at short notice in some parts of the state.\nSome insurgent groups are active in north-east India including in the state of Manipur.\nYou should:\n- avoid protests or large gatherings\n- follow the advice of the local authorities and your travel company\n- monitor local media and follow any curfew restrictions\nOther north-eastern states\nSudden flareups and skirmishes may happen along inter-state borders in north-east India including Assam-Meghalaya borders. Please check with local authorities before traveling in the region.\nThere have been skirmishes on the India-Bangladesh border. Travellers are advised to check with local authorities that it is safe to travel before visiting these areas.\nProtests, blockades and large gatherings are common in India’s north-eastern states. They can happen without warning and occasionally result in disorder. Blockades and protests may disrupt traffic along the national highways connecting them with each other and with Assam.\nAvoid protests and leave as soon as possible if a crowd develops. Review your security arrangements carefully and follow the advice of local authorities.\nChhattisgarh, Jharkhand, Odisha, Madhya Pradesh and Maharashtra\nNaxalite (Maoist or Left Wing Extremism) insurgents target police officers, paramilitary forces and government officials leading to injuries and deaths. Seek advice from your travel provider and local authorities on LWE-affected areas if you plan to travel to these states. Ministry of Home Affairs .\nGoa\nOpportunistic criminals operate in Goa because of the high number of tourists.\nThere have been some serious incidents involving British nationals in recent years, including sexual assaults.\nIt is illegal to drink alcohol in public places in Goa. If you drink alcohol outside the limits of a licensed premises, you could be fined or given a prison sentence. You can drink within the limits of a registered beach shack or bar, for example, but not on an open beach or road.",
+      "text_sha256": "366a75df0c141c538ec76bb359e1a420ba50159244df4dd26e799873adbca49b",
+      "linked_pages": {
+        "safety-and-security": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security"
+      },
+      "collected_at": "2026-10-11T16:36:02.522038+00:00"
+    }
+  },
+  "errors": [],
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}
