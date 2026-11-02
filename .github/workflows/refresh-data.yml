@@ -1,0 +1,127 @@
+name: Atualizar documentos e noticias
+
+on:
+  schedule:
+    # UTC: 06h17/18h17 = 03h17/15h17 em Brasilia (UTC-3).
+    - cron: '17 6,18 * * *'
+    # UTC: 07h43 = 04h43 em Brasilia (UTC-3).
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Conteudo a atualizar
+        type: choice
+        options: [all, documents, news]
+        default: all
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-data.yml'
+
+permissions:
+  contents: write
+
+# Evita que duas coletas tentem publicar os mesmos arquivos ao mesmo tempo.
+concurrency:
+  group: scheduled-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      PYTHONUNBUFFERED: '1'
+      REFRESH_DOCUMENTS: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.target != 'news') || github.event.schedule == '17 6,18 * * *' }}
+      REFRESH_NEWS: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.target != 'documents') || github.event.schedule == '43 7 * * *' }}
+    steps:
+      - name: Baixar a versao atual da main
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Preparar Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11.11'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Instalar dependencias
+        run: python -m pip install -r backend/requirements.txt
+      - name: Coletar FCDO
+        id: fcdo
+        if: env.REFRESH_DOCUMENTS == 'true'
+        continue-on-error: true
+        working-directory: backend
+        run: python -m scripts.ingest_countries
+      - name: Coletar Departamento de Estado dos EUA
+        id: us
+        if: env.REFRESH_DOCUMENTS == 'true'
+        continue-on-error: true
+        working-directory: backend
+        run: python -m scripts.ingest_us_advisories
+      - name: Coletar noticias
+        id: news
+        if: env.REFRESH_NEWS == 'true'
+        continue-on-error: true
+        working-directory: backend
+        run: python -m scripts.ingest_news
+      - name: Consolidar documentos publicados
+        if: env.REFRESH_DOCUMENTS == 'true'
+        working-directory: backend
+        run: python -m scripts.export_dataset
+      - name: Salvar coletas validas e registros de falha
+        id: publish
+        shell: bash
+        run: |
+          paths=(backend/data/fcdo backend/data/fcdo_attempts backend/data/us_state backend/data/us_state_attempts backend/data/news backend/data/countries_dataset.json)
+          for path in "${paths[@]}"; do
+            if [[ -e "$path" ]]; then git add -- "$path"; fi
+          done
+          if git diff --cached --quiet; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Atualiza dados oficiais e registros de coleta'
+          # Preserva eventuais commits enviados por voce durante a coleta.
+          # Em caso de conflito, a execucao falha sem sobrescrever a main.
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Acionar Render quando um deploy hook estiver configurado
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        shell: bash
+        run: |
+          if [[ -n "$RENDER_DEPLOY_HOOK_URL" ]]; then
+            curl --fail --silent --show-error --output /dev/null \
+              --connect-timeout 10 --max-time 60 \
+              --request POST "$RENDER_DEPLOY_HOOK_URL"
+          else
+            echo 'Deploy hook ausente: o Render deve estar com Auto-Deploy habilitado para a main.'
+          fi
+      - name: Resumir e sinalizar falhas de coleta
+        if: always()
+        env:
+          FCDO_OUTCOME: ${{ steps.fcdo.outcome }}
+          US_OUTCOME: ${{ steps.us.outcome }}
+          NEWS_OUTCOME: ${{ steps.news.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
+        shell: bash
+        run: |
+          {
+            echo '## Atualizacao de dados'
+            echo "- FCDO: $FCDO_OUTCOME"
+            echo "- EUA: $US_OUTCOME"
+            echo "- Noticias: $NEWS_OUTCOME"
+            echo "- Publicacao no repositorio: $PUBLISH_OUTCOME"
+            echo '- Nenhuma chamada de IA e nenhuma chave de IA utilizada.'
+            echo '- Coletas incompletas preservam o ultimo documento valido; confira as datas no site.'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$FCDO_OUTCOME" == 'failure' || "$US_OUTCOME" == 'failure' || "$NEWS_OUTCOME" == 'failure' ]]; then
+            echo '::error::Uma ou mais coletas falharam. Consulte os logs; documentos anteriores foram preservados pelos coletores.'
+            exit 1
+          fi
