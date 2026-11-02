@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import DataFreshness from './DataFreshness'
-import CountryPlanning from './CountryPlanning'
 import { formatDate } from './ui'
 import { requestSummary, summaryKey } from './summaryRequests'
 
@@ -158,6 +157,5 @@ export default function CountryReport({ country }) {
       <h3>{country.ai_safety?.label || 'Interpretação indisponível'}</h3>
       <p>{country.ai_safety?.analysis}</p><SourceLink url={country.url}>Consultar a fonte oficial</SourceLink>
     </section>}
-    <CountryPlanning key={country.country} country={country} />
   </>
 }

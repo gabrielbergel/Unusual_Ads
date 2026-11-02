@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 export default function CountryMap({ visual, name }) {
-  const [mode, setMode] = useState('outline')
+  const [mode, setMode] = useState('map')
   if (!visual) return <section className="map-panel"><p>Mapa ainda não disponível para este país.</p></section>
   const url = `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(visual.bbox.join(','))}&layer=mapnik`
   return <section className="map-panel" aria-labelledby="map-heading">

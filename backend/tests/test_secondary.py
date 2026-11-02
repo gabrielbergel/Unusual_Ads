@@ -88,3 +88,28 @@ class WeatherTests(unittest.TestCase):
             self.assertEqual(weather.get_weather('japan')['status'],'unavailable')
             self.assertEqual(get.call_count,1)
             self.assertEqual(weather.get_weather('unknown')['status'],'unavailable')
+
+class WeatherFallbackTests(unittest.TestCase):
+    def setUp(self):
+        weather._cache.clear()
+        weather._failures.clear()
+
+    def test_rate_limit_has_diagnostic_and_public_reference_without_expired_data(self):
+        response = requests.Response()
+        response.status_code = 429
+        error = requests.HTTPError(response=response)
+        with patch('app.weather.requests.get', side_effect=error) as get:
+            first = weather.get_weather('france')
+            second = weather.get_weather('france')
+        self.assertEqual(first['status'], 'unavailable')
+        self.assertEqual(first['error_code'], 'UPSTREAM_HTTP_429')
+        self.assertEqual(second['error_code'], 'UPSTREAM_HTTP_429')
+        self.assertTrue(first['forecast_url'].startswith('https://api.open-meteo.com/v1/forecast?'))
+        self.assertNotIn('days', first)
+        self.assertEqual(get.call_count, 1)
+
+    def test_unknown_destination_does_not_create_a_forecast_url(self):
+        self.assertIsNone(weather.forecast_url('unknown'))
+        with patch('app.weather.requests.get') as get:
+            self.assertNotIn('forecast_url', weather.get_weather('unknown'))
+            get.assert_not_called()

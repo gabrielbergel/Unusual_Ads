@@ -2,10 +2,14 @@
 from datetime import datetime, timezone
 import json
 import math
+import logging
 from pathlib import Path
 import threading
 import time
 import requests
+from urllib.parse import urlencode
+
+logger = logging.getLogger(__name__)
 
 LOCATIONS = json.loads((Path(__file__).with_name("planning_locations.json")).read_text(encoding="utf-8"))
 _cache = {}
@@ -43,30 +47,52 @@ def parse_forecast(data):
     return {"days": days, "timezone": data["timezone"]}
 
 
+def forecast_parameters(location):
+    return {"latitude": location[1], "longitude": location[2], "daily": ",".join(DAILY),
+            "timezone": "auto", "forecast_days": 7, "temperature_unit": "celsius",
+            "precipitation_unit": "mm"}
+
+
+def forecast_url(slug):
+    location = LOCATIONS.get(slug)
+    return ("https://api.open-meteo.com/v1/forecast?" + urlencode(forecast_parameters(location))
+            if location else None)
+
+
 def get_weather(slug):
     location = LOCATIONS.get(slug)
     if not location:
         return {"status": "unavailable", "message": "Previsão ainda não disponível para este destino."}
+    url = forecast_url(slug)
     with _lock:
         now = time.monotonic()
         saved = _cache.get(slug)
         if saved and now - saved[0] < 3600:
             return {**saved[1], "cached": True}
-        if now - _failures.get(slug, -100000) >= 60:
-            try:
-                response = requests.get("https://api.open-meteo.com/v1/forecast", params={
-                    "latitude": location[1], "longitude": location[2], "daily": ",".join(DAILY),
-                    "timezone": "auto", "forecast_days": 7, "temperature_unit": "celsius",
-                    "precipitation_unit": "mm"
-                }, timeout=(3, 10))
-                response.raise_for_status()
-                result = {"status": "ok", "city": location[0], **parse_forecast(response.json()),
-                          "collected_at": datetime.now(timezone.utc).isoformat(), "cached": False,
-                          "source_url": "https://open-meteo.com/"}
+        failure = _failures.get(slug)
+    # A consulta externa não mantém o lock global, evitando bloquear outros países.
+    if not failure or now - failure[0] >= 60:
+        try:
+            response = requests.get("https://api.open-meteo.com/v1/forecast", params=forecast_parameters(location), timeout=(5, 15))
+            response.raise_for_status()
+            result = {"status": "ok", "city": location[0], **parse_forecast(response.json()),
+                      "collected_at": datetime.now(timezone.utc).isoformat(), "cached": False,
+                      "source_url": "https://open-meteo.com/"}
+            with _lock:
                 _cache[slug] = (time.monotonic(), result)
-                return result
-            except (requests.RequestException, ValueError, KeyError, TypeError):
-                _failures[slug] = time.monotonic()
-        # Nunca reapresenta uma previsão vencida como atual.
-        return {"status": "unavailable", "city": location[0],
-                "message": "Previsão temporariamente indisponível. Tente novamente em um minuto."}
+                _failures.pop(slug, None)
+            return result
+        except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            code = (f"UPSTREAM_HTTP_{status}" if status else
+                    "UPSTREAM_TIMEOUT" if isinstance(exc, requests.Timeout) else
+                    "UPSTREAM_NETWORK" if isinstance(exc, requests.RequestException) else
+                    "INVALID_FORECAST")
+            logger.warning("Clima indisponível: destino=%s erro=%s", slug, code)
+            failure = (time.monotonic(), code)
+            with _lock:
+                _failures[slug] = failure
+    # Sem dados vencidos: o cliente pode consultar a mesma API pública diretamente.
+    return {"status": "unavailable", "city": location[0], "forecast_url": url,
+            "error_code": failure[1],
+            "message": "Previsão temporariamente indisponível. Tente novamente em um minuto."}

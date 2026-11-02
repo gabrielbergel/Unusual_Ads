@@ -6,7 +6,7 @@ from .config import DATA_DIR
 from .freshness import freshness, failed_since
 from .us_advisories import load_us_report
 from .natural_disasters import disaster_complement
-from .weather import LOCATIONS
+from .weather import LOCATIONS, forecast_url
 from .dataset_scope import load_scope
 from .source_coverage import explicit_vatican_report
 
@@ -122,6 +122,7 @@ def load_destinations(data_dir=DATA_DIR):
             item['disaster_source_status'] = disaster_status
             location = LOCATIONS.get(item['country_slug'])
             item['planning_city'] = location[0] if location else None
+            item['weather_forecast_url'] = forecast_url(item['country_slug'])
     return sorted(records.values(), key=lambda item: (
         item["data_kind"] != "official_snapshot", item["display_name"]))
 

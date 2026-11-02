@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { API_BASE_URL, formatDate } from './ui'
+import { formatDate } from './ui'
+import { loadWeather } from './weatherForecast'
 import './CountryWeather.css'
 
 function weatherLabel(code) {
@@ -15,28 +16,19 @@ function weatherLabel(code) {
 function metric(value, unit) {
   return typeof value === 'number' && Number.isFinite(value) ? `${Math.round(value * 10) / 10}${unit}` : '—'
 }
-function forecastAvailable(data) {
-  return data?.status === 'ok' && typeof data.timezone === 'string' && Array.isArray(data.days) && data.days.length === 7
-    && data.days.every(day => day && typeof day.date === 'string')
-}
-
 export default function CountryWeather({ country }) {
+  const { planning_city: planningCity, weather_forecast_url: forecastUrl } = country
   const [result, setResult] = useState(null)
   const [attempt, setAttempt] = useState(0)
   const name = country.country_slug || country.country
   useEffect(() => {
     const controller = new AbortController()
     let active = true
-    fetch(`${API_BASE_URL}/api/v1/destination/${encodeURIComponent(name)}/weather`, { signal: controller.signal })
-      .then(async response => { if (!response.ok) throw new Error(); return response.json() })
-      .then(data => {
-        if (!active) return
-        setResult(forecastAvailable(data) ? data : { status: 'unavailable', city: typeof data?.city === 'string' ? data.city : null,
-          message: typeof data?.message === 'string' ? data.message : 'Previsão temporariamente indisponível.' })
-      })
+    loadWeather({ country_slug: name, planning_city: planningCity, weather_forecast_url: forecastUrl }, controller.signal)
+      .then(data => { if (active) setResult(data) })
       .catch(error => { if (active && error.name !== 'AbortError') setResult({ status: 'unavailable', message: 'Não foi possível consultar a previsão agora.' }) })
     return () => { active = false; controller.abort() }
-  }, [name, attempt])
+  }, [name, planningCity, forecastUrl, attempt])
   const city = result?.city || country.planning_city
   const firstDay = result?.status === 'ok' ? result.days[0] : null
   return <section className="country-weather" id="clima" aria-labelledby="weather-heading">

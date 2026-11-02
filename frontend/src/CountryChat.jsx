@@ -138,7 +138,7 @@ export default function CountryChat({ country }) {
       <header className="chat-header"><div><p className="eyebrow">LEITURA ASSISTIDA / FONTES OFICIAIS</p><h2 id="chat-heading">Sobre {name}<span>.</span></h2></div><button type="button" onClick={close} aria-label="Fechar assistente">×</button></header>
       <p className="chat-scope"><strong>Destino da conversa: {name}.</strong> Conte o que pretende fazer; posso ajudar a entender as orientações disponíveis.</p>
       <div className="chat-messages" ref={messages} role="log" aria-label="Perguntas e respostas" aria-relevant="additions text">
-        {!turns.length && <div className="chat-welcome"><span aria-hidden="true">↗</span><p>Vamos olhar seu destino?</p><span>Conte qual cidade pretende visitar ou o que está preocupando você. Podemos começar por aí.</span><small>Clima por cidade e preços de hospedagem ainda não estão conectados à conversa.</small></div>}
+        {!turns.length && <div className="chat-welcome"><span aria-hidden="true">↗</span><p>Vamos olhar seu destino?</p><span>Conte qual cidade pretende visitar ou o que está preocupando você. Podemos começar por aí.</span><small>A previsão do tempo está no painel de clima desta página; ainda não está conectada à conversa.</small></div>}
         {turns.map((turn, index) => <article className="chat-turn" key={index}><p className="chat-question"><span className="chat-author">SUA PERGUNTA</span>{turn.question}</p>{turn.reply && <Answer reply={turn.reply} />}</article>)}
         {pending && <p className="chat-pending" role="status">Preparando a resposta…</p>}
       </div>
