@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-02T17:09:51.461672+00:00",
+  "collected_at": "2026-11-03T15:29:20.106974+00:00",
   "items": [
+    {
+      "title": "Terremoto de magnitude 5,6 atinge a Colômbia",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-56-atinge-colombia",
+      "published_at": "2026-11-03T13:31:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "ONU ressalta importância de proteger jornalistas e acesso à informação",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-ressalta-importancia-de-proteger-jornalistas-e-acesso-informacao",
+      "published_at": "2026-11-02T18:21:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Eleitores dos EUA demonstram pessimismo em relação à economia",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleitores-dos-eua-demonstram-pessimismo-em-relacao-economia",
@@ -37,18 +49,6 @@
       "title": "Sob pressão de Trump, Cuba comemora aprovação na ONU contra bloqueio",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/sob-pressao-de-trump-cuba-comemora-aprovacao-na-onu-contra-bloqueio",
       "published_at": "2026-10-29T17:02:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Christine Lagarde renuncia à presidência do Banco Central Europeu",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/christine-lagarde-renuncia-presidencia-do-banco-central-europeu",
-      "published_at": "2026-10-29T13:52:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Israel: sem vencedor declarado, partidos discutem coligações",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/israel-sem-vencedor-declarado-partidos-discutem-coligacoes",
-      "published_at": "2026-10-29T13:03:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
