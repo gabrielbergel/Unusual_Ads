@@ -4,11 +4,11 @@
   "country": "Moldova",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/moldova",
-  "collected_at": "2026-11-04T14:43:46.186613+00:00",
+  "collected_at": "2026-11-04T23:47:07.839281+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-04T00:00:00+00:00",
-    "updated_at": "2025-12-10T13:44:10+00:00",
+    "updated_at": "2026-11-04T14:54:38+00:00",
     "still_current_at": "2026-11-04"
   },
   "official_warnings": [
@@ -27,10 +27,10 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
-        "updated_at": "2025-12-10T13:44:10+00:00",
+        "updated_at": "2026-11-04T14:54:38+00:00",
         "still_current_at": "2026-11-04"
       },
-      "latest_update": "New information about dual nationals returning to the UK (‘Entry requirements’ page).",
+      "latest_update": "This travel advice has been reviewed for accuracy with changes made throughout, including updated information about visa requirements, land border crossings, entering Moldova from Ukraine, political situation, humanitarian support workers, crime, using cameras, money and taxi's ('Entry requirements' and 'Safety and security' pages).",
       "warnings": [
         {
           "text": "FCDO advises against all travel to parts of Moldova.",
@@ -58,13 +58,6 @@
           "parent_heading": "Areas where FCDO advises against travel",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova#transnistria",
           "text": "FCDO advises against all travel to Transnistria. There is widespread military activity in Ukraine, including close to some Moldovan borders. Transnistria is outside the control of the Moldovan government.\nFCDO ’s ability to offer support is extremely limited and will be more limited if there is military action on or near the Moldova-Ukraine border."
-        },
-        {
-          "heading": "Energy shortages",
-          "level": 2,
-          "parent_heading": null,
-          "source_url": "https://www.gov.uk/foreign-travel-advice/moldova#energy-shortages",
-          "text": "The Government of Moldova announced an energy state of emergency on 16 December 2024 linked to the cut off of gas supplies on 1 January 2025. Managed power blackouts may occur.\nPlease follow updates from local authorities and energy companies for information."
         },
         {
           "heading": "Before you travel",
@@ -95,13 +88,13 @@
           "text": "Sign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
         }
       ],
-      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nTransnistria\nFCDO advises against all travel to Transnistria. There is widespread military activity in Ukraine, including close to some Moldovan borders. Transnistria is outside the control of the Moldovan government.\nFCDO ’s ability to offer support is extremely limited and will be more limited if there is military action on or near the Moldova-Ukraine border.\nEnergy shortages\nThe Government of Moldova announced an energy state of emergency on 16 December 2024 linked to the cut off of gas supplies on 1 January 2025. Managed power blackouts may occur.\nPlease follow updates from local authorities and energy companies for information.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
-      "text_sha256": "a4dbcf2f4cdb3d775a879d1be9bf8b5b0356ea67690dabb758f9838bedad37f9",
+      "text": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO).\nAreas where FCDO advises against travel\nTransnistria\nFCDO advises against all travel to Transnistria. There is widespread military activity in Ukraine, including close to some Moldovan borders. Transnistria is outside the control of the Moldovan government.\nFCDO ’s ability to offer support is extremely limited and will be more limited if there is military action on or near the Moldova-Ukraine border.\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nFCDO provides advice about risks of travel to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this travel advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "6d1215cf3aaac2627e6109600a572b0e40f75437406be2e2b8e8b78c6a86c257",
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-04T14:43:44.953905+00:00"
+      "collected_at": "2026-11-04T23:47:05.486342+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -111,7 +104,7 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
-        "updated_at": "2025-12-10T13:44:10+00:00",
+        "updated_at": "2026-11-04T14:54:38+00:00",
         "still_current_at": null
       },
       "latest_update": null,
@@ -141,14 +134,14 @@
           "level": 2,
           "parent_heading": null,
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#political-situation",
-          "text": "Since autumn 2022 there have been regular political demonstrations in central Chisinau, and occasionally elsewhere. These are likely to continue. They have been small-scale and generally peaceful and well-policed. However, there have been organised attempts by certain groups to use these demonstrations as a cover for causing disturbances. Stay away from all political demonstrations."
+          "text": "Since Russia’s full scale invasion of Ukraine, drone incursions into Moldovan airspace have occurred. Debris from drones and missiles linked to Russia’s war against Ukraine have also fallen in Moldova.\nIf you encounter debris, do not approach it and follow the directions of local authorities.\nOccasionally there are protests that can cause disruption. Protests are normally peaceful and well-policed. You should avoid any political demonstrations."
         },
         {
           "heading": "Humanitarian support workers",
           "level": 3,
           "parent_heading": "Political situation",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#humanitarian-support-workers",
-          "text": "The UK supports humanitarian efforts in Ukraine, including supporting Ukrainian refugees in Moldova, through the UN Refugee Agency (UNHCR). If you’re considering providing humanitarian support to Ukrainians in Moldova, check:\n- updates on the government response to the Russian invasion of Ukraine\n- the Moldovan government’s information (largely in Romanian and Russian)\n- information on bringing in humanitarian supplies (in Romanian and Russian only)"
+          "text": "The UK supports humanitarian efforts in Ukraine and Moldova. If you’re considering providing humanitarian support to Ukrainians in Moldova, check:\n- updates on the UK government response to the Russian invasion of Ukraine\n- the Moldovan government’s information (largely in Romanian and Russian)\n- Moldovan Government’s information on bringing in humanitarian supplies (in Romanian and Russian only)"
         },
         {
           "heading": "Crime",
@@ -162,7 +155,7 @@
           "level": 3,
           "parent_heading": "Crime",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#protecting-yourself-and-your-belongings",
-          "text": "Be alert to:\n- street crime and petty theft, particularly in Chisinau\n- pickpockets and bag snatchers in crowded areas\n- credit card and ATM fraud – keep sight of the card when paying a bill\nKeep your valuables and passport in a safe place, such as a hotel safe.\nStreets, pavements and public paths are not well-maintained or well-lit, including in Chisinau and other cities. Consider carrying a torch."
+          "text": "Be alert to:\n- street crime and petty theft, particularly in Chisinau\n- pickpockets and bag snatchers in crowded areas and on public transport\n- credit card and ATM fraud – keep sight of the card when paying a bill\nKeep your valuables and passport in a safe place, such as a hotel safe.\nStreets, pavements and public paths are not well-maintained or well-lit, including in Chisinau and other cities. Consider carrying a torch.\nWomen may experience sexual harassment in Moldova, including on public transport and in parks. Take particular care in the evening and in poorly lit areas. In an emergency, call 112."
         },
         {
           "heading": "Discrimination",
@@ -197,7 +190,7 @@
           "level": 3,
           "parent_heading": "Laws and cultural differences",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#using-cameras",
-          "text": "Avoid taking photos of military and government facilities, including airports and power stations. You’re likely to be detained for questioning or arrested if you’re caught."
+          "text": "Avoid taking photos of military and government facilities, including airports and power stations. If caught, authorities are likely to question you and ask you to delete the photos in their presence."
         },
         {
           "heading": "LGBT+ travellers",
@@ -225,7 +218,7 @@
           "level": 3,
           "parent_heading": "Laws and cultural differences",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#money",
-          "text": "Paying by card is now generally widespread, however you may not always be able to pay this way, particularly outside the capital, Chisinau.\nThe most widely accepted foreign currencies are US dollars and euros. Carry some euros in cash.\nNotes should be in perfect condition, or they may be refused. It’s not always easy to exchange British pounds for local currency.\nATMs in Transnistrian banks will not accept cards from non-Transnistrian banks. The currency used in Transnistria is the Transnistrian ruble. Outside Transnistria, you cannot exchange Moldovan lei or other currencies into rubles, or rubles into other currencies. Attempting to pay in Transnistria in currencies other than the ruble is considered illegal by the self-declared authorities."
+          "text": "Paying by card is now generally widespread, however you may not always be able to pay this way, particularly outside the capital, Chisinau.\nCarry some local currency, euros or US dollars in cash.\nNotes should be in perfect condition, or they may be refused. You can exchange pound sterling and other major currencies for Moldovan lei at banks and currency exchange offices.\nATMs in Transnistrian banks will not accept cards issued outside the region, and foreign cards cannot be used for payments. The currency used in Transnistria is the Transnistrian ruble. Moldovan lei, euros, or US dollars can be exchanged for Transnistrian ruble when in the region. Attempting to pay in currencies other than the Transnistrian ruble is considered illegal by the self-declared authorities. Transnistrian rubles cannot be bought or exchanged outside of Transnistria."
         },
         {
           "heading": "Transport risks",
@@ -260,7 +253,7 @@
           "level": 3,
           "parent_heading": "Transport risks",
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security#taxis",
-          "text": "Official-looking taxis can be unlicensed. Do not share taxis with strangers or flag down unofficial taxis. If there is no meter, negotiate a price before getting into a taxi. Where possible, ask your hotel to order you a taxi or give you the number of a reputable company."
+          "text": "Use licensed taxis or reputable ride-hailing services. Official-looking taxis can be unlicensed. Do not share taxis with strangers or flag down unofficial taxis. If there is no meter, negotiate a price before getting into a taxi. Where possible, ask your hotel to order you a taxi or give you the number of a reputable company. Confirm the driver’s identity and license plate before getting into the car."
         },
         {
           "heading": "Extreme weather and natural disasters",
@@ -277,12 +270,12 @@
           "text": "Moldova has insignificant earth tremors throughout the year. The last significant earthquake occurred in 1986, causing deaths and damage to buildings.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake ."
         }
       ],
-      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Moldova\nAlthough there is no recent history of terrorism in Moldova, attacks cannot be ruled out.\nPolitical situation\nSince autumn 2022 there have been regular political demonstrations in central Chisinau, and occasionally elsewhere. These are likely to continue. They have been small-scale and generally peaceful and well-policed. However, there have been organised attempts by certain groups to use these demonstrations as a cover for causing disturbances. Stay away from all political demonstrations.\nHumanitarian support workers\nThe UK supports humanitarian efforts in Ukraine, including supporting Ukrainian refugees in Moldova, through the UN Refugee Agency (UNHCR). If you’re considering providing humanitarian support to Ukrainians in Moldova, check:\n- updates on the government response to the Russian invasion of Ukraine\n- the Moldovan government’s information (largely in Romanian and Russian)\n- information on bringing in humanitarian supplies (in Romanian and Russian only)\nCrime\nProtecting yourself and your belongings\nBe alert to:\n- street crime and petty theft, particularly in Chisinau\n- pickpockets and bag snatchers in crowded areas\n- credit card and ATM fraud – keep sight of the card when paying a bill\nKeep your valuables and passport in a safe place, such as a hotel safe.\nStreets, pavements and public paths are not well-maintained or well-lit, including in Chisinau and other cities. Consider carrying a torch.\nDiscrimination\nSome Asian and Afro-Caribbean visitors have reported being verbally abused or assaulted. Visitors also report police harassment.\nLaws and cultural differences\nPolice checks and personal ID\nThere are frequent police checks and police officers have the right to ask for ID on the street. Always carry a copy of the photo page of your passport with you.\nBuying and exporting art and antiques\nYou must get permission from the Moldovan Department of Monuments to take any artwork or antiques out of the country. If you do not, customs officials could seize the goods and you could face criminal charges.\nUsing cameras\nAvoid taking photos of military and government facilities, including airports and power stations. You’re likely to be detained for questioning or arrested if you’re caught.\nLGBT+ travellers\nSame-sex sexual activity is not illegal in Moldova, but the Moldovan government does not formally recognise same-sex partners. There is an active social and lobbying group on gay and lesbian issues in Chisinau. Public attitudes are less tolerant and showing affection in public can receive unwanted attention.\nRead more advice for LGBT+ travellers .\nSurrogacy\nChild surrogacy is strictly prohibited throughout Moldova. The British Embassy will not be able to provide support if you get involved in any way.\nIllegal drugs\nIllegal drugs, even small quantities of drugs (class A, B or C) including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Moldova have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nMoney\nPaying by card is now generally widespread, however you may not always be able to pay this way, particularly outside the capital, Chisinau.\nThe most widely accepted foreign currencies are US dollars and euros. Carry some euros in cash.\nNotes should be in perfect condition, or they may be refused. It’s not always easy to exchange British pounds for local currency.\nATMs in Transnistrian banks will not accept cards from non-Transnistrian banks. The currency used in Transnistria is the Transnistrian ruble. Outside Transnistria, you cannot exchange Moldovan lei or other currencies into rubles, or rubles into other currencies. Attempting to pay in Transnistria in currencies other than the ruble is considered illegal by the self-declared authorities.\nTransport risks\nRoad travel\nIf you’re planning to drive a hire car or a UK vehicle, see information on driving abroad and check the rules of the road in the RAC’s Moldova guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Moldova. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nYou must declare your vehicle to customs if you enter Moldova by car. You can take vehicles into Moldova without paying import taxes for up to 90 days in a 365-day period. The British Embassy cannot help you with bringing vehicles into Moldova. Contact the Moldovan Embassy in the UK .\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you’re driving a private vehicle owned by someone else, you need permission from the owner, translated and notarised.\nRoad conditions and driving standards\nDriving standards are poor and roads are of variable quality. There are many traffic accidents, including fatal ones. Avoid driving outside urban areas when possible, particularly at night.\nDrink-driving\nDrink-driving is a serious offence in Moldova. If you are tested and found to have more than a third of England’s legal limit of alcohol in your system, you may get a fine and possible imprisonment.\nTaxis\nOfficial-looking taxis can be unlicensed. Do not share taxis with strangers or flag down unofficial taxis. If there is no meter, negotiate a price before getting into a taxi. Where possible, ask your hotel to order you a taxi or give you the number of a reputable company.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nMoldova has insignificant earth tremors throughout the year. The last significant earthquake occurred in 1986, causing deaths and damage to buildings.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
-      "text_sha256": "a24a3759c379f59baaee9280a202b8c2d52a0d89914b36408edd463dd4555925",
+      "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Moldova\nAlthough there is no recent history of terrorism in Moldova, attacks cannot be ruled out.\nPolitical situation\nSince Russia’s full scale invasion of Ukraine, drone incursions into Moldovan airspace have occurred. Debris from drones and missiles linked to Russia’s war against Ukraine have also fallen in Moldova.\nIf you encounter debris, do not approach it and follow the directions of local authorities.\nOccasionally there are protests that can cause disruption. Protests are normally peaceful and well-policed. You should avoid any political demonstrations.\nHumanitarian support workers\nThe UK supports humanitarian efforts in Ukraine and Moldova. If you’re considering providing humanitarian support to Ukrainians in Moldova, check:\n- updates on the UK government response to the Russian invasion of Ukraine\n- the Moldovan government’s information (largely in Romanian and Russian)\n- Moldovan Government’s information on bringing in humanitarian supplies (in Romanian and Russian only)\nCrime\nProtecting yourself and your belongings\nBe alert to:\n- street crime and petty theft, particularly in Chisinau\n- pickpockets and bag snatchers in crowded areas and on public transport\n- credit card and ATM fraud – keep sight of the card when paying a bill\nKeep your valuables and passport in a safe place, such as a hotel safe.\nStreets, pavements and public paths are not well-maintained or well-lit, including in Chisinau and other cities. Consider carrying a torch.\nWomen may experience sexual harassment in Moldova, including on public transport and in parks. Take particular care in the evening and in poorly lit areas. In an emergency, call 112.\nDiscrimination\nSome Asian and Afro-Caribbean visitors have reported being verbally abused or assaulted. Visitors also report police harassment.\nLaws and cultural differences\nPolice checks and personal ID\nThere are frequent police checks and police officers have the right to ask for ID on the street. Always carry a copy of the photo page of your passport with you.\nBuying and exporting art and antiques\nYou must get permission from the Moldovan Department of Monuments to take any artwork or antiques out of the country. If you do not, customs officials could seize the goods and you could face criminal charges.\nUsing cameras\nAvoid taking photos of military and government facilities, including airports and power stations. If caught, authorities are likely to question you and ask you to delete the photos in their presence.\nLGBT+ travellers\nSame-sex sexual activity is not illegal in Moldova, but the Moldovan government does not formally recognise same-sex partners. There is an active social and lobbying group on gay and lesbian issues in Chisinau. Public attitudes are less tolerant and showing affection in public can receive unwanted attention.\nRead more advice for LGBT+ travellers .\nSurrogacy\nChild surrogacy is strictly prohibited throughout Moldova. The British Embassy will not be able to provide support if you get involved in any way.\nIllegal drugs\nIllegal drugs, even small quantities of drugs (class A, B or C) including cannabis, carry severe penalties. You should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport.\nAirports in Moldova have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nMoney\nPaying by card is now generally widespread, however you may not always be able to pay this way, particularly outside the capital, Chisinau.\nCarry some local currency, euros or US dollars in cash.\nNotes should be in perfect condition, or they may be refused. You can exchange pound sterling and other major currencies for Moldovan lei at banks and currency exchange offices.\nATMs in Transnistrian banks will not accept cards issued outside the region, and foreign cards cannot be used for payments. The currency used in Transnistria is the Transnistrian ruble. Moldovan lei, euros, or US dollars can be exchanged for Transnistrian ruble when in the region. Attempting to pay in currencies other than the Transnistrian ruble is considered illegal by the self-declared authorities. Transnistrian rubles cannot be bought or exchanged outside of Transnistria.\nTransport risks\nRoad travel\nIf you’re planning to drive a hire car or a UK vehicle, see information on driving abroad and check the rules of the road in the RAC’s Moldova guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Moldova. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nYou must declare your vehicle to customs if you enter Moldova by car. You can take vehicles into Moldova without paying import taxes for up to 90 days in a 365-day period. The British Embassy cannot help you with bringing vehicles into Moldova. Contact the Moldovan Embassy in the UK .\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you’re driving a private vehicle owned by someone else, you need permission from the owner, translated and notarised.\nRoad conditions and driving standards\nDriving standards are poor and roads are of variable quality. There are many traffic accidents, including fatal ones. Avoid driving outside urban areas when possible, particularly at night.\nDrink-driving\nDrink-driving is a serious offence in Moldova. If you are tested and found to have more than a third of England’s legal limit of alcohol in your system, you may get a fine and possible imprisonment.\nTaxis\nUse licensed taxis or reputable ride-hailing services. Official-looking taxis can be unlicensed. Do not share taxis with strangers or flag down unofficial taxis. If there is no meter, negotiate a price before getting into a taxi. Where possible, ask your hotel to order you a taxi or give you the number of a reputable company. Confirm the driver’s identity and license plate before getting into the car.\nExtreme weather and natural disasters\nFind out what you can do to prepare for and respond to extreme weather and natural hazards .\nEarthquakes\nMoldova has insignificant earth tremors throughout the year. The last significant earthquake occurred in 1986, causing deaths and damage to buildings.\nThe US Federal Emergency Management Agency website has advice about what to do before, during and after an earthquake .",
+      "text_sha256": "187bdff81a48d170198861e296219c34e31384c7b56edba576d1db6aeeb88c37",
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-04T14:43:45.302435+00:00"
+      "collected_at": "2026-11-04T23:47:07.193657+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -292,7 +285,7 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
-        "updated_at": "2025-12-10T13:44:10+00:00",
+        "updated_at": "2026-11-04T14:54:38+00:00",
         "still_current_at": null
       },
       "latest_update": null,
@@ -315,15 +308,15 @@
           "level": 2,
           "parent_heading": null,
           "source_url": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks#transnistria",
-          "text": "FCDO advises against all travel to Transnistria.\nTransnistria is outside the control of the Moldovan government. There is widespread military activity in Ukraine, including close to some Moldovan borders. There were explosions in the region in 2022.\nAll border crossings between Ukraine and Transnistria are temporarily closed.\nThe self-declared Transnistrian parliament has increased powers for prosecutions and pre-trial detentions against people regarded as extremists. They interpret extremism as including many activities that British nationals would consider legitimate, including moderate protest or freedom of expression."
+          "text": "FCDO advises against all travel to Transnistria.\nTransnistria is outside the control of the Moldovan government. There is widespread military activity in Ukraine, including close to some Moldovan borders.\nAll border crossings between Ukraine and Transnistria are temporarily closed.\nThe self-declared Transnistrian parliament has increased powers for prosecutions and pre-trial detentions against people regarded as extremists. They interpret extremism as including many activities that British nationals would consider legitimate, including moderate protest or freedom of expression."
         }
       ],
-      "text": "This section has safety advice for regions of Moldova. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nTransnistria\nFCDO advises against all travel to Transnistria.\nTransnistria is outside the control of the Moldovan government. There is widespread military activity in Ukraine, including close to some Moldovan borders. There were explosions in the region in 2022.\nAll border crossings between Ukraine and Transnistria are temporarily closed.\nThe self-declared Transnistrian parliament has increased powers for prosecutions and pre-trial detentions against people regarded as extremists. They interpret extremism as including many activities that British nationals would consider legitimate, including moderate protest or freedom of expression.",
-      "text_sha256": "f4daae0f5a785da25bea67850ef15c67a5fd1b417bbd133638f6ba8ccc3e939b",
+      "text": "This section has safety advice for regions of Moldova. It only covers regions where the Foreign, Commonwealth & Development Office ( FCDO ) has specific advice.\nYou should also read FCDO ’s overall travel advice and safety and security advice .\nTransnistria\nFCDO advises against all travel to Transnistria.\nTransnistria is outside the control of the Moldovan government. There is widespread military activity in Ukraine, including close to some Moldovan borders.\nAll border crossings between Ukraine and Transnistria are temporarily closed.\nThe self-declared Transnistrian parliament has increased powers for prosecutions and pre-trial detentions against people regarded as extremists. They interpret extremism as including many activities that British nationals would consider legitimate, including moderate protest or freedom of expression.",
+      "text_sha256": "fcbc7debd5abd0d397716c76777d574e430cd36b5869eced0855194c5eacaa6a",
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
       },
-      "collected_at": "2026-11-04T14:43:46.186595+00:00"
+      "collected_at": "2026-11-04T23:47:07.839264+00:00"
     }
   },
   "errors": [],

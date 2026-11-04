@@ -4,7 +4,7 @@
   "country": "Armenia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/armenia",
-  "collected_at": "2026-11-04T14:43:09.627351+00:00",
+  "collected_at": "2026-11-04T23:46:00.971678+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-14T00:00:00+00:00",
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
       },
-      "collected_at": "2026-11-04T14:43:08.549057+00:00"
+      "collected_at": "2026-11-04T23:45:58.090465+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -268,7 +268,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/armenia/regional-risks"
       },
-      "collected_at": "2026-11-04T14:43:08.746463+00:00"
+      "collected_at": "2026-11-04T23:45:59.312130+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -330,7 +330,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/armenia/safety-and-security"
       },
-      "collected_at": "2026-11-04T14:43:09.627333+00:00"
+      "collected_at": "2026-11-04T23:46:00.971658+00:00"
     }
   },
   "errors": [],
