@@ -1,8 +1,26 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-03T15:29:20.106974+00:00",
+  "collected_at": "2026-11-04T15:46:56.184691+00:00",
   "items": [
+    {
+      "title": "Guerra, economia, IA e casos de corrupção derrotam Trump nos EUA",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/guerra-economia-ia-e-casos-de-corrupcao-derrotam-trump-nos-eua",
+      "published_at": "2026-11-04T14:31:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Democratas conquistam Congresso em esmagadora rejeição a Trump",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/democratas-conquistam-congresso-em-esmagadora-rejeicao-trump",
+      "published_at": "2026-11-04T11:08:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Manifestantes ocupam praças em Portugal por direito à moradia",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-ocupam-pracas-em-portugal-por-direito-moradia",
+      "published_at": "2026-11-03T17:02:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Terremoto de magnitude 5,6 atinge a Colômbia",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-56-atinge-colombia",
@@ -31,24 +49,6 @@
       "title": "Protestos da Geração Z chegam à Alemanha; milhares se manifestam",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/protestos-da-geracao-z-chegam-alemanha-milhares-se-manifestam",
       "published_at": "2026-10-31T19:43:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Oposição em Israel depende dos árabes para tirar Netanyahu do poder",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/oposicao-em-israel-depende-dos-arabes-para-tirar-netanyahu-do-poder",
-      "published_at": "2026-10-30T15:17:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Risco de invasão de Cuba pelos EUA é real, avalia embaixador",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/risco-de-invasao-de-cuba-pelos-eua-e-real-avalia-embaixador",
-      "published_at": "2026-10-30T10:31:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Sob pressão de Trump, Cuba comemora aprovação na ONU contra bloqueio",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-10/sob-pressao-de-trump-cuba-comemora-aprovacao-na-onu-contra-bloqueio",
-      "published_at": "2026-10-29T17:02:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
