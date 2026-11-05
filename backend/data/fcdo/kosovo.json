@@ -4,7 +4,7 @@
   "country": "Kosovo",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/kosovo",
-  "collected_at": "2026-11-05T14:48:46.531243+00:00",
+  "collected_at": "2026-11-05T23:43:00.007071+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-13T00:00:00+00:00",
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-11-05T14:48:45.741418+00:00"
+      "collected_at": "2026-11-05T23:42:59.610667+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -274,7 +274,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-11-05T14:48:45.924507+00:00"
+      "collected_at": "2026-11-05T23:42:59.853424+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -317,7 +317,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security"
       },
-      "collected_at": "2026-11-05T14:48:46.531227+00:00"
+      "collected_at": "2026-11-05T23:43:00.007050+00:00"
     }
   },
   "errors": [],
