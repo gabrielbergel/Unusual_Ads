@@ -4,12 +4,12 @@
   "country": "Cyprus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-  "collected_at": "2026-11-05T23:42:28.171551+00:00",
+  "collected_at": "2026-11-06T14:25:38.106240+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-18T15:08:35+00:00",
     "updated_at": "2026-08-14T10:34:05+01:00",
-    "still_current_at": "2026-11-05"
+    "still_current_at": "2026-11-06"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
         "updated_at": "2026-08-14T10:34:05+01:00",
-        "still_current_at": "2026-11-05"
+        "still_current_at": "2026-11-06"
       },
       "latest_update": "New information about fertility treatment (‘Safety and security’ page).",
       "warnings": [],
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-11-05T23:42:27.340196+00:00"
+      "collected_at": "2026-11-06T14:25:36.138384+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -302,7 +302,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-11-05T23:42:28.011967+00:00"
+      "collected_at": "2026-11-06T14:25:37.126101+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -352,7 +352,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
       },
-      "collected_at": "2026-11-05T23:42:28.171533+00:00"
+      "collected_at": "2026-11-06T14:25:38.106221+00:00"
     }
   },
   "errors": [],
