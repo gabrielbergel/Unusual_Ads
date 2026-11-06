@@ -71,6 +71,7 @@ export default function CountryChat({ country }) {
   const [now, setNow] = useState(Date.now)
   const input = useRef(null)
   const launcher = useRef(null)
+  const restoreLauncherFocus = useRef(false)
   const messages = useRef(null)
   const inFlight = useRef(false)
   const controller = useRef(null)
@@ -79,7 +80,14 @@ export default function CountryChat({ country }) {
   const remaining = Math.max(0, Math.ceil((retryAt - now) / 1000))
 
   useEffect(() => () => controller.current?.abort(), [])
-  useEffect(() => { if (open) input.current?.focus() }, [open])
+  useEffect(() => {
+    if (open) {
+      input.current?.focus()
+    } else if (restoreLauncherFocus.current) {
+      launcher.current?.focus()
+      restoreLauncherFocus.current = false
+    }
+  }, [open])
   useEffect(() => {
     if (messages.current) messages.current.scrollTop = messages.current.scrollHeight
   }, [turns, pending, open])
@@ -89,7 +97,10 @@ export default function CountryChat({ country }) {
     return () => window.clearInterval(timer)
   }, [retryAt])
 
-  function close() { setOpen(false); launcher.current?.focus() }
+  function close() {
+    restoreLauncherFocus.current = true
+    setOpen(false)
+  }
   async function send(event) {
     event.preventDefault()
     const text = question.trim()
@@ -147,6 +158,8 @@ export default function CountryChat({ country }) {
       </form>
       <p className="chat-privacy" id="chat-privacy">A mensagem, até 3 trocas recentes e os documentos locais do país são enviados à IA. Não inclua dados pessoais. Confira evidências e datas. A conversa é apagada ao sair do país ou recarregar.</p>
     </section>}
-    <button className="chat-launcher" ref={launcher} type="button" aria-expanded={open} aria-controls="country-chat-panel" onClick={() => open ? close() : setOpen(true)}><span aria-hidden="true">{open ? '×' : '↗'}</span>{open ? 'Fechar conversa' : 'Pergunte sobre o país'}</button>
+    {!open && <button className="chat-launcher" ref={launcher} type="button" aria-expanded={open} onClick={() => setOpen(true)}>
+      <span aria-hidden="true">↗</span>Pergunte sobre o país
+    </button>}
   </aside>
 }
