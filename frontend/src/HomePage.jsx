@@ -7,8 +7,9 @@ export default function HomePage({ focusNews = false }) {
   const [query, setQuery] = useState('')
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
-  const matches = query.trim() ? destinations.filter(item =>
-    [...(item.search_names || [item.country]), countryLabel(item)].some(name => normalize(name).includes(normalize(query)))) : []
+  const prefix = normalize(query)
+  const matches = prefix ? destinations.filter(item =>
+    normalize(countryLabel(item)).startsWith(prefix)) : []
   useEffect(() => {
     const controller = new AbortController()
     fetch(`${API_BASE_URL}/api/destinations`, { signal: controller.signal })
@@ -25,8 +26,7 @@ export default function HomePage({ focusNews = false }) {
   }, [focusNews])
   function search(event) {
     event.preventDefault()
-    const exact = matches.find(item => [...(item.search_names || [item.country]), countryLabel(item)]
-      .some(name => normalize(name) === normalize(query)))
+    const exact = matches.find(item => normalize(countryLabel(item)) === prefix)
     if (exact || matches.length === 1) window.location.assign(countryHref(exact || matches[0]))
     else setError(matches.length ? 'Escolha um país nas sugestões abaixo.' : 'País não encontrado entre os destinos disponíveis.')
   }
