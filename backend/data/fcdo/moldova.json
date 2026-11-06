@@ -4,7 +4,7 @@
   "country": "Moldova",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/moldova",
-  "collected_at": "2026-11-06T14:26:13.456160+00:00",
+  "collected_at": "2026-11-06T23:16:40.510945+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-04T00:00:00+00:00",
@@ -94,7 +94,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-06T14:26:11.636524+00:00"
+      "collected_at": "2026-11-06T23:16:39.343432+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -275,7 +275,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-06T14:26:12.630608+00:00"
+      "collected_at": "2026-11-06T23:16:39.687310+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -316,7 +316,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
       },
-      "collected_at": "2026-11-06T14:26:13.456143+00:00"
+      "collected_at": "2026-11-06T23:16:40.510924+00:00"
     }
   },
   "errors": [],
