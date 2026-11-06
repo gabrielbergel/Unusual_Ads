@@ -5,15 +5,15 @@
   align-items: center;
   padding: 15px 22px;
   min-height: 52px;
-  border: 1px solid #913c29;
+  border: 1px solid var(--forest);
   border-radius: 8px;
-  background: #a6422d;
-  color: #fff;
+  background: var(--forest);
+  color: var(--paper);
   box-shadow: 0 6px 24px #243b3240;
   font-size: 15px;
   font-weight: 700;
 }
-.chat-launcher:hover { background: #913c29; }
+.chat-launcher:hover { background: #193c31; }
 .chat-launcher > span { font-size: 23px; line-height: 1; }
 .chat-panel {
   display: flex;
