@@ -20,11 +20,18 @@ function validContent(content) {
       && typeof warning.text_pt === 'string' && typeof warning.original_text === 'string' && typeof warning.source_url === 'string')
 }
 
-async function fetchSummary(country) {
+async function fetchSummary(country, mayRetry = true) {
   try {
     const response = await fetch(`${API_BASE_URL}/api/v1/destination/${encodeURIComponent(country)}/summary`, { method: 'POST' })
     const data = await response.json()
     if (response.ok && data?.status === 'ok' && validContent(data.content)) return data
+    // O provedor concluiu a geração, mas o backend rejeitou o resultado.
+    // Compartilha uma única recuperação com quem já aguarda esta promessa.
+    if (mayRetry && response.ok && data?.status === 'invalid_response'
+      && !['API_MODEL_INVALID', 'GENERATION_INCOMPLETE'].includes(data.error_code)
+      && !data.retry_after_seconds) {
+      return fetchSummary(country, false)
+    }
     return {
       status: 'error',
       message: typeof data?.message === 'string' ? data.message : typeof data?.detail === 'string' ? data.detail : 'Não foi possível preparar o resumo. Os documentos originais continuam disponíveis abaixo.',

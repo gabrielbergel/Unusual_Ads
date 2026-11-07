@@ -319,8 +319,15 @@ def summarize_report(report, cache_dir=None, generator=None):
     mode = os.getenv("GOOGLE_API_MODE", "").strip() or "interactions"
     if mode not in ("interactions", "generate-content"):
         return failure("not_configured", "API_MODE_INVALID", "Use GOOGLE_API_MODE=interactions ou generate-content no .env e reinicie o backend.")
+    # O FCDO atualiza a data de vigência mesmo sem mudar o documento.
+    # Preserva as datas de revisão e publicação, inclusive nos snapshots antigos.
+    dates = report.get("source_dates")
+    if isinstance(dates, dict):
+        dates = {key: {field: stamp for field, stamp in value.items() if field != "still_current_at"}
+                 if isinstance(value, dict) else value
+                 for key, value in dates.items() if key != "still_current_at"}
     material = {"version": PROMPT_VERSION, "model": model, "api_mode": mode, "country": report.get("country"),
-                "source_dates": report.get("source_dates"), "warnings": warnings, "sources": sources}
+                "source_dates": dates, "warnings": warnings, "sources": sources}
     encoded = json.dumps(material, ensure_ascii=False, sort_keys=True)
     fingerprint = hashlib.sha256(encoded.encode()).hexdigest()
     cache = Path(cache_dir) if cache_dir is not None else DATA_DIR / "ai_cache"

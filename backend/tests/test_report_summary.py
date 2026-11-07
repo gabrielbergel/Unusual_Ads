@@ -269,6 +269,17 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(summarize_report(report(), self.cache, provider)["status"], "ok")
         self.assertEqual(provider.call_count, 2)
 
+    def test_new_fcdo_current_date_reuses_cache_until_the_document_changes(self):
+        provider = Mock(return_value=generated())
+        data = report()
+        data["source_dates"] = {"uk": {"updated_at": "2026-08-10", "still_current_at": "2026-11-06"}}
+        self.assertFalse(summarize_report(data, self.cache, provider)["cached"])
+        data["source_dates"]["uk"]["still_current_at"] = "2026-11-07"
+        self.assertTrue(summarize_report(data, self.cache, provider)["cached"])
+        data["pages"]["warnings-and-insurance"]["sections"][0]["text"] += " Check the current route restrictions."
+        self.assertFalse(summarize_report(data, self.cache, provider)["cached"])
+        self.assertEqual(provider.call_count, 2)
+
     def test_quota_error_is_explicit_and_not_cached(self):
         response = requests.Response(); response.status_code = 429
         provider = Mock(side_effect=requests.HTTPError(response=response))
