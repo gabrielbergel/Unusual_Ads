@@ -4,7 +4,7 @@
   "country": "Estonia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/estonia",
-  "collected_at": "2026-11-07T13:16:07.866859+00:00",
+  "collected_at": "2026-11-07T21:59:32.366114+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-07T00:00:00+00:00",
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-11-07T13:16:07.290335+00:00"
+      "collected_at": "2026-11-07T21:59:31.490466+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -175,7 +175,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-11-07T13:16:07.866846+00:00"
+      "collected_at": "2026-11-07T21:59:32.366097+00:00"
     }
   },
   "errors": [],
