@@ -216,6 +216,16 @@ class SummaryTests(unittest.TestCase):
         result = summarize_report(report(), self.cache, Mock(side_effect=requests.HTTPError(response=response)))
         self.assertEqual(result["error_code"], "PROVIDER_UNAVAILABLE")
         self.assertEqual(result["http_status"], 503)
+        self.assertTrue(result["automatic_retry"])
+
+    def test_provider_unavailable_preserves_long_retry_after_for_manual_retry(self):
+        response = requests.Response()
+        response.status_code = 503
+        response.headers["Retry-After"] = "60"
+        provider = Mock(side_effect=requests.HTTPError(response=response))
+        result = summarize_report(report(), self.cache, provider)
+        self.assertEqual(result["retry_after_seconds"], 60)
+        self.assertFalse(result["automatic_retry"])
 
     def test_partial_collection_is_not_sent(self):
         data = report(); data["collection_status"] = "partial"

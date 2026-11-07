@@ -25,11 +25,16 @@ async function fetchSummary(country, mayRetry = true) {
     const response = await fetch(`${API_BASE_URL}/api/v1/destination/${encodeURIComponent(country)}/summary`, { method: 'POST' })
     const data = await response.json()
     if (response.ok && data?.status === 'ok' && validContent(data.content)) return data
-    // O provedor concluiu a geração, mas o backend rejeitou o resultado.
-    // Compartilha uma única recuperação com quem já aguarda esta promessa.
-    if (mayRetry && response.ok && data?.status === 'invalid_response'
+    const rejected = data?.status === 'invalid_response'
       && !['API_MODEL_INVALID', 'GENERATION_INCOMPLETE'].includes(data.error_code)
-      && !data.retry_after_seconds) {
+      && !data.retry_after_seconds
+    const delay = Number(data?.retry_after_seconds)
+    const temporarilyUnavailable = data?.status === 'provider_error'
+      && data.error_code === 'PROVIDER_UNAVAILABLE' && data.automatic_retry === true
+      && delay >= 15 && delay <= 30
+    // Compartilha uma única recuperação com quem já aguarda esta promessa.
+    if (mayRetry && response.ok && (rejected || temporarilyUnavailable)) {
+      if (temporarilyUnavailable) await new Promise(resolve => setTimeout(resolve, delay * 1000))
       return fetchSummary(country, false)
     }
     return {

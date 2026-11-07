@@ -41,3 +41,18 @@ test('mantém a espera informada pelo backend quando a cota acaba', async t => {
   assert.ok(reply.retryAt > Date.now())
   assert.equal(fetch.mock.callCount(), 1)
 })
+
+test('aguarda o prazo indicado antes de repetir uma falha temporária do provedor', async t => {
+  t.mock.timers.enable({ apis: ['setTimeout'] })
+  const fetch = mockResponses(t, {
+    status: 'provider_error', error_code: 'PROVIDER_UNAVAILABLE',
+    automatic_retry: true, retry_after_seconds: 15,
+  }, valid)
+  const pending = requestSummary('temporary', 'italy')
+  await new Promise(resolve => setImmediate(resolve))
+  t.mock.timers.tick(14999)
+  assert.equal(fetch.mock.callCount(), 1)
+  t.mock.timers.tick(1)
+  assert.equal((await pending).result.status, 'ok')
+  assert.equal(fetch.mock.callCount(), 2)
+})

@@ -442,7 +442,21 @@ Quando não houver avisos oficiais, translated_warnings deve ser [].
                 404: "Modelo indisponível para este projeto. Confira GOOGLE_MODEL no .env."
             }
             if code in (500, 502, 503, 504):
-                return failure("provider_error", "PROVIDER_UNAVAILABLE", "O serviço de IA está temporariamente indisponível. Aguarde antes de tentar novamente.", code, 15)
+                delay = 15
+                retry_after = exc.response.headers.get("Retry-After")
+                automatic_retry = retry_after is None
+                if retry_after is not None:
+                    try:
+                        seconds = int(retry_after)
+                    except (TypeError, ValueError):
+                        seconds = -1
+                    if seconds >= 0:
+                        delay = max(delay, seconds)
+                        automatic_retry = delay <= 30
+                result = failure("provider_error", "PROVIDER_UNAVAILABLE",
+                                 "O serviço de IA está temporariamente indisponível. Aguarde antes de tentar novamente.",
+                                 code, delay)
+                return {**result, "automatic_retry": automatic_retry}
             return failure("provider_error", f"HTTP_{code}" if code else "HTTP_ERROR", messages.get(code, "O provedor não concluiu a geração do resumo."), code, 60 if code == 429 else 0)
         except requests.Timeout:
             return failure("provider_error", "TIMEOUT", "O provedor não respondeu dentro do prazo. Aguarde um pouco e tente novamente; os documentos originais continuam disponíveis.", retry_seconds=10)
