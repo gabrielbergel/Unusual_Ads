@@ -4,12 +4,12 @@
   "country": "Georgia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-  "collected_at": "2026-11-08T22:15:43.156712+00:00",
+  "collected_at": "2026-11-09T16:36:59.937539+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-22T00:00:00+00:00",
     "updated_at": "2026-09-15T13:48:38+01:00",
-    "still_current_at": "2026-11-08"
+    "still_current_at": "2026-11-09"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-01-22T00:00:00+00:00",
         "updated_at": "2026-09-15T13:48:38+01:00",
-        "still_current_at": "2026-11-08"
+        "still_current_at": "2026-11-09"
       },
       "latest_update": "Updated information about the political situation and driving conditions ('Safety and security' page).",
       "warnings": [
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-11-08T22:15:41.603619+00:00"
+      "collected_at": "2026-11-09T16:36:59.497564+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -303,7 +303,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-11-08T22:15:42.507921+00:00"
+      "collected_at": "2026-11-09T16:36:59.727488+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -372,7 +372,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
       },
-      "collected_at": "2026-11-08T22:15:43.156696+00:00"
+      "collected_at": "2026-11-09T16:36:59.937524+00:00"
     }
   },
   "errors": [],
