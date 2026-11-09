@@ -64,6 +64,7 @@ function Answer({ reply }) {
 
 export default function CountryChat({ country }) {
   const [open, setOpen] = useState(false)
+  const [showChatHint, setShowChatHint] = useState(true)
   const [question, setQuestion] = useState('')
   const [turns, setTurns] = useState([])
   const [pending, setPending] = useState(false)
@@ -158,8 +159,27 @@ export default function CountryChat({ country }) {
       </form>
       <p className="chat-privacy" id="chat-privacy">A mensagem, até 3 trocas recentes e os documentos locais do país são enviados à IA. Não inclua dados pessoais. Confira evidências e datas. A conversa é apagada ao sair do país ou recarregar.</p>
     </section>}
-    {!open && <button className="chat-launcher" ref={launcher} type="button" aria-expanded={open} onClick={() => setOpen(true)}>
-      <span aria-hidden="true">↗</span>Pergunte sobre o país
-    </button>}
+    {!open && showChatHint && (
+      <div className="chat-hint">
+        <div id="country-chat-hint">
+          <strong>Precisa de ajuda?</strong>
+          <p>Use o chat abaixo para tirar dúvidas sobre o país.</p>
+        </div>
+        <button type="button" aria-label="Fechar aviso do chat" onClick={() => {
+          setShowChatHint(false)
+          launcher.current?.focus()
+        }}>×</button>
+      </div>
+    )}
+    {!open && (
+      <button className="chat-launcher" ref={launcher} type="button" aria-expanded={open}
+        aria-describedby={showChatHint ? 'country-chat-hint' : undefined}
+        onClick={() => {
+          setShowChatHint(false)
+          setOpen(true)
+        }}>
+        <span aria-hidden="true">↗</span>Pergunte sobre o país
+      </button>
+    )}
   </aside>
 }
