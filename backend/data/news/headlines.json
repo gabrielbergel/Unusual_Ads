@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-08T14:33:14.214123+00:00",
+  "collected_at": "2026-11-09T17:50:54.167315+00:00",
   "items": [
+    {
+      "title": "ONU diz que 2026 será um dos anos mais quentes já registrados",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-diz-que-2026-sera-um-dos-anos-mais-quentes-ja-registrados",
+      "published_at": "2026-11-09T13:49:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula vai às Filipinas buscando estreitar vínculo com bloco asiático",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-vai-filipinas-buscando-estreitar-vinculo-com-bloco-asiatico",
@@ -43,12 +49,6 @@
       "title": "Sete brasileiros são eleitos para assembleias estaduais nos EUA",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/sete-brasileiros-sao-eleitos-para-assembleias-estaduais-nos-eua",
       "published_at": "2026-11-04T22:30:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Eleições nos EUA têm vitórias históricas de minorias sub-representadas",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleicoes-nos-eua-tem-vitorias-historicas-de-minorias-sub-representadas",
-      "published_at": "2026-11-04T20:23:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
