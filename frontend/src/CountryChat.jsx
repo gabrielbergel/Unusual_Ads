@@ -98,6 +98,19 @@ export default function CountryChat({ country }) {
     return () => window.clearInterval(timer)
   }, [retryAt])
 
+  const exampleQuestion = 'Que cuidados devo tomar ao usar transporte público?'
+
+  function openChat(suggestion = '') {
+    if (suggestion) setQuestion(suggestion)
+    setShowChatHint(false)
+    setOpen(true)
+  }
+
+  function dismissChatHint() {
+    setShowChatHint(false)
+    launcher.current?.focus()
+  }
+
   function close() {
     restoreLauncherFocus.current = true
     setOpen(false)
@@ -160,24 +173,34 @@ export default function CountryChat({ country }) {
       <p className="chat-privacy" id="chat-privacy">A mensagem, até 3 trocas recentes e os documentos locais do país são enviados à IA. Não inclua dados pessoais. Confira evidências e datas. A conversa é apagada ao sair do país ou recarregar.</p>
     </section>}
     {!open && showChatHint && (
-      <div className="chat-hint">
-        <div id="country-chat-hint">
-          <strong>Precisa de ajuda?</strong>
-          <p>Use o chat abaixo para tirar dúvidas sobre o país.</p>
+      <section className="chat-hint" aria-labelledby="country-chat-hint-title"
+        onKeyDown={event => { if (event.key === 'Escape') dismissChatHint() }}>
+        <button className="chat-hint-close" type="button" aria-label="Fechar aviso do chat"
+          onClick={dismissChatHint}>×</button>
+        <div className="chat-hint-kicker">
+          <span className="chat-hint-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
+              <path d="M7 9h10M7 13h6" />
+            </svg>
+          </span>
+          Assistente de viagem
         </div>
-        <button type="button" aria-label="Fechar aviso do chat" onClick={() => {
-          setShowChatHint(false)
-          launcher.current?.focus()
-        }}>×</button>
-      </div>
+        <h3 id="country-chat-hint-title">Tire dúvidas antes de viajar</h3>
+        <p id="country-chat-hint-description">Pergunte sobre segurança e cuidados no destino. As respostas trazem trechos de fontes oficiais.</p>
+        <div className="chat-hint-example">
+          <span>EXPERIMENTE PERGUNTAR</span>
+          <p>{exampleQuestion}</p>
+        </div>
+        <button className="chat-hint-action" type="button" onClick={() => openChat(exampleQuestion)}>
+          Experimentar esta pergunta <span aria-hidden="true">↗</span>
+        </button>
+      </section>
     )}
     {!open && (
       <button className="chat-launcher" ref={launcher} type="button" aria-expanded={open}
-        aria-describedby={showChatHint ? 'country-chat-hint' : undefined}
-        onClick={() => {
-          setShowChatHint(false)
-          setOpen(true)
-        }}>
+        aria-describedby={showChatHint ? 'country-chat-hint-description' : undefined}
+        onClick={() => openChat()}>
         <span aria-hidden="true">↗</span>Pergunte sobre o país
       </button>
     )}
