@@ -4,7 +4,7 @@
   "country": "Ireland",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/ireland",
-  "collected_at": "2026-11-10T01:39:17.617130+00:00",
+  "collected_at": "2026-11-10T15:02:08.627893+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-13T00:00:00+00:00",
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ireland/safety-and-security"
       },
-      "collected_at": "2026-11-10T01:39:16.775250+00:00"
+      "collected_at": "2026-11-10T15:02:07.751772+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -138,7 +138,7 @@
       "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Ireland\nTerrorist attacks in Ireland cannot be ruled out.\nDemonstrations\nDemonstrations, political gatherings, or marches can take place with little or no warning, particularly in cities.\nWhilst most demonstrations are peaceful, they can cause disruption, including to transport routes. If you’re near areas where they are taking place, you should remain aware of what is happening around you and follow the advice of the police and local authorities.\nCrime\nTake precautions to reduce the risk of bag-snatching or pickpocketing. Avoid carrying valuables and large amounts of money. Lock your vehicle and park where possible in a secure car park. Most incidents occur in the larger cities.\nLaws and cultural differences\nIllegal drugs\nPossession of even small quantities of drugs, including cannabis, carry severe penalties.\nYou should expect a long jail sentence and heavy fines for possessing, using or smuggling illegal drugs, including when transiting through the airport. Do not offer to carry any items for anyone else when entering or leaving Ireland.\nAirports in Ireland have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nTransport risks\nRoad travel\nIf you are planning to drive in Ireland, see information on driving abroad and check the rules of the road in the RAC’s Ireland guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nIf you are visiting Ireland, you may be able to use your Blue Badge in some circumstances. Check local parking rules.",
       "text_sha256": "d7c42f21b613a9d96ce5bd20a7764dbf28082f9123384dbe6d80fdbe2547e873",
       "linked_pages": {},
-      "collected_at": "2026-11-10T01:39:17.617109+00:00"
+      "collected_at": "2026-11-10T15:02:08.627875+00:00"
     }
   },
   "errors": [],
