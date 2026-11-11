@@ -1,8 +1,26 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-10T15:49:03.768102+00:00",
+  "collected_at": "2026-11-11T15:38:33.179673+00:00",
   "items": [
+    {
+      "title": "Trabalhadores espanhóis fazem primeira greve geral em 14 anos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trabalhadores-espanhois-fazem-primeira-greve-geral-em-14-anos",
+      "published_at": "2026-11-11T14:03:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "BC do Paraguai já ressarciu 93% dos clientes do banco Ueno",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/bc-do-paraguai-ja-ressarciu-93-dos-clientes-do-banco-ueno",
+      "published_at": "2026-11-10T20:26:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Brasil e Espanha firmam acordo para estimular taxação de super-ricos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-e-espanha-firmam-acordo-para-estimular-taxacao-de-super-ricos",
+      "published_at": "2026-11-10T20:19:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Brasil apresenta marco de financiamento para área de saúde na COP31",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-apresenta-marco-de-financiamento-para-area-de-saude-na-cop31",
@@ -31,24 +49,6 @@
       "title": "Derrota de Trump coloca em xeque relação histórica dos EUA com Israel",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/derrota-de-trump-coloca-em-xeque-relacao-historica-dos-eua-com-israel",
       "published_at": "2026-11-05T19:55:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Brasil no Mundo analisa eleições nos EUA e geopolítica internacional",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-no-mundo-analisa-eleicoes-nos-eua-e-geopolitica-internacional",
-      "published_at": "2026-11-05T18:00:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Presidente do Paraguai renuncia em meio à crise bancária; vice assume",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/presidente-do-paraguai-renuncia-em-meio-crise-bancaria-vice-assume",
-      "published_at": "2026-11-05T17:26:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Entenda as eleições de meio de mandato do presidente nos EUA",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/entenda-eleicoes-de-meio-de-mandato-do-presidente-nos-eua",
-      "published_at": "2026-11-05T10:28:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
