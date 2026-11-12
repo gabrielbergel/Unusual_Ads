@@ -4,7 +4,7 @@
   "country": "Belarus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/belarus",
-  "collected_at": "2026-11-12T15:26:49.570982+00:00",
+  "collected_at": "2026-11-12T23:43:07.790901+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-14T00:00:00+00:00",
@@ -93,7 +93,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
       },
-      "collected_at": "2026-11-12T15:26:48.870946+00:00"
+      "collected_at": "2026-11-12T23:43:06.883296+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -330,7 +330,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security#road-travel"
       },
-      "collected_at": "2026-11-12T15:26:49.570965+00:00"
+      "collected_at": "2026-11-12T23:43:07.790892+00:00"
     }
   },
   "errors": [],
