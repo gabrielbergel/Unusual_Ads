@@ -4,7 +4,7 @@
   "country": "Cyprus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-  "collected_at": "2026-11-13T14:42:58.411945+00:00",
+  "collected_at": "2026-11-13T23:40:57.275607+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-18T15:08:35+00:00",
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-11-13T14:42:56.808372+00:00"
+      "collected_at": "2026-11-13T23:40:56.374705+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -302,7 +302,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-11-13T14:42:57.638072+00:00"
+      "collected_at": "2026-11-13T23:40:57.038702+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -352,7 +352,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
       },
-      "collected_at": "2026-11-13T14:42:58.411925+00:00"
+      "collected_at": "2026-11-13T23:40:57.275592+00:00"
     }
   },
   "errors": [],
