@@ -1,8 +1,26 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-14T14:32:34.076961+00:00",
+  "collected_at": "2026-11-15T14:59:05.893292+00:00",
   "items": [
+    {
+      "title": "Lula quer ampliar relações comerciais com países da Asean",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-quer-ampliar-relacoes-comerciais-com-paises-da-asean",
+      "published_at": "2026-11-15T14:48:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Eleitores de Cabo Verde vão às urnas domingo escolher o presidente",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleitores-de-cabo-verde-vao-urnas-domingo-escolher-o-presidente",
+      "published_at": "2026-11-15T13:33:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Brasil e Filipinas assinam acordos sobre agro e livre concorrência",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-e-filipinas-assinam-acordos-sobre-agro-e-livre-concorrencia",
+      "published_at": "2026-11-14T21:53:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Outlook, Teams e Copilot, da Microsoft, ainda estão fora do ar",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/outlook-teams-e-copilot-da-microsoft-ainda-estao-fora-do-ar",
@@ -31,24 +49,6 @@
       "title": "Brasil apresenta marco de financiamento para área de saúde na COP31",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-apresenta-marco-de-financiamento-para-area-de-saude-na-cop31",
       "published_at": "2026-11-10T15:25:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "ONU diz que 2026 será um dos anos mais quentes já registrados",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-diz-que-2026-sera-um-dos-anos-mais-quentes-ja-registrados",
-      "published_at": "2026-11-09T13:49:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula vai às Filipinas buscando estreitar vínculo com bloco asiático",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-vai-filipinas-buscando-estreitar-vinculo-com-bloco-asiatico",
-      "published_at": "2026-11-07T00:16:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Eleitores dos EUA derrotam big techs e ações de IA despencam",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/eleitores-dos-eua-derrotam-big-techs-e-acoes-de-ia-despencam",
-      "published_at": "2026-11-06T16:12:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
