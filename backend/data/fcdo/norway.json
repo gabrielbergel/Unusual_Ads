@@ -4,12 +4,12 @@
   "country": "Norway",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/norway",
-  "collected_at": "2026-11-15T22:58:26.656610+00:00",
+  "collected_at": "2026-11-16T16:02:49.841156+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
     "updated_at": "2026-08-25T09:47:40+01:00",
-    "still_current_at": "2026-11-15"
+    "still_current_at": "2026-11-16"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-20T00:00:00+00:00",
         "updated_at": "2026-08-25T09:47:40+01:00",
-        "still_current_at": "2026-11-15"
+        "still_current_at": "2026-11-16"
       },
       "latest_update": "Removal of information about an ongoing air traffic controllers' strike ('Warnings and insurance' page).",
       "warnings": [],
@@ -63,7 +63,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-11-15T22:58:24.663226+00:00"
+      "collected_at": "2026-11-16T16:02:49.526109+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -190,7 +190,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-11-15T22:58:25.661003+00:00"
+      "collected_at": "2026-11-16T16:02:49.685647+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -226,7 +226,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security"
       },
-      "collected_at": "2026-11-15T22:58:26.656593+00:00"
+      "collected_at": "2026-11-16T16:02:49.841137+00:00"
     }
   },
   "errors": [],
