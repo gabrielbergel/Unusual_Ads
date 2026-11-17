@@ -4,12 +4,12 @@
   "country": "Kosovo",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/kosovo",
-  "collected_at": "2026-11-16T16:02:58.675974+00:00",
+  "collected_at": "2026-11-17T01:54:40.377949+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-13T00:00:00+00:00",
     "updated_at": "2026-09-23T12:48:46+01:00",
-    "still_current_at": "2026-11-16"
+    "still_current_at": "2026-11-17"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-13T00:00:00+00:00",
         "updated_at": "2026-09-23T12:48:46+01:00",
-        "still_current_at": "2026-11-16"
+        "still_current_at": "2026-11-17"
       },
       "latest_update": "Updated information about large gatherings in Pristina and other urban areas of Kosovo (‘Warnings and insurance’ page).",
       "warnings": [],
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-11-16T16:02:58.369392+00:00"
+      "collected_at": "2026-11-17T01:54:40.058735+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -274,7 +274,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-11-16T16:02:58.530536+00:00"
+      "collected_at": "2026-11-17T01:54:40.221549+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -317,7 +317,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security"
       },
-      "collected_at": "2026-11-16T16:02:58.675957+00:00"
+      "collected_at": "2026-11-17T01:54:40.377931+00:00"
     }
   },
   "errors": [],
