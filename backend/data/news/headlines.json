@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-17T17:06:06.103114+00:00",
+  "collected_at": "2026-11-18T16:44:42.116250+00:00",
   "items": [
+    {
+      "title": "Bukele, de El Salvador, projeta poder no Caribe com operação no Haiti",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/bukele-de-el-salvador-projeta-poder-no-caribe-com-operacao-no-haiti",
+      "published_at": "2026-11-17T18:49:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula quer ampliar relações comerciais com países da Asean",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-quer-ampliar-relacoes-comerciais-com-paises-da-asean",
@@ -43,12 +49,6 @@
       "title": "Brasil e Espanha firmam acordo para estimular taxação de super-ricos",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-e-espanha-firmam-acordo-para-estimular-taxacao-de-super-ricos",
       "published_at": "2026-11-10T20:19:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Brasil apresenta marco de financiamento para área de saúde na COP31",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-apresenta-marco-de-financiamento-para-area-de-saude-na-cop31",
-      "published_at": "2026-11-10T15:25:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
