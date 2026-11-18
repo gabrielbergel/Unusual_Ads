@@ -4,7 +4,7 @@
   "country": "Ukraine",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/ukraine",
-  "collected_at": "2026-11-18T01:02:05.567234+00:00",
+  "collected_at": "2026-11-18T15:48:45.956671+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-22T00:00:00+00:00",
@@ -179,7 +179,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
       },
-      "collected_at": "2026-11-18T01:02:04.368111+00:00"
+      "collected_at": "2026-11-18T15:48:45.660230+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -427,7 +427,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
       },
-      "collected_at": "2026-11-18T01:02:04.639326+00:00"
+      "collected_at": "2026-11-18T15:48:45.809384+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -500,7 +500,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
       },
-      "collected_at": "2026-11-18T01:02:05.567216+00:00"
+      "collected_at": "2026-11-18T15:48:45.956656+00:00"
     }
   },
   "errors": [],
