@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-20T16:23:57.302222+00:00",
+  "collected_at": "2026-11-21T15:38:21.001769+00:00",
   "items": [
+    {
+      "title": "Terremoto de magnitude 6,8 graus atinge o Peru",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-68-graus-atinge-o-peru",
+      "published_at": "2026-11-21T14:17:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Trabalhadores e estudantes protestam por salários e serviços na Itália",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trabalhadores-e-estudantes-protestam-por-salarios-e-servicos-na-italia",
@@ -43,12 +49,6 @@
       "title": "Bukele, de El Salvador, projeta poder no Caribe com operação no Haiti",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/bukele-de-el-salvador-projeta-poder-no-caribe-com-operacao-no-haiti",
       "published_at": "2026-11-17T18:49:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula quer ampliar relações comerciais com países da Asean",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-quer-ampliar-relacoes-comerciais-com-paises-da-asean",
-      "published_at": "2026-11-15T14:48:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
