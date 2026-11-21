@@ -4,12 +4,12 @@
   "country": "Turkey",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-  "collected_at": "2026-11-20T15:37:21.728116+00:00",
+  "collected_at": "2026-11-21T00:02:54.292109+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
     "updated_at": "2026-11-18T16:36:28+00:00",
-    "still_current_at": "2026-11-20"
+    "still_current_at": "2026-11-21"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-03-20T00:00:00+00:00",
         "updated_at": "2026-11-18T16:36:28+00:00",
-        "still_current_at": "2026-11-20"
+        "still_current_at": "2026-11-21"
       },
       "latest_update": "Updated information about regional tensions (See ‘Warnings and insurance’ page).",
       "warnings": [
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2026-11-20T15:37:20.589873+00:00"
+      "collected_at": "2026-11-21T00:02:53.723829+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -408,7 +408,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2026-11-20T15:37:20.909039+00:00"
+      "collected_at": "2026-11-21T00:02:53.944453+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -463,7 +463,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
       },
-      "collected_at": "2026-11-20T15:37:21.728101+00:00"
+      "collected_at": "2026-11-21T00:02:54.292093+00:00"
     }
   },
   "errors": [],

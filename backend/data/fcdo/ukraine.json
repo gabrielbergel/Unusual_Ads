@@ -4,12 +4,12 @@
   "country": "Ukraine",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/ukraine",
-  "collected_at": "2026-11-20T15:37:23.326395+00:00",
+  "collected_at": "2026-11-21T00:02:54.995143+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-22T00:00:00+00:00",
     "updated_at": "2026-10-02T09:30:25+01:00",
-    "still_current_at": "2026-11-20"
+    "still_current_at": "2026-11-21"
   },
   "official_warnings": [
     {
@@ -32,7 +32,7 @@
       "source_dates": {
         "published_at": "2013-02-22T00:00:00+00:00",
         "updated_at": "2026-10-02T09:30:25+01:00",
-        "still_current_at": "2026-11-20"
+        "still_current_at": "2026-11-21"
       },
       "latest_update": "Updated information about the Russian invasion of Ukraine ('Warnings and insurance' page).",
       "warnings": [
@@ -179,7 +179,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
       },
-      "collected_at": "2026-11-20T15:37:22.119416+00:00"
+      "collected_at": "2026-11-21T00:02:54.560531+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -427,7 +427,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
       },
-      "collected_at": "2026-11-20T15:37:23.120603+00:00"
+      "collected_at": "2026-11-21T00:02:54.775503+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -500,7 +500,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security"
       },
-      "collected_at": "2026-11-20T15:37:23.326378+00:00"
+      "collected_at": "2026-11-21T00:02:54.995126+00:00"
     }
   },
   "errors": [],
