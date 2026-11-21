@@ -4,7 +4,7 @@
   "country": "Finland",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/finland",
-  "collected_at": "2026-11-21T00:02:38.457837+00:00",
+  "collected_at": "2026-11-21T14:47:13.561945+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2012-12-31T00:00:00+00:00",
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/finland/safety-and-security"
       },
-      "collected_at": "2026-11-21T00:02:38.226314+00:00"
+      "collected_at": "2026-11-21T14:47:12.578518+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -152,7 +152,7 @@
       "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Finland\nTerrorist attacks in Finland cannot be ruled out.\nAttacks could be indiscriminate, including in places visited by foreign nationals.\nProtecting your belongings\nPickpockets may target tourists in the tourist season in crowded areas. Take precautions and keep your personal belongings, passports and money safe.\nLaws and cultural differences\nIllegal drugs\nIllegal drugs, including cannabis, are prohibited, even in small quantities. Severe penalties apply for possessing, using, buying or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Finland have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nTransport risks\nRoad travel\nIf you are planning to drive in Finland, see information on driving abroad and check the rules of the road in the RAC’s Finland guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou need a UK driving licence to drive in Finland. Hire car companies often have stricter requirements for their customers, such as a year of driving experience, minimum age and holding an international driving permit.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Finland, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nDrink-driving laws\nDrink-driving is a serious offence in Finland, and you could get a prison sentence if found guilty. The drink-drive limit in Finland is significantly lower than the limit in England.\nArctic travel\nParts of Finland are in the Arctic Circle, including some very remote areas of land. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice .\nDrone activity\nSome Ukrainian drones aimed at Russia have crossed into Finnish territory. Follow official guidance as necessary.",
       "text_sha256": "910fd058b84066c889f727eeeead6023ba8d9aebb70a370c281114ffe50f1786",
       "linked_pages": {},
-      "collected_at": "2026-11-21T00:02:38.457819+00:00"
+      "collected_at": "2026-11-21T14:47:13.561926+00:00"
     }
   },
   "errors": [],
