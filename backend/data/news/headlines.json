@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-21T15:38:21.001769+00:00",
+  "collected_at": "2026-11-22T15:42:01.980764+00:00",
   "items": [
+    {
+      "title": "Manifestantes marcham em Lisboa contra aumento no custo de vida",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-marcham-em-lisboa-contra-aumento-no-custo-de-vida",
+      "published_at": "2026-11-21T19:30:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Países vão negociar regulamentação de “robôs assassinos” até 2028",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/paises-vao-negociar-regulamentacao-de-robos-assassinos-ate-2028",
+      "published_at": "2026-11-21T16:03:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Terremoto de magnitude 6,8 graus atinge o Peru",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-68-graus-atinge-o-peru",
@@ -37,18 +49,6 @@
       "title": "Trump, Xi e Putin encerram reunião histórica na China",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trump-xi-e-putin-encerram-reuniao-historica-na-china",
       "published_at": "2026-11-19T12:59:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Estados Unidos entram em alerta após sucessivas panes tecnológicas",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/estados-unidos-entram-em-alerta-apos-sucessivas-panes-tecnologicas",
-      "published_at": "2026-11-18T19:08:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Bukele, de El Salvador, projeta poder no Caribe com operação no Haiti",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/bukele-de-el-salvador-projeta-poder-no-caribe-com-operacao-no-haiti",
-      "published_at": "2026-11-17T18:49:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
