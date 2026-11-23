@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-22T15:42:01.980764+00:00",
+  "collected_at": "2026-11-23T19:30:09.914087+00:00",
   "items": [
+    {
+      "title": "COP não terminava sem acordo desde 2009",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/cop-nao-terminava-sem-acordo-desde-2009",
+      "published_at": "2026-11-22T18:24:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Manifestantes marcham em Lisboa contra aumento no custo de vida",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-marcham-em-lisboa-contra-aumento-no-custo-de-vida",
@@ -43,12 +49,6 @@
       "title": "Tribunal da ONU conclui que Mianmar cometeu genocídio contra rohingyas",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/tribunal-da-onu-conclui-que-mianmar-cometeu-genocidio",
       "published_at": "2026-11-19T14:20:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Trump, Xi e Putin encerram reunião histórica na China",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trump-xi-e-putin-encerram-reuniao-historica-na-china",
-      "published_at": "2026-11-19T12:59:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
