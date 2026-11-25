@@ -4,12 +4,12 @@
   "country": "San Marino",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/san-marino",
-  "collected_at": "2026-11-24T17:56:24.364923+00:00",
+  "collected_at": "2026-11-25T02:36:23.142296+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-21T00:00:00+00:00",
     "updated_at": "2025-12-10T13:33:32+00:00",
-    "still_current_at": "2026-11-24"
+    "still_current_at": "2026-11-25"
   },
   "official_warnings": [],
   "regional_page_status": "not_listed",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-21T00:00:00+00:00",
         "updated_at": "2025-12-10T13:33:32+00:00",
-        "still_current_at": "2026-11-24"
+        "still_current_at": "2026-11-25"
       },
       "latest_update": "New information about dual nationals returning to the UK (‘Entry requirements’ page).",
       "warnings": [],
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/san-marino/safety-and-security"
       },
-      "collected_at": "2026-11-24T17:56:23.683445+00:00"
+      "collected_at": "2026-11-25T02:36:22.200771+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -145,7 +145,7 @@
       "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in San Marino\nTerrorist attacks in San Marino cannot be ruled out.\nCrime\nProtecting your belongings\nStreet crime is very rare, but you should take precautions to keep your passport and money safe.\nAlcohol and drink spiking\nDrinks served in bars abroad are often stronger than those in the UK. Be careful about accepting drinks from strangers or leaving your drinks unattended.\nLaws and cultural differences\nIllegal drugs and prison sentences\nThere is a zero-tolerance policy towards the possession and use of illegal drugs. If you are convicted, you will face a prison sentence or a heavy fine.\nTransport risks\nRoad travel\nIf you are planning to drive in San Marino, see information on driving abroad and check the rules of the road in the RAC’s San Marino guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou’ll need to have both the 1968 version of the international driving permit ( IDP ) and your UK driving licence with you in the car. You cannot buy an IDP outside the UK, so get one before you travel.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience and a higher minimum age.",
       "text_sha256": "20c928339b342baa31ad9b9ea3430898af52075dc042650a1598d2751869d58f",
       "linked_pages": {},
-      "collected_at": "2026-11-24T17:56:24.364898+00:00"
+      "collected_at": "2026-11-25T02:36:23.142278+00:00"
     }
   },
   "errors": [],

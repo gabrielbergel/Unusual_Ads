@@ -4,12 +4,12 @@
   "country": "Lithuania",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/lithuania",
-  "collected_at": "2026-11-24T17:56:10.147393+00:00",
+  "collected_at": "2026-11-25T02:36:06.413073+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-04T00:00:00+00:00",
     "updated_at": "2026-08-11T10:19:26+01:00",
-    "still_current_at": "2026-11-24"
+    "still_current_at": "2026-11-25"
   },
   "official_warnings": [],
   "regional_page_status": "not_listed",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
         "updated_at": "2026-08-11T10:19:26+01:00",
-        "still_current_at": "2026-11-24"
+        "still_current_at": "2026-11-25"
       },
       "latest_update": "Updated information on European Entry-Exit System (EES) (‘Entry requirements’ page).",
       "warnings": [],
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/lithuania/safety-and-security"
       },
-      "collected_at": "2026-11-24T17:56:09.978104+00:00"
+      "collected_at": "2026-11-25T02:36:05.493276+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -173,7 +173,7 @@
       "text": "There is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Lithuania\nTerrorist attacks in Lithuania cannot be ruled out.\nCrime\nProtecting your belongings\nPetty crime is common. To reduce your risk:\n- beware of pickpockets in busy locations and on public transport\n- avoid unlit streets and parks at night\n- be cautious if you’re walking alone\n- do not leave coats and handbags unattended in bars, pubs and clubs\nDrink and food spiking\nThere have been instances of drink spiking in Vilnius and at festivals and events elsewhere in Lithuania. Do not leave drinks unattended and be wary of accepting food and drink from strangers in bars, nightclubs and restaurants.\nLaws and cultural differences\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in very small quantities. Severe penalties apply for possessing, using, buying, or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Lithuania have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nWhile there are some LGBT+ friendly venues in larger cities, small towns and rural areas can be less accepting of LGBT+ travellers.\nSame-sex relationships are legal and same-sex partners can live together, but same-sex marriages and civil partnerships are not recognised under Lithuanian law.\nRead more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Lithuania, see information on driving abroad and check the rules of the road in the RAC’s Lithuania guide . The guide lists driving regulations and other requirements that you need to be aware of.\nYou can use a UK photocard driving licence to drive in Lithuania. Make sure it has the correct name and address. Renew or update your licence if necessary.\nIf you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience and a higher minimum age.\nDrink-driving is a serious offence in Lithuania, and the legal limits are stricter than in the UK . If you are tested and have over the legal limit for alcohol in your system, you may face a heavy fine and imprisonment.\nCheck if you need a UK sticker to drive your car outside the UK .\nTaxis\nIt is safer to use a recognised taxi app or to phone for a registered taxi that uses a meter. Make sure the meter is switched on to avoid arguments about the fare.\nDrone activity\nSome Ukrainian drones aimed at Russia have crossed into Lithuanian airspace. Follow official guidance as necessary.\nCuronian Spit, Klaipeda\nThe Spit, a UNESCO World Heritage Site, is divided between Lithuania and Russia – the northern half is in Lithuania and the southern half is part of Kaliningrad, Russia. Visitors should be aware that the walk along the Curonian Spit in Lithuanian territory will eventually reach Russian territory. See Russia travel advice .",
       "text_sha256": "0a450e2ce570e233a149cbd30481ee384994b7b013301416281d9d096816a939",
       "linked_pages": {},
-      "collected_at": "2026-11-24T17:56:10.147377+00:00"
+      "collected_at": "2026-11-25T02:36:06.413054+00:00"
     }
   },
   "errors": [],
