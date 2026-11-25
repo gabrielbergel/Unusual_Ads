@@ -4,7 +4,7 @@
   "country": "Georgia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-  "collected_at": "2026-11-25T02:35:50.889993+00:00",
+  "collected_at": "2026-11-25T17:24:41.097031+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-22T00:00:00+00:00",
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-11-25T02:35:49.371797+00:00"
+      "collected_at": "2026-11-25T17:24:39.779540+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -303,7 +303,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-11-25T02:35:50.535175+00:00"
+      "collected_at": "2026-11-25T17:24:40.886336+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -372,7 +372,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
       },
-      "collected_at": "2026-11-25T02:35:50.889975+00:00"
+      "collected_at": "2026-11-25T17:24:41.097015+00:00"
     }
   },
   "errors": [],
