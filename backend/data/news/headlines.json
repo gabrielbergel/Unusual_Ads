@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-25T18:12:33.963118+00:00",
+  "collected_at": "2026-11-26T17:54:34.642504+00:00",
   "items": [
+    {
+      "title": "China: questões comerciais com EUA devem ser resolvidas com diálogo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo",
+      "published_at": "2026-11-26T11:54:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Brasil decide que embaixador não deve voltar à Argentina de Milei",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-decide-que-embaixador-nao-deve-mais-voltar-argentina-de-milei",
@@ -43,12 +49,6 @@
       "title": "Trabalhadores e estudantes protestam por salários e serviços na Itália",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trabalhadores-e-estudantes-protestam-por-salarios-e-servicos-na-italia",
       "published_at": "2026-11-20T16:06:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Xi, Trump e Putin sinalizam disposição para diálogo entre potências",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/xi-trump-e-putin-sinalizam-disposicao-para-dialogo-entre-potencias",
-      "published_at": "2026-11-19T20:33:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
