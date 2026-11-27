@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-26T17:54:34.642504+00:00",
+  "collected_at": "2026-11-27T17:40:29.782311+00:00",
   "items": [
+    {
+      "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
+      "published_at": "2026-11-27T11:00:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "China: questões comerciais com EUA devem ser resolvidas com diálogo",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo",
@@ -43,12 +49,6 @@
       "title": "Terremoto de magnitude 6,8 graus atinge o Peru",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-68-graus-atinge-o-peru",
       "published_at": "2026-11-21T14:17:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Trabalhadores e estudantes protestam por salários e serviços na Itália",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/trabalhadores-e-estudantes-protestam-por-salarios-e-servicos-na-italia",
-      "published_at": "2026-11-20T16:06:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
