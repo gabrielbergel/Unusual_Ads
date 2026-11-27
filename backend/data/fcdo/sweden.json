@@ -4,7 +4,7 @@
   "country": "Sweden",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/sweden",
-  "collected_at": "2026-11-27T01:48:49.839064+00:00",
+  "collected_at": "2026-11-27T16:50:06.087379+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-18T00:00:00+00:00",
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/sweden/safety-and-security"
       },
-      "collected_at": "2026-11-27T01:48:49.065736+00:00"
+      "collected_at": "2026-11-27T16:50:05.780608+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -166,7 +166,7 @@
       "text": "Terrorism\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Sweden\nTerrorists are likely to try to carry out attacks in Sweden.\nAttacks could be indiscriminate, including in places frequented by foreign nationals.\nThe authorities in Sweden have successfully disrupted a number of planned attacks and made a number of arrests.\nPolitical demonstrations\nDemonstrations in Sweden are usually peaceful. Avoid demonstrations wherever possible and follow the advice of the local authorities.\nCrime\nProtecting your belongings\nTake particular care of your belongings in major cities as pickpockets often target tourists for passports and cash.\nViolent crime does occur. Gang-related crime, including knife crime, shootings and explosions, has been reported in Malmö, Stockholm and Gothenburg.\nLaws and cultural differences\nPaying for sex is illegal, from 1 July 2025 this will also include the purchase of sexual acts online\nPhysical punishment of children is illegal.\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using or smuggling illegal drugs, including when transiting through airports. You should expect long jail sentences of up to 10 years and heavy fines.\nAirports in Sweden have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex sexual activity is legal in Sweden. Read more advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Sweden, see information on driving abroad and check the rules of the road in the RAC’s Sweden guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou need a UK driving licence to drive in Sweden. Hire car companies often have stricter requirements for their customers, such as a year of driving experience and a minimum age.\nIf you are visiting Sweden, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nDuring winter, snow and ice on the roads cause accidents daily. From 1 December to 31 March, and any other times designated by the police, all vehicles must have winter tyres.\nExtreme weather and natural disasters\nArctic travel\nParts of Sweden are in the Arctic Circle, including some very remote areas of land. Emergency medical assistance and search and rescue are limited in these areas. See Arctic travel safety advice .",
       "text_sha256": "3b4ea133225489c048705430d6ab4c7f8ef769d3657a284b28463fda2f1fedca",
       "linked_pages": {},
-      "collected_at": "2026-11-27T01:48:49.839048+00:00"
+      "collected_at": "2026-11-27T16:50:06.087360+00:00"
     }
   },
   "errors": [],
