@@ -4,7 +4,7 @@
   "country": "Norway",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/norway",
-  "collected_at": "2026-11-28T01:31:07.658072+00:00",
+  "collected_at": "2026-11-28T15:41:15.531439+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
@@ -63,7 +63,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-11-28T01:31:05.777974+00:00"
+      "collected_at": "2026-11-28T15:41:15.018290+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -190,7 +190,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-11-28T01:31:06.626101+00:00"
+      "collected_at": "2026-11-28T15:41:15.362557+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -226,7 +226,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security"
       },
-      "collected_at": "2026-11-28T01:31:07.658063+00:00"
+      "collected_at": "2026-11-28T15:41:15.531421+00:00"
     }
   },
   "errors": [],
