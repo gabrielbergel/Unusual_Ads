@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-27T17:40:29.782311+00:00",
+  "collected_at": "2026-11-28T16:25:42.128415+00:00",
   "items": [
+    {
+      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
+      "published_at": "2026-11-27T20:57:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
+      "published_at": "2026-11-27T19:20:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
@@ -37,18 +49,6 @@
       "title": "Manifestantes marcham em Lisboa contra aumento no custo de vida",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-marcham-em-lisboa-contra-aumento-no-custo-de-vida",
       "published_at": "2026-11-21T19:30:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Países vão negociar regulamentação de “robôs assassinos” até 2028",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/paises-vao-negociar-regulamentacao-de-robos-assassinos-ate-2028",
-      "published_at": "2026-11-21T16:03:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Terremoto de magnitude 6,8 graus atinge o Peru",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/terremoto-de-magnitude-68-graus-atinge-o-peru",
-      "published_at": "2026-11-21T14:17:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
