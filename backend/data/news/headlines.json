@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-28T16:25:42.128415+00:00",
+  "collected_at": "2026-11-29T16:32:01.101996+00:00",
   "items": [
+    {
+      "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+      "published_at": "2026-11-28T19:02:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
+      "published_at": "2026-11-28T18:14:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
@@ -37,18 +49,6 @@
       "title": "ONU aprova proposta do Brasil de turismo amigável para muçulmanos",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-aprova-proposta-do-brasil-de-turismo-amigavel-para-muculmanos",
       "published_at": "2026-11-24T21:22:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "COP não terminava sem acordo desde 2009",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/cop-nao-terminava-sem-acordo-desde-2009",
-      "published_at": "2026-11-22T18:24:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Manifestantes marcham em Lisboa contra aumento no custo de vida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/manifestantes-marcham-em-lisboa-contra-aumento-no-custo-de-vida",
-      "published_at": "2026-11-21T19:30:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
