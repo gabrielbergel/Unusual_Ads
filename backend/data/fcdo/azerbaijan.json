@@ -4,7 +4,7 @@
   "country": "Azerbaijan",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-  "collected_at": "2026-11-30T00:26:54.553026+00:00",
+  "collected_at": "2026-11-30T19:29:16.417602+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-27T00:00:00+00:00",
@@ -130,7 +130,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
       },
-      "collected_at": "2026-11-30T00:26:53.812161+00:00"
+      "collected_at": "2026-11-30T19:29:15.660625+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -336,7 +336,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
       },
-      "collected_at": "2026-11-30T00:26:54.402225+00:00"
+      "collected_at": "2026-11-30T19:29:15.828124+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -395,7 +395,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
       },
-      "collected_at": "2026-11-30T00:26:54.553011+00:00"
+      "collected_at": "2026-11-30T19:29:16.417587+00:00"
     }
   },
   "errors": [],
