@@ -1,8 +1,32 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-29T16:32:01.101996+00:00",
+  "collected_at": "2026-11-30T20:32:12.516467+00:00",
   "items": [
+    {
+      "title": "Corte de apelação de Paris mantém condenação de Sarkozy",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
+      "published_at": "2026-11-30T16:52:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
+      "published_at": "2026-11-30T15:26:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto",
+      "published_at": "2026-11-30T13:58:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+      "published_at": "2026-11-29T22:58:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
@@ -25,30 +49,6 @@
       "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
       "published_at": "2026-11-27T19:20:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
-      "published_at": "2026-11-27T11:00:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "China: questões comerciais com EUA devem ser resolvidas com diálogo",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo",
-      "published_at": "2026-11-26T11:54:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Brasil decide que embaixador não deve voltar à Argentina de Milei",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-decide-que-embaixador-nao-deve-mais-voltar-argentina-de-milei",
-      "published_at": "2026-11-25T17:41:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "ONU aprova proposta do Brasil de turismo amigável para muçulmanos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/onu-aprova-proposta-do-brasil-de-turismo-amigavel-para-muculmanos",
-      "published_at": "2026-11-24T21:22:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
