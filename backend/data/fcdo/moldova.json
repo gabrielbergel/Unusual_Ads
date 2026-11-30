@@ -4,12 +4,12 @@
   "country": "Moldova",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/moldova",
-  "collected_at": "2026-11-29T15:42:07.259692+00:00",
+  "collected_at": "2026-11-30T00:27:09.972570+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-04T00:00:00+00:00",
     "updated_at": "2026-11-04T14:54:38+00:00",
-    "still_current_at": "2026-11-29"
+    "still_current_at": "2026-11-30"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
         "updated_at": "2026-11-04T14:54:38+00:00",
-        "still_current_at": "2026-11-29"
+        "still_current_at": "2026-11-30"
       },
       "latest_update": "This travel advice has been reviewed for accuracy with changes made throughout, including updated information about visa requirements, land border crossings, entering Moldova from Ukraine, political situation, humanitarian support workers, crime, using cameras, money and taxi's ('Entry requirements' and 'Safety and security' pages).",
       "warnings": [
@@ -94,7 +94,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-29T15:42:06.539711+00:00"
+      "collected_at": "2026-11-30T00:27:09.663686+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -275,7 +275,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-11-29T15:42:06.763066+00:00"
+      "collected_at": "2026-11-30T00:27:09.824119+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -316,7 +316,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
       },
-      "collected_at": "2026-11-29T15:42:07.259674+00:00"
+      "collected_at": "2026-11-30T00:27:09.972555+00:00"
     }
   },
   "errors": [],

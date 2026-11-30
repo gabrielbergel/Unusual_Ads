@@ -4,12 +4,12 @@
   "country": "Belarus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/belarus",
-  "collected_at": "2026-11-29T15:42:21.790517+00:00",
+  "collected_at": "2026-11-30T00:27:22.006099+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-14T00:00:00+00:00",
     "updated_at": "2026-09-10T14:40:11+01:00",
-    "still_current_at": "2026-11-29"
+    "still_current_at": "2026-11-30"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-03-14T00:00:00+00:00",
         "updated_at": "2026-09-10T14:40:11+01:00",
-        "still_current_at": "2026-11-29"
+        "still_current_at": "2026-11-30"
       },
       "latest_update": "Updated information on buying flight tickets if the journey is starting in, or within, Russia ('Safety and security’ page)",
       "warnings": [
@@ -93,7 +93,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
       },
-      "collected_at": "2026-11-29T15:42:20.673971+00:00"
+      "collected_at": "2026-11-30T00:27:21.326909+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -330,7 +330,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security#road-travel"
       },
-      "collected_at": "2026-11-29T15:42:21.790495+00:00"
+      "collected_at": "2026-11-30T00:27:22.006083+00:00"
     }
   },
   "errors": [],
