@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-11-30T20:32:12.516467+00:00",
+  "collected_at": "2026-12-02T05:00:46.520150+00:00",
   "items": [
+    {
+      "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
+      "published_at": "2026-12-01T16:22:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "ONU: Brasil sobe duas posições no ranking do IDH",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
+      "published_at": "2026-12-01T14:04:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Corte de apelação de Paris mantém condenação de Sarkozy",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
@@ -37,18 +49,6 @@
       "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
       "published_at": "2026-11-28T18:14:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
-      "published_at": "2026-11-27T20:57:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
-      "published_at": "2026-11-27T19:20:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
