@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-02T05:00:46.520150+00:00",
+  "collected_at": "2026-12-03T09:27:59.735792+00:00",
   "items": [
+    {
+      "title": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
+      "published_at": "2026-12-02T13:18:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
@@ -43,12 +49,6 @@
       "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
       "published_at": "2026-11-28T19:02:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
-      "published_at": "2026-11-28T18:14:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
