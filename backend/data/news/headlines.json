@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-04T16:26:24.921795+00:00",
+  "collected_at": "2026-12-05T16:37:11.280301+00:00",
   "items": [
+    {
+      "title": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+      "published_at": "2026-12-04T18:16:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
@@ -43,12 +49,6 @@
       "title": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto",
       "published_at": "2026-11-30T13:58:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
-      "published_at": "2026-11-29T22:58:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
