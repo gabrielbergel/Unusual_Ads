@@ -4,12 +4,12 @@
   "country": "Norway",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/norway",
-  "collected_at": "2026-12-04T09:45:24.845075+00:00",
+  "collected_at": "2026-12-05T01:04:37.755660+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
     "updated_at": "2026-12-01T11:31:33+00:00",
-    "still_current_at": "2026-12-04"
+    "still_current_at": "2026-12-05"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-20T00:00:00+00:00",
         "updated_at": "2026-12-01T11:31:33+00:00",
-        "still_current_at": "2026-12-04"
+        "still_current_at": "2026-12-05"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [],
@@ -63,7 +63,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-12-04T09:45:23.119433+00:00"
+      "collected_at": "2026-12-05T01:04:36.564084+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -190,7 +190,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-12-04T09:45:23.984315+00:00"
+      "collected_at": "2026-12-05T01:04:37.544256+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -226,7 +226,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security"
       },
-      "collected_at": "2026-12-04T09:45:24.845057+00:00"
+      "collected_at": "2026-12-05T01:04:37.755653+00:00"
     }
   },
   "errors": [],
