@@ -4,12 +4,12 @@
   "country": "Azerbaijan",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-  "collected_at": "2026-12-05T15:46:42.487298+00:00",
+  "collected_at": "2026-12-06T00:14:45.777391+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-02-27T00:00:00+00:00",
     "updated_at": "2026-10-23T13:44:51+01:00",
-    "still_current_at": "2026-12-05"
+    "still_current_at": "2026-12-06"
   },
   "official_warnings": [
     {
@@ -32,7 +32,7 @@
       "source_dates": {
         "published_at": "2013-02-27T00:00:00+00:00",
         "updated_at": "2026-10-23T13:44:51+01:00",
-        "still_current_at": "2026-12-05"
+        "still_current_at": "2026-12-06"
       },
       "latest_update": "New information about entry requirements for the upcoming FIFA U-15 World Cup and Festival 2026 and travelling on a UK Emergency Travel Document to Azerbaijan. Updated information about visa requirements and entering Azerbaijan across the land border from Iran ('Entry requirements' page).",
       "warnings": [
@@ -130,7 +130,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
       },
-      "collected_at": "2026-12-05T15:46:42.037619+00:00"
+      "collected_at": "2026-12-06T00:14:45.354570+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -336,7 +336,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
       },
-      "collected_at": "2026-12-05T15:46:42.270646+00:00"
+      "collected_at": "2026-12-06T00:14:45.565011+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -395,7 +395,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/azerbaijan/safety-and-security"
       },
-      "collected_at": "2026-12-05T15:46:42.487283+00:00"
+      "collected_at": "2026-12-06T00:14:45.777373+00:00"
     }
   },
   "errors": [],
