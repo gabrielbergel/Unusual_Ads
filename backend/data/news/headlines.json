@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-06T16:37:16.350160+00:00",
+  "collected_at": "2026-12-07T21:01:40.060516+00:00",
   "items": [
+    {
+      "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+      "published_at": "2026-12-06T20:04:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
+      "published_at": "2026-12-06T19:39:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
@@ -37,18 +49,6 @@
       "title": "Corte de apelação de Paris mantém condenação de Sarkozy",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
       "published_at": "2026-11-30T16:52:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula parabeniza Alberto Nuñez Feijóo após vitória da direita espanhola",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
-      "published_at": "2026-11-30T15:26:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Alerta de tsunami no Alasca é suspenso após forte terremoto",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/alerta-de-tsunami-no-alasca-e-suspenso-apos-forte-terremoto",
-      "published_at": "2026-11-30T13:58:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
