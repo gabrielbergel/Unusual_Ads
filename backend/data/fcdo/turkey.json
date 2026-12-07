@@ -4,7 +4,7 @@
   "country": "Turkey",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-  "collected_at": "2026-12-07T00:23:02.572546+00:00",
+  "collected_at": "2026-12-07T19:55:27.787555+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2026-12-07T00:23:02.070784+00:00"
+      "collected_at": "2026-12-07T19:55:26.111292+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -408,7 +408,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2026-12-07T00:23:02.323284+00:00"
+      "collected_at": "2026-12-07T19:55:27.033422+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -463,7 +463,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
       },
-      "collected_at": "2026-12-07T00:23:02.572529+00:00"
+      "collected_at": "2026-12-07T19:55:27.787538+00:00"
     }
   },
   "errors": [],
