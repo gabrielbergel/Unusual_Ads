@@ -53,7 +53,7 @@ def parse_feed(payload):
 
 def fetch_feed():
     with requests.get(FEED_URL, timeout=(10, 25), stream=True,
-                      headers={"User-Agent": "TravelSafetyAI-AcademicPrototype/0.3"}) as response:
+                      headers={"User-Agent": "UnusualAds/1.0"}) as response:
         response.raise_for_status()
         if urlparse(response.url).netloc != "agenciabrasil.ebc.com.br":
             raise ValueError("Redirecionamento inesperado.")

@@ -233,6 +233,7 @@ def error(code, message, retry=0):
 
 
 def answer_question(country, question, top_k=4, generator=None, conversation=None):
+    """Responde com evidências; conversation ativa o contexto documental usado pelo chat."""
     # Valida a pergunta original antes de ampliar a consulta por contexto.
     minimum = 2 if conversation is not None else 3
     if not isinstance(question, str) or not minimum <= len(question.strip()) <= 600:
@@ -263,7 +264,7 @@ def answer_question(country, question, top_k=4, generator=None, conversation=Non
     try:
         prompt = assistant_prompt(country, question, retrieval, conversation) if conversation is not None else build_prompt(country, question, retrieval)
         if len(prompt) > MAX_PROMPT_CHARS:
-            return {**base, **error('CONTEXT_TOO_LARGE', 'Os documentos excederam o limite deste protótipo. Não foram enviados parcialmente à IA.')}
+            return {**base, **error('CONTEXT_TOO_LARGE', 'Os documentos excederam o limite de processamento. Não foram enviados parcialmente à IA.')}
         raw = (generator or generate_with_gemini)(prompt, model, key, CHAT_SCHEMA if conversation is not None else SCHEMA)
         kind, message = 'grounded', ''
         if conversation is not None:

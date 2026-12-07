@@ -6,6 +6,7 @@ import UseNotice from './UseNotice'
 import { hasAcceptedNotice, rememberNotice, forgetNotice } from './noticeStorage'
 import './App.css'
 
+// Rotas no fragmento permitem abrir destinos em uma hospedagem de arquivos estáticos.
 function readRoute() {
   const value = window.location.hash.slice(1)
   if (value.startsWith('/pais/')) {

@@ -151,7 +151,7 @@ export default function CountryReport({ country }) {
         {country.us_source_status && country.us_source_status.status !== 'ok' && <p className="notice">{country.us_source_status.message}{country.us_source_status.source_url && <> <SourceLink url={country.us_source_status.source_url}>Consultar cobertura do órgão</SourceLink></>}</p>}
       </div>
     </> : <section className="panel" id="fontes">
-      <p className="eyebrow">AMOSTRA DO MVP</p><h2>Dados de demonstração</h2>
+      <p className="eyebrow">DADOS HISTÓRICOS</p><h2>Dados de demonstração</h2>
       <p className="notice">Este país ainda usa uma amostra antiga. As informações não devem ser tratadas como atuais.</p>
       <p>Coleta da amostra: {formatDate(country.collected_at)}</p>
       <h3>{country.ai_safety?.label || 'Interpretação indisponível'}</h3>

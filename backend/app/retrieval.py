@@ -177,6 +177,7 @@ def make_chunks(country):
 
 
 def retrieve(country, question, top_k=4):
+    """Seleciona evidências por busca lexical para a rota de consulta e ferramentas CLI."""
     started = time.perf_counter()
     if not isinstance(question, str) or not 2 <= len(question.strip()) <= 600:
         raise ValueError("A pergunta deve ter entre 2 e 600 caracteres.")

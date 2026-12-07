@@ -1,3 +1,4 @@
+"""Rotas HTTP e validação dos dados recebidos pela API."""
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field, field_validator
 from .retrieval import retrieve
@@ -13,7 +14,10 @@ from .news import load_news
 from .weather import get_weather
 from .us_advisories import combined_report
 
-app = FastAPI()
+app = FastAPI(
+    title="Unusual Ads API",
+    description="Consulta de destinos, documentos oficiais, resumos, notícias e previsão do tempo.",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=cors_origins(), allow_credentials=False,
@@ -39,7 +43,7 @@ def get_destination_analysis(country_name: str):
     item = find_destination(country_name)
     if item is None:
         raise HTTPException(status_code=404, detail="Destino não encontrado na base local.")
-    # Os novos relatórios são apresentados diretamente; não há chamada de IA nesta etapa.
+    # Consultar o destino apenas lê a base local; a geração ocorre na rota /summary.
     if item["official_report"] is None:
         item["ai_safety"] = analisar_risco_com_ia(item["country"], item.get("summary", ""))
     return item

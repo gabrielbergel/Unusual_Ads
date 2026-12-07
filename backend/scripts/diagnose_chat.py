@@ -176,10 +176,10 @@ def main():
         missing = exc.name if isinstance(exc.name, str) and re.fullmatch(r'[A-Za-z0-9._]+', exc.name) else 'não identificado'
         print('Módulo ausente: ' + missing)
         print('Backend esperado: ' + str(BACKEND_DIR))
-        print('A instalação está incompleta. Mescle o pacote consolidado na raiz TCC V2 e confira a pasta backend/app.')
+        print('A instalação está incompleta. Confira a instalação das dependências e a pasta backend/app do repositório.')
         return 2
     except (ImportError, AttributeError):
-        print('Arquivos do contexto documental ausentes/incompatíveis. A instalação ainda não corresponde ao último pacote do assistente.')
+        print('Arquivos do contexto documental ausentes ou incompatíveis. Confira a integridade da instalação do backend.')
         return 2
     except ValueError as exc:
         print('Não foi possível preparar o diagnóstico local. Confira o país e os documentos.')

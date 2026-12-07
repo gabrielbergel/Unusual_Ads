@@ -1,70 +1,130 @@
-# Travel Safety AI — Etapa 1: estrutura
+# Unusual Ads
 
-Esta entrega organiza o MVP recebido. Ainda não é uma versão de dados atuais nem validação de execução completa.
-Nenhuma venv foi criada e nenhuma dependência foi instalada para esta entrega.
+Plataforma de consulta a orientações oficiais de viagem para destinos europeus. Reúne documentos de segurança, resumos em português com referências às fontes, um assistente de perguntas por país, notícias e previsão do tempo para a capital ou sede administrativa.
 
-## Primeiro passo no seu computador
-1. Extraia o ZIP em uma pasta nova, ao lado da versão antiga.
-2. Abra a pasta TCC_Etapa1 no VS Code.
-3. Confira backend, frontend, docs, README.md e AGENTS.md.
-4. Valide a organização antes de configurar o ambiente na etapa 2.
+[Consultar o site](https://unusual-ads.onrender.com/) · [Documentação da API](https://unusual-ads-api.onrender.com/docs)
 
-## Organização
-- backend/app: servidor, integração de IA e configurações.
-- backend/scripts: tarefas executadas manualmente para coleta e preparação de dados.
-- backend/data: amostras preservadas do MVP original, coletadas em 16/12/2025.
-- frontend: interface React/Vite original, com endereço da API configurável.
-- docs: diagnóstico e registro das alterações.
-- AGENTS.md: contexto e regras do projeto para o assistente no editor.
-- .gitignore: evita incluir dependências, ambientes virtuais e credenciais no Git.
+## Funcionalidades
 
-## Configuração prevista para a etapa 2
-Os comandos abaixo são a referência de configuração; ainda não foram validados em execução completa.
-O Windows recebido tem Python 3.13.7, Node 24.11.1, npm 11.6.2 e Git 2.51.0.
-O Node atende ao requisito registrado no lockfile do Vite. As dependências Python ainda precisam ser verificadas.
+- Pesquisa de destinos por início do nome, com tratamento de acentos.
+- Panorama de cada país com documentos do FCDO e do Departamento de Estado dos EUA, fontes e datas de coleta.
+- Resumo em português com citações verificadas contra os documentos locais.
+- Assistente com contexto do país e até três trocas recentes da conversa.
+- Mapa, contorno e bandeira dos destinos; previsão de sete dias para a localidade indicada.
+- Notícias coletadas de um feed externo e atualização automática dos documentos.
 
-### Backend (PowerShell, dentro de backend)
+A presença de um destino no catálogo não indica que seja seguro viajar. Resumos e respostas podem conter erros e devem ser conferidos nos avisos originais. O sistema não navega na internet durante a geração de respostas.
+
+## Tecnologias e organização
+
+| Local | Responsabilidade |
+| --- | --- |
+| `frontend/` | Interface React 19, Vite e estilos CSS |
+| `backend/app/` | API FastAPI, leitura dos documentos, validação e integração com Gemini |
+| `backend/scripts/` | Coleta, exportação e ferramentas de diagnóstico |
+| `backend/data/` | Catálogo, documentos coletados, notícias e exportação consolidada |
+| `backend/tests/` e `frontend/tests/` | Testes automatizados |
+| `.github/workflows/refresh-data.yml` | Atualização periódica dos documentos e notícias |
+| `docs/` | Arquitetura, dados e implantação |
+
+O backend usa a API REST do provedor de IA. A chave permanece no servidor. A consulta aos documentos e a lista de destinos funcionam sem essa chave; resumos e respostas geradas dependem dela.
+
+## Executar localmente
+
+Requisitos: Git, Python 3.11 e Node.js 22.12 ou superior. Execute os dois serviços em terminais separados.
+
+```bash
+git clone https://github.com/gabrielbergel/Unusual_Ads.git
+cd Unusual_Ads
+```
+
+### Backend
+
+No PowerShell:
+
 ```powershell
-py -m venv .venv
+cd backend
+py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --env-file .env
 ```
-O uso direto do Python da .venv dispensa ativação pelo PowerShell.
-API: http://127.0.0.1:8000/api/destinations
-Documentação: http://127.0.0.1:8000/docs
-Com IA não configurada, o país continua sendo retornado, acompanhado de um aviso neutro.
 
-### Frontend (outro terminal, dentro de frontend)
-```powershell
-Copy-Item .env.example .env
+No Linux ou macOS:
+
+```bash
+cd backend
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+cp .env.example .env
+.venv/bin/python -m uvicorn app.main:app --reload --env-file .env
+```
+
+Configure `GOOGLE_API_KEY` no arquivo `backend/.env` para habilitar a IA. `GOOGLE_MODEL` seleciona o modelo; sua disponibilidade e limites dependem da conta do provedor. O arquivo de exemplo mostra a configuração inicial, sem credenciais. Não adicione o `.env` ao Git.
+
+API local: <http://127.0.0.1:8000/api/destinations>. Documentação interativa: <http://127.0.0.1:8000/docs>.
+
+### Frontend
+
+No segundo terminal, partindo da raiz do repositório:
+
+```bash
+cd frontend
 npm ci
+```
+
+Copie `.env.example` para `.env` (`Copy-Item` no PowerShell ou `cp` no Linux/macOS) e execute:
+
+```bash
 npm run dev
 ```
-Abra o endereço mostrado pelo Vite. O backend aceita as origens locais da porta 5173 por padrão.
-Se o Vite usar outra porta, altere CORS_ORIGINS no .env do backend e reinicie o servidor.
 
-### Coleta manual (etapa posterior, dentro de backend)
-```powershell
-.\.venv\Scripts\python.exe -m scripts.ingest_safety
-.\.venv\Scripts\python.exe -m scripts.create_cost_db
-.\.venv\Scripts\python.exe -m scripts.process_data
+Abra o endereço informado pelo Vite, normalmente <http://localhost:5173>. `VITE_API_BASE_URL` deve apontar para a API. Se a porta do frontend mudar, ajuste `CORS_ORIGINS` no backend e reinicie o serviço.
+
+Os documentos versionados permitem iniciar o site sem executar uma nova coleta. Confira suas datas; iniciar o servidor não atualiza os dados automaticamente.
+
+## Configuração
+
+| Variável | Serviço | Uso |
+| --- | --- | --- |
+| `VITE_API_BASE_URL` | Frontend | Endereço público da API; incorporado durante o build |
+| `CORS_ORIGINS` | Backend | Origens permitidas, separadas por vírgula |
+| `GOOGLE_API_KEY` | Backend | Credencial privada para geração de resumos e respostas |
+| `GOOGLE_MODEL` | Backend | Identificador do modelo usado pela integração |
+| `GOOGLE_API_MODE` | Backend | `interactions` (padrão) ou `generate-content` |
+| `GOOGLE_TIMEOUT_SECONDS` | Backend | Prazo de resposta do provedor; padrão de 120 segundos |
+| `RENDER_DEPLOY_HOOK_URL` | Secret do Actions | Hook opcional de implantação do backend |
+
+## Verificações
+
+Com o ambiente Python preparado, dentro de `backend/`:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m unittest discover -s tests
 ```
-Esses comandos reescrevem dados e o primeiro acessa o governo britânico. Não executar ainda:
-a coleta herdada precisa ser corrigida antes de atualizar a amostra.
 
-## Limitações preservadas
-- Notícias são exemplos fixos no frontend, não um feed real.
-- Apenas cinco países na amostra; dois sem relatório válido.
-- Valores são custos diários manuais, não cotações de hospedagem.
-- Pesquisa usa nomes em inglês; sem tratamento regional ou criminalidade específica.
-- Coletor busca um bloco de texto e limita a mil caracteres.
-- Não há atualização automática ou validação completa das respostas da IA.
-- SDK Gemini herdado: modelo, disponibilidade e limites gratuitos ainda não verificados.
-- As dependências têm intervalos de versão, não um lockfile Python validado.
+Use o executável Python da `.venv` nos comandos acima se ela não estiver ativada. Os testes usam dados temporários e respostas simuladas; não exigem chave de IA nem uma nova coleta externa.
 
-## Próximas entregas
-2. Preparar ambiente e testar backend e frontend localmente.
-3. Corrigir coleta e apresentar fontes, datas e indisponibilidade de forma clara.
-4. Integrar interpretação com provedor verificado, dentro do orçamento gratuito.
-5. Acrescentar notícias reais, criminalidade e dados de hospedagem em entregas separadas.
+Dentro de `frontend/`:
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+## Documentação
+
+- [Arquitetura e API](docs/ARQUITETURA.md): fluxo das consultas, módulos e contratos.
+- [Fontes e atualização dos dados](docs/DADOS.md): catálogo, periodicidade e preservação de documentos válidos.
+- [Implantação e operação](docs/IMPLANTACAO.md): configuração dos serviços e diagnóstico de falhas.
+- [Guia de contribuição](CONTRIBUTING.md): convenções e verificações antes de publicar alterações.
+
+## Fontes e limites
+
+Os avisos britânicos e americanos têm públicos e abrangências próprios. Não representam uma classificação universal de risco. A validação das citações verifica a presença literal das evidências, mas não comprova que toda interpretação do modelo seja correta.
+
+GDACS complementa os documentos quando há eventos aplicáveis e não equivale a uma recomendação consular. A previsão do tempo descreve somente a localidade indicada, não todo o país. Notícias mantêm links para seus veículos de origem.
+
+Documentos, notícias, mapas, fontes tipográficas e demais materiais de terceiros mantêm os direitos e condições de suas respectivas origens. As licenças das fontes tipográficas distribuídas estão em `frontend/public/fonts/`.

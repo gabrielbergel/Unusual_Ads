@@ -31,7 +31,7 @@ export default function UseNotice({ onAccept }) {
         <div className="entry-intro"><p className="eyebrow">ANTES DE EXPLORAR / AVISO DE USO</p>
           <h1 id="entry-heading" ref={heading} tabIndex={-1}>Informação para<br />decidir com<br /><em>mais cuidado.</em></h1>
           <p>O Unusual Ads reúne orientações oficiais e usa inteligência artificial para ajudar na leitura dos documentos. Conheça os limites dessa consulta antes de continuar.</p>
-          <div className="entry-note"><span aria-hidden="true">+</span><p>Um projeto acadêmico de apoio à informação. A presença de um destino no site não significa que viajar até ele seja seguro.</p></div>
+          <div className="entry-note"><span aria-hidden="true">+</span><p>Uma plataforma de consulta a orientações oficiais de viagem. A presença de um destino no site não significa que viajar até ele seja seguro.</p></div>
         </div>
         <div className="entry-details">
           <ol className="entry-points">

@@ -18,6 +18,7 @@ DEFAULT_COUNTRIES = ("lebanon", "portugal", "japan", "brazil", "ukraine",
 
 
 def ingest_countries(countries, data_dir=DATA_DIR, collector=None):
+    """Publica coletas completas; registra falhas sem substituir o documento anterior."""
     countries = list(dict.fromkeys(countries))
     if not countries or any(not re.fullmatch(r"[a-z]+(?:-[a-z]+)*", slug) for slug in countries):
         raise ValueError("Use identificadores da URL GOV.UK, como lebanon, japan ou brazil.")

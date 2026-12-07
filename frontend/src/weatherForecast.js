@@ -67,6 +67,7 @@ export async function loadWeather(country, signal) {
     cache.set(name, { at: Date.now(), data: reply })
     return reply
   }
+  // Se a API do site falhar, consulta o mesmo endpoint público, com origem validada.
   const url = publicForecastUrl(reply?.forecast_url || country.weather_forecast_url)
   if (url) {
     try {

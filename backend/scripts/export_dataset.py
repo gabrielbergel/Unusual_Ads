@@ -8,6 +8,7 @@ from scripts.ingest_safety import save_snapshot
 
 
 def export_dataset(data_dir=DATA_DIR):
+    """Exporta somente os documentos completos publicados no catálogo atual."""
     root = Path(data_dir)
     records = load_destinations(root)
     countries = [{"country": item["country"], "display_name": item["display_name"],

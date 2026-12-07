@@ -12,6 +12,7 @@ MAX_PROMPT_CHARS = 150000
 
 
 def country_context(country, question):
+    """Inclui todas as seções elegíveis do país, sem filtrar documentos pela pergunta."""
     started = time.perf_counter()
     chunks = make_chunks(country)
     return {'country': country.get('display_name', country['country']),

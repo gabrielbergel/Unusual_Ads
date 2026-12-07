@@ -36,6 +36,7 @@ def normalized(value):
 
 
 def load_destinations(data_dir=DATA_DIR):
+    """Reúne as fontes locais e limita os destinos ao catálogo configurado."""
     scope = load_scope(data_dir)
     catalog = {item["slug"]: item for item in scope["countries"]} if scope else None
     records = {}
@@ -128,6 +129,7 @@ def load_destinations(data_dir=DATA_DIR):
 
 
 def find_destination(country_name, data_dir=DATA_DIR):
+    """Localiza um destino por slug, nome traduzido ou alias, ignorando acentos."""
     query = normalized(country_name)
     return next((item for item in load_destinations(data_dir)
                  if query in [normalized(name) for name in item["search_names"]]), None)

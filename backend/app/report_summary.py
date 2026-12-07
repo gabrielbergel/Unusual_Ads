@@ -166,6 +166,7 @@ def failure(status, code, message, http_status=None, retry_seconds=0):
 
 
 def validate_summary(value, sources, warnings):
+    """Valida estrutura, citações literais e cobertura dos avisos antes de publicar."""
     if not isinstance(value, dict):
         raise SummaryValidationError("RESPONSE_SHAPE")
     points = value.get("key_points")
@@ -311,6 +312,7 @@ def generate_with_gemini(prompt, model, api_key, schema=None):
 
 
 def summarize_report(report, cache_dir=None, generator=None):
+    """Reutiliza um resumo validado ou gera outro para a versão atual das fontes."""
     sources = build_sources(report)
     warnings = report.get("official_warnings", [])
     if report.get("collection_status") != "ok" or not sources:
@@ -410,7 +412,7 @@ Traduções não substituem os avisos originais. Responda apenas no esquema JSON
 FONTES:
 '''
         if len(encoded) > 150000:
-            return {"status": "unavailable", "message": "O relatório excede o tamanho previsto para este protótipo; não foi enviado parcialmente."}
+            return {"status": "unavailable", "message": "O relatório excede o limite de processamento; não foi enviado parcialmente."}
         evidence = build_evidence(sources)
         if not evidence:
             return {"status": "unavailable", "message": "Não há trechos suficientes para fundamentar o resumo."}

@@ -23,7 +23,7 @@ def main():
     parser.add_argument('--output-dir', type=Path, default=DATA_DIR / 'evaluation')
     args = parser.parse_args()
     if args.generate and not args.case:
-        parser.error('Selecione --case para limitar esta etapa a duas gerações.')
+        parser.error('Selecione --case para limitar a execução a duas gerações.')
     model, mode, key = None, None, None
     if args.generate:
         from dotenv import load_dotenv

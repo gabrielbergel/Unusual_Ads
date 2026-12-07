@@ -27,3 +27,8 @@ backend/data/ai_cache/
 *.pfx
 *.zip
 *.rar
+
+# Relatórios de diagnóstico gerados durante a manutenção
+backend/data/evaluation/
+.coverage
+htmlcov/

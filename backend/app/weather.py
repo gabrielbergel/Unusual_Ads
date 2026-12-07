@@ -60,6 +60,7 @@ def forecast_url(slug):
 
 
 def get_weather(slug):
+    """Consulta sete dias de previsão para a capital e reutiliza respostas por uma hora."""
     location = LOCATIONS.get(slug)
     if not location:
         return {"status": "unavailable", "message": "Previsão ainda não disponível para este destino."}

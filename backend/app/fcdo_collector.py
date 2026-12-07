@@ -154,7 +154,7 @@ def collect_country(slug, fetcher=None):
     if not re.fullmatch(r"[a-z]+(?:-[a-z]+)*", slug):
         raise ValueError("Use o identificador do país na URL oficial, por exemplo: lebanon.")
     session = requests.Session()
-    session.headers.update({"User-Agent": "TravelSafetyAI-AcademicPrototype/0.2"})
+    session.headers.update({"User-Agent": "UnusualAds/1.0"})
     fetcher = fetcher or (lambda url: fetch_html(session, url))
     root_url = f"{BASE_URL}/{slug}"
     pages, errors = {}, []
