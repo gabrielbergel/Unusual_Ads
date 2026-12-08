@@ -4,12 +4,12 @@
   "country": "Estonia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/estonia",
-  "collected_at": "2026-12-07T19:54:48.023173+00:00",
+  "collected_at": "2026-12-08T18:45:56.373445+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-07T00:00:00+00:00",
     "updated_at": "2026-12-01T11:35:27+00:00",
-    "still_current_at": "2026-12-07"
+    "still_current_at": "2026-12-08"
   },
   "official_warnings": [],
   "regional_page_status": "not_listed",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-01-07T00:00:00+00:00",
         "updated_at": "2026-12-01T11:35:27+00:00",
-        "still_current_at": "2026-12-07"
+        "still_current_at": "2026-12-08"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [],
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-07T19:54:47.145856+00:00"
+      "collected_at": "2026-12-08T18:45:55.853579+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -175,7 +175,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-07T19:54:48.023155+00:00"
+      "collected_at": "2026-12-08T18:45:56.373428+00:00"
     }
   },
   "errors": [],
