@@ -4,12 +4,12 @@
   "country": "Denmark",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/denmark",
-  "collected_at": "2026-12-09T21:20:29.035532+00:00",
+  "collected_at": "2026-12-10T23:04:47.765516+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-18T00:00:00+00:00",
     "updated_at": "2026-12-01T11:35:09+00:00",
-    "still_current_at": "2026-12-09"
+    "still_current_at": "2026-12-10"
   },
   "official_warnings": [],
   "regional_page_status": "not_listed",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-01-18T00:00:00+00:00",
         "updated_at": "2026-12-01T11:35:09+00:00",
-        "still_current_at": "2026-12-09"
+        "still_current_at": "2026-12-10"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [],
@@ -69,7 +69,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/denmark/safety-and-security"
       },
-      "collected_at": "2026-12-09T21:20:28.233393+00:00"
+      "collected_at": "2026-12-10T23:04:46.984556+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -187,7 +187,7 @@
       "text": "Terrorism\nDuring the festive period, Christmas markets, festive events and other large public gatherings could be targets for terrorist attacks. Take particular care in these places, stay aware of your surroundings and follow the advice of local authorities.\nThere is a high threat of terrorist attack globally affecting UK interests and British nationals, including from groups and individuals who view the UK and British nationals as targets. Stay aware of your surroundings at all times.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad .\nTerrorism in Denmark\nTerrorist attacks in Denmark cannot be ruled out.\nAttacks could be indiscriminate, including in places frequented by foreigners.\nCrime\nProtecting yourself and your belongings\nCrime levels are generally low, but pickpockets and bag-snatchers operate in crowded areas, mainly in Copenhagen.\nThieves use a variety of methods to distract you, particularly on crowded public transport. They sometimes also operate in hotel lobbies, cafes and restaurants.\nKeep your personal belongings, including passports and money, safe. Keep an eye on luggage, including in the overhead baggage compartment, when travelling on trains to and from the airport.\nPickpocketing and bag-snatching are common in the following areas of Copenhagen:\n- the central station\n- Nørreport Station\n- the main shopping street, Strøget\n- other areas popular with tourists such as Christiania, Nyhavn and Kongens Nytorv\n- inside Copenhagen Kastrup Airport\nTake extra care in Christiania and Nørrebro, particularly late at night. There have been some instances of gang violence in these areas.\nLaws and cultural differences\nDress code\nIt’s illegal to wear clothing that conceals your face in a public place in Denmark. There are legal exemptions – for example, face masks for health reasons. If you cover your face in public, you may get a fine of 1,000 krone (around £115). If you do it again, the fine can increase.\nIllegal drugs\nIllegal drugs, including cannabis, are strictly prohibited, even in small quantities. Severe penalties apply for possessing, using, or smuggling illegal drugs, including when transiting through airports.\nYou should expect long jail sentences of up to 10 years and substantial heavy fines.\nAirports in Denmark have excellent technology and security for detecting illegal items. This is also used to scan the baggage of transiting passengers.\nLGBT+ travellers\nSame-sex relationships and marriage are legal in Denmark.\nRead advice for LGBT+ travellers .\nTransport risks\nRoad travel\nIf you are planning to drive in Denmark, see information on driving abroad and check the rules of the road in the RAC’s Denmark guide . The guide lists driving regulations and other legal requirements you need to be aware of.\nYou can use a UK photocard driving licence to drive in Denmark. If you still have a paper driving licence, you may need to update it to a photocard licence or get the correct version of the international driving permit ( IDP ) as well.\nHire car companies often have stricter requirements for their customers, such as a year of driving experience and a higher minimum age.\nCyclists often have the right of way. Always check cycle lanes before turning right. Pedestrians also often have right of way to cross ahead of you if you are turning at traffic lights.\nCheck if you need a UK sticker to drive your car outside the UK .\nIf you are visiting Denmark, you may be able to use your Blue Badge in some circumstances. Check local parking rules.\nBicycles and scooters\nMany bicycle accidents happen when pedestrians do not give the right of way to bicycles. There are online guides in English on cycling in Denmark at Visit Copenhagen and the Danish Cyclists’ Federation (’Cyklistforbundet’).\nElectric scooters are subject to road traffic rules. If you hire and use a scooter under the influence of alcohol, you could be prosecuted for drink-driving and you may be fined.\nArctic travel\nGreenland is in the Arctic Circle, and most of it is very remote. Emergency medical assistance and search and rescue services are limited in these areas. See Arctic travel safety advice .\nGreenland\nTravel between towns is by air, sea or dogsled only. Arctic weather can affect travel, and you should be prepared for delays and cancellations.\nDuring busy periods or when there is travel disruption, there may be no accommodation available unless you have booked ahead.\nSupply chains are limited and travel times are long. Make sure you travel with sufficient prescription medication for all of your time in Greenland.\nThe Faroe Islands\nSmaller roads may be unpaved and winding.\nThe weather can change quickly, and you should prepare appropriately for the activity you are planning.",
       "text_sha256": "93553142d4f2d502e7b45e809383704652c3012326691cadbe33c3606cc5be37",
       "linked_pages": {},
-      "collected_at": "2026-12-09T21:20:29.035512+00:00"
+      "collected_at": "2026-12-10T23:04:47.765503+00:00"
     }
   },
   "errors": [],

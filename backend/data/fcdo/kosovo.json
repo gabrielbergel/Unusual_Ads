@@ -4,12 +4,12 @@
   "country": "Kosovo",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/kosovo",
-  "collected_at": "2026-12-09T21:21:08.226592+00:00",
+  "collected_at": "2026-12-10T23:05:42.906843+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-13T00:00:00+00:00",
     "updated_at": "2026-12-01T11:33:22+00:00",
-    "still_current_at": "2026-12-09"
+    "still_current_at": "2026-12-10"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-13T00:00:00+00:00",
         "updated_at": "2026-12-01T11:33:22+00:00",
-        "still_current_at": "2026-12-09"
+        "still_current_at": "2026-12-10"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [],
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-12-09T21:21:07.852099+00:00"
+      "collected_at": "2026-12-10T23:05:41.352886+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -274,7 +274,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
       },
-      "collected_at": "2026-12-09T21:21:08.043431+00:00"
+      "collected_at": "2026-12-10T23:05:42.137680+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -317,7 +317,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/kosovo/safety-and-security"
       },
-      "collected_at": "2026-12-09T21:21:08.226574+00:00"
+      "collected_at": "2026-12-10T23:05:42.906831+00:00"
     }
   },
   "errors": [],

@@ -4,12 +4,12 @@
   "country": "Moldova",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/moldova",
-  "collected_at": "2026-12-09T21:20:47.087735+00:00",
+  "collected_at": "2026-12-10T23:05:13.085399+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-04T00:00:00+00:00",
     "updated_at": "2026-12-01T11:33:41+00:00",
-    "still_current_at": "2026-12-09"
+    "still_current_at": "2026-12-10"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-01-04T00:00:00+00:00",
         "updated_at": "2026-12-01T11:33:41+00:00",
-        "still_current_at": "2026-12-09"
+        "still_current_at": "2026-12-10"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [
@@ -94,7 +94,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-12-09T21:20:46.060964+00:00"
+      "collected_at": "2026-12-10T23:05:11.441736+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -275,7 +275,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/moldova/regional-risks"
       },
-      "collected_at": "2026-12-09T21:20:46.888058+00:00"
+      "collected_at": "2026-12-10T23:05:12.284925+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -316,7 +316,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/moldova/safety-and-security"
       },
-      "collected_at": "2026-12-09T21:20:47.087718+00:00"
+      "collected_at": "2026-12-10T23:05:13.085383+00:00"
     }
   },
   "errors": [],
