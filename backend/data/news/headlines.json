@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-09T22:46:37.029450+00:00",
+  "collected_at": "2026-12-11T00:43:28.540202+00:00",
   "items": [
+    {
+      "title": "2026 pode ser o ano mais quente já registrado, diz serviço climático",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
+      "published_at": "2026-12-10T12:41:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
@@ -43,12 +49,6 @@
       "title": "ONU: Brasil sobe duas posições no ranking do IDH",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
       "published_at": "2026-12-01T14:04:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Corte de apelação de Paris mantém condenação de Sarkozy",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
-      "published_at": "2026-11-30T16:52:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
