@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-11T00:43:28.540202+00:00",
+  "collected_at": "2026-12-12T00:50:47.344005+00:00",
   "items": [
+    {
+      "title": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual",
+      "published_at": "2026-12-11T12:39:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
+      "published_at": "2026-12-11T11:53:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "2026 pode ser o ano mais quente já registrado, diz serviço climático",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
@@ -37,18 +49,6 @@
       "title": "Papa Leão critica ataques “racistas” contra igrejas palestinas",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
       "published_at": "2026-12-02T13:18:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "IDH global em 2025 teve pior desempenho excluídos os anos de pandemia",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/idh-global-em-2025-teve-pior-desempenho-excluidos-os-anos-de-pandemia",
-      "published_at": "2026-12-01T16:22:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "ONU: Brasil sobe duas posições no ranking do IDH",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
-      "published_at": "2026-12-01T14:04:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
