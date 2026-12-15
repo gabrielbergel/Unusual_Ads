@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-13T23:10:29.755347+00:00",
+  "collected_at": "2026-12-15T04:04:28.852307+00:00",
   "items": [
+    {
+      "title": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+      "published_at": "2026-12-14T18:34:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+      "published_at": "2026-12-14T12:39:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
@@ -37,18 +49,6 @@
       "title": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
       "published_at": "2026-12-12T17:48:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual",
-      "published_at": "2026-12-11T12:39:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
-      "published_at": "2026-12-11T11:53:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
