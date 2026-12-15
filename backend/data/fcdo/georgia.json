@@ -4,12 +4,12 @@
   "country": "Georgia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-  "collected_at": "2026-12-13T21:55:51.605046+00:00",
+  "collected_at": "2026-12-15T02:08:51.543692+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-22T00:00:00+00:00",
     "updated_at": "2026-12-12T17:18:00+00:00",
-    "still_current_at": "2026-12-13"
+    "still_current_at": "2026-12-15"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-01-22T00:00:00+00:00",
         "updated_at": "2026-12-12T17:18:00+00:00",
-        "still_current_at": "2026-12-13"
+        "still_current_at": "2026-12-15"
       },
       "latest_update": "Information added that the Georgian Parliament adopted a law banning surrogacy for foreign couples on 10 December (‘Safety and security’ page)",
       "warnings": [
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-12-13T21:55:50.670233+00:00"
+      "collected_at": "2026-12-15T02:08:51.115686+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -303,7 +303,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks"
       },
-      "collected_at": "2026-12-13T21:55:50.835725+00:00"
+      "collected_at": "2026-12-15T02:08:51.291289+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -372,7 +372,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security"
       },
-      "collected_at": "2026-12-13T21:55:51.605028+00:00"
+      "collected_at": "2026-12-15T02:08:51.543676+00:00"
     }
   },
   "errors": [],
