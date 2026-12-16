@@ -1,8 +1,32 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-15T04:04:28.852307+00:00",
+  "collected_at": "2026-12-16T03:13:26.507267+00:00",
   "items": [
+    {
+      "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+      "published_at": "2026-12-16T01:08:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+      "published_at": "2026-12-15T23:02:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
+      "published_at": "2026-12-15T19:28:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Aviões colidem no solo em aeroporto de Nova York",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
+      "published_at": "2026-12-15T12:03:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
@@ -25,30 +49,6 @@
       "title": "Trump sanciona projeto que evita paralisação do governo dos EUA",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
       "published_at": "2026-12-12T19:47:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
-      "published_at": "2026-12-12T19:36:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "EUA abrem caminho para excluir migrantes ilegais do censo",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-      "published_at": "2026-12-12T18:58:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Jogador de basquete palestino está entre mortos em ataques israelenses",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
-      "published_at": "2026-12-12T18:42:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-      "published_at": "2026-12-12T17:48:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
