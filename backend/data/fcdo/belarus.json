@@ -4,12 +4,12 @@
   "country": "Belarus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/belarus",
-  "collected_at": "2026-12-16T17:24:19.166449+00:00",
+  "collected_at": "2026-12-17T00:19:32.090504+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-14T00:00:00+00:00",
     "updated_at": "2026-12-01T11:32:40+00:00",
-    "still_current_at": "2026-12-16"
+    "still_current_at": "2026-12-17"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-03-14T00:00:00+00:00",
         "updated_at": "2026-12-01T11:32:40+00:00",
-        "still_current_at": "2026-12-16"
+        "still_current_at": "2026-12-17"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [
@@ -93,7 +93,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security"
       },
-      "collected_at": "2026-12-16T17:24:18.911044+00:00"
+      "collected_at": "2026-12-17T00:19:31.170662+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -330,7 +330,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/belarus/safety-and-security#road-travel"
       },
-      "collected_at": "2026-12-16T17:24:19.166433+00:00"
+      "collected_at": "2026-12-17T00:19:32.090485+00:00"
     }
   },
   "errors": [],
