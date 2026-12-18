@@ -4,11 +4,11 @@
   "country": "Estonia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/estonia",
-  "collected_at": "2026-12-18T12:59:49.616022+00:00",
+  "collected_at": "2026-12-18T22:10:00.053333+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-07T00:00:00+00:00",
-    "updated_at": "2026-12-01T11:35:27+00:00",
+    "updated_at": "2026-12-18T16:33:20+00:00",
     "still_current_at": "2026-12-18"
   },
   "official_warnings": [],
@@ -22,10 +22,10 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-01-07T00:00:00+00:00",
-        "updated_at": "2026-12-01T11:35:27+00:00",
+        "updated_at": "2026-12-18T16:33:20+00:00",
         "still_current_at": "2026-12-18"
       },
-      "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+      "latest_update": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).",
       "warnings": [],
       "sections": [
         {
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-18T12:59:48.649404+00:00"
+      "collected_at": "2026-12-18T22:09:59.612806+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -72,7 +72,7 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-01-07T00:00:00+00:00",
-        "updated_at": "2026-12-01T11:35:27+00:00",
+        "updated_at": "2026-12-18T16:33:20+00:00",
         "still_current_at": null
       },
       "latest_update": null,
@@ -175,7 +175,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-18T12:59:49.616007+00:00"
+      "collected_at": "2026-12-18T22:10:00.053315+00:00"
     }
   },
   "errors": [],
