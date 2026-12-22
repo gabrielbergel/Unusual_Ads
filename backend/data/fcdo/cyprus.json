@@ -4,12 +4,12 @@
   "country": "Cyprus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-  "collected_at": "2026-12-21T15:45:17.570555+00:00",
+  "collected_at": "2026-12-22T00:48:03.034323+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-18T15:08:35+00:00",
     "updated_at": "2026-12-01T11:34:27+00:00",
-    "still_current_at": "2026-12-21"
+    "still_current_at": "2026-12-22"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
         "updated_at": "2026-12-01T11:34:27+00:00",
-        "still_current_at": "2026-12-21"
+        "still_current_at": "2026-12-22"
       },
       "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
       "warnings": [],
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-12-21T15:45:16.357514+00:00"
+      "collected_at": "2026-12-22T00:48:02.393149+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -302,7 +302,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2026-12-21T15:45:17.382754+00:00"
+      "collected_at": "2026-12-22T00:48:02.730247+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -352,7 +352,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
       },
-      "collected_at": "2026-12-21T15:45:17.570537+00:00"
+      "collected_at": "2026-12-22T00:48:03.034305+00:00"
     }
   },
   "errors": [],
