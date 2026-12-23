@@ -1,8 +1,26 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-22T15:19:32.138673+00:00",
+  "collected_at": "2026-12-23T15:14:20.454746+00:00",
   "items": [
+    {
+      "title": "Paraguai declara catástrofe climática em todo o país",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+      "published_at": "2026-12-23T14:48:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+      "published_at": "2026-12-23T13:00:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "published_at": "2026-12-23T00:50:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
@@ -31,24 +49,6 @@
       "title": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
       "published_at": "2026-12-14T18:34:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
-      "published_at": "2026-12-14T12:39:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
-      "published_at": "2026-12-13T14:07:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-      "published_at": "2026-12-12T19:47:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
