@@ -4,12 +4,12 @@
   "country": "Norway",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/norway",
-  "collected_at": "2026-12-23T23:13:31.953101+00:00",
+  "collected_at": "2026-12-24T14:03:56.236835+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
     "updated_at": "2026-12-18T16:27:22+00:00",
-    "still_current_at": "2026-12-23"
+    "still_current_at": "2026-12-24"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-20T00:00:00+00:00",
         "updated_at": "2026-12-18T16:27:22+00:00",
-        "still_current_at": "2026-12-23"
+        "still_current_at": "2026-12-24"
       },
       "latest_update": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).",
       "warnings": [],
@@ -63,7 +63,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-12-23T23:13:30.884064+00:00"
+      "collected_at": "2026-12-24T14:03:55.937160+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -190,7 +190,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/norway/regional-risks"
       },
-      "collected_at": "2026-12-23T23:13:31.076529+00:00"
+      "collected_at": "2026-12-24T14:03:56.090148+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -226,7 +226,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/norway/safety-and-security"
       },
-      "collected_at": "2026-12-23T23:13:31.953082+00:00"
+      "collected_at": "2026-12-24T14:03:56.236806+00:00"
     }
   },
   "errors": [],
