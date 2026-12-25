@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-24T15:08:02.194636+00:00",
+  "collected_at": "2026-12-25T15:13:28.326283+00:00",
   "items": [
+    {
+      "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+      "published_at": "2026-12-24T15:17:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Paraguai declara catástrofe climática em todo o país",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
@@ -43,12 +49,6 @@
       "title": "Aviões colidem no solo em aeroporto de Nova York",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
       "published_at": "2026-12-15T12:03:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
-      "published_at": "2026-12-14T18:34:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
