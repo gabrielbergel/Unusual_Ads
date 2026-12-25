@@ -4,12 +4,12 @@
   "country": "Estonia",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/estonia",
-  "collected_at": "2026-12-24T23:04:18.053755+00:00",
+  "collected_at": "2026-12-25T14:00:40.419282+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-01-07T00:00:00+00:00",
     "updated_at": "2026-12-18T16:33:20+00:00",
-    "still_current_at": "2026-12-24"
+    "still_current_at": "2026-12-25"
   },
   "official_warnings": [],
   "regional_page_status": "not_listed",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-01-07T00:00:00+00:00",
         "updated_at": "2026-12-18T16:33:20+00:00",
-        "still_current_at": "2026-12-24"
+        "still_current_at": "2026-12-25"
       },
       "latest_update": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page).",
       "warnings": [],
@@ -62,7 +62,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-24T23:04:17.866717+00:00"
+      "collected_at": "2026-12-25T14:00:40.161146+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -175,7 +175,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/estonia/safety-and-security"
       },
-      "collected_at": "2026-12-24T23:04:18.053748+00:00"
+      "collected_at": "2026-12-25T14:00:40.419264+00:00"
     }
   },
   "errors": [],
