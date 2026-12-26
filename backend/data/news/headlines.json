@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-25T15:13:28.326283+00:00",
+  "collected_at": "2026-12-26T14:28:02.482299+00:00",
   "items": [
+    {
+      "title": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida",
+      "published_at": "2026-12-25T15:26:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
@@ -43,12 +49,6 @@
       "title": "Brasil, México e Canadá anunciam cooperação e aumento do comércio",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
       "published_at": "2026-12-15T19:28:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Aviões colidem no solo em aeroporto de Nova York",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/avioes-colidem-no-solo-em-aeroporto-de-nova-york",
-      "published_at": "2026-12-15T12:03:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
