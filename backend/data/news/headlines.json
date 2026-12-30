@@ -1,8 +1,38 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-29T15:58:09.085594+00:00",
+  "collected_at": "2026-12-30T15:35:21.964755+00:00",
   "items": [
+    {
+      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+      "published_at": "2026-12-30T12:28:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+      "published_at": "2026-12-30T00:17:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+      "published_at": "2026-12-29T21:39:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
+      "published_at": "2026-12-29T20:29:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
+      "published_at": "2026-12-29T18:42:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
@@ -19,36 +49,6 @@
       "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
       "published_at": "2026-12-29T12:19:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Militante do MST conta como está Havana após ataque dos EUA",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
-      "published_at": "2026-12-29T11:49:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-      "published_at": "2026-12-29T00:23:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
-      "published_at": "2026-12-28T23:30:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Embaixador apela para países deterem guerra de Trump contra Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
-      "published_at": "2026-12-28T23:15:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-      "published_at": "2026-12-28T22:50:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
