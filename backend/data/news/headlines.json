@@ -1,8 +1,20 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-30T15:35:21.964755+00:00",
+  "collected_at": "2026-12-31T15:46:55.478588+00:00",
   "items": [
+    {
+      "title": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+      "published_at": "2026-12-30T22:17:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
+    {
+      "title": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+      "published_at": "2026-12-30T21:38:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
@@ -37,18 +49,6 @@
       "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
       "published_at": "2026-12-29T13:44:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
-      "published_at": "2026-12-29T12:51:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-      "published_at": "2026-12-29T12:19:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
