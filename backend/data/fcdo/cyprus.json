@@ -4,11 +4,11 @@
   "country": "Cyprus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-  "collected_at": "2027-01-01T15:08:18.794291+00:00",
+  "collected_at": "2027-01-01T23:50:46.585171+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-18T15:08:35+00:00",
-    "updated_at": "2026-12-01T11:34:27+00:00",
+    "updated_at": "2027-01-01T23:12:01+00:00",
     "still_current_at": "2027-01-01"
   },
   "official_warnings": [],
@@ -22,10 +22,10 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
-        "updated_at": "2026-12-01T11:34:27+00:00",
+        "updated_at": "2027-01-01T23:12:01+00:00",
         "still_current_at": "2027-01-01"
       },
-      "latest_update": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+      "latest_update": "Information about renewed military strikes, the risk of further escalation in the Middle East and potential travel disruption (‘Warnings and insurance’ page).",
       "warnings": [],
       "sections": [
         {
@@ -33,7 +33,7 @@
           "level": 2,
           "parent_heading": null,
           "source_url": "https://www.gov.uk/foreign-travel-advice/cyprus#regional-tensions",
-          "text": "There is a high risk of sudden escalation in the Middle East, where the regional context remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date"
+          "text": "There is a high risk of further escalation in the Middle East following the resumption of military strikes in the Middle East in January 2027. The security situation remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date"
         },
         {
           "heading": "Before you travel",
@@ -64,13 +64,13 @@
           "text": "Sign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram"
         }
       ],
-      "text": "Regional tensions\nThere is a high risk of sudden escalation in the Middle East, where the regional context remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth and Development Office ( FCDO ) provides advice about the risks of travel, to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
-      "text_sha256": "1b565376387770d41461e6061a14c4248a9148b4525fc6bf96009829ceaeaf73",
+      "text": "Regional tensions\nThere is a high risk of further escalation in the Middle East following the resumption of military strikes in the Middle East in January 2027. The security situation remains unpredictable.\nIf affected, British Nationals should:\n- read If you’re affected by a crisis abroad - GOV.UK . This includes guidance on “how to prepare for a crisis” with suggestions on what you might include in your emergency supplies and “what to do in a crisis”\n- sign up to FCDO Travel Advice email alerts\n- monitor local and international media for the latest information\n- sign up to local information alerts/resources and follow the instructions of the local authorities\n- keep your departure plans under review, and ensure your travel documents are up to date\nBefore you travel\nNo travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to:\n- see general advice for women travellers\n- read our guide on disability and travel abroad\n- see general advice for LGBT+ travellers\n- read about safety for solo and independent travel\n- see advice on volunteering and adventure travel abroad\nTravel insurance\nIf you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities and expenses in an emergency.\nAbout FCDO travel advice\nThe Foreign, Commonwealth and Development Office ( FCDO ) provides advice about the risks of travel, to help you make informed decisions. Find out more about FCDO travel advice .\nGet travel advice updates\nSign up to get email notifications when this advice is updated.\nFollow FCDO :\n- travel advice on X\n- travel advice on Facebook\n- Travel Aware on Instagram",
+      "text_sha256": "2b999aac93bee6f8caae7da8d31b777b74fb86bb545e93b07d01a0e32116fdcc",
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2027-01-01T15:08:17.945274+00:00"
+      "collected_at": "2027-01-01T23:50:45.138177+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -80,7 +80,7 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
-        "updated_at": "2026-12-01T11:34:27+00:00",
+        "updated_at": "2027-01-01T23:12:01+00:00",
         "still_current_at": null
       },
       "latest_update": null,
@@ -302,7 +302,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2027-01-01T15:08:18.111165+00:00"
+      "collected_at": "2027-01-01T23:50:45.889731+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -312,7 +312,7 @@
       "language": "en",
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
-        "updated_at": "2026-12-01T11:34:27+00:00",
+        "updated_at": "2027-01-01T23:12:01+00:00",
         "still_current_at": null
       },
       "latest_update": null,
@@ -352,7 +352,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
       },
-      "collected_at": "2027-01-01T15:08:18.794277+00:00"
+      "collected_at": "2027-01-01T23:50:46.585152+00:00"
     }
   },
   "errors": [],
