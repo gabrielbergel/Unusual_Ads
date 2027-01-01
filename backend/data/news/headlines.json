@@ -1,8 +1,14 @@
 {
   "source": "Agência Brasil / EBC — Internacional",
   "feed_url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-  "collected_at": "2026-12-31T15:46:55.478588+00:00",
+  "collected_at": "2027-01-01T16:05:53.387520+00:00",
   "items": [
+    {
+      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+      "published_at": "2026-12-31T15:46:00+00:00",
+      "source": "Agência Brasil / EBC — Internacional"
+    },
     {
       "title": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
@@ -43,12 +49,6 @@
       "title": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
       "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
       "published_at": "2026-12-29T18:42:00+00:00",
-      "source": "Agência Brasil / EBC — Internacional"
-    },
-    {
-      "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
-      "published_at": "2026-12-29T13:44:00+00:00",
       "source": "Agência Brasil / EBC — Internacional"
     }
   ]
