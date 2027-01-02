@@ -4,12 +4,12 @@
   "country": "Turkey",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/turkey",
-  "collected_at": "2027-01-01T23:51:21.303048+00:00",
+  "collected_at": "2027-01-02T13:53:54.605596+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-20T00:00:00+00:00",
     "updated_at": "2027-01-01T23:11:33+00:00",
-    "still_current_at": "2027-01-01"
+    "still_current_at": "2027-01-02"
   },
   "official_warnings": [
     {
@@ -28,7 +28,7 @@
       "source_dates": {
         "published_at": "2013-03-20T00:00:00+00:00",
         "updated_at": "2027-01-01T23:11:33+00:00",
-        "still_current_at": "2027-01-01"
+        "still_current_at": "2027-01-02"
       },
       "latest_update": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page).",
       "warnings": [
@@ -101,7 +101,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2027-01-01T23:51:20.367124+00:00"
+      "collected_at": "2027-01-02T13:53:54.295764+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -408,7 +408,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/turkey/regional-risks"
       },
-      "collected_at": "2027-01-01T23:51:20.649347+00:00"
+      "collected_at": "2027-01-02T13:53:54.462170+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -463,7 +463,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/turkey/safety-and-security"
       },
-      "collected_at": "2027-01-01T23:51:21.303029+00:00"
+      "collected_at": "2027-01-02T13:53:54.605590+00:00"
     }
   },
   "errors": [],

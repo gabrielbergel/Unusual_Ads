@@ -4,12 +4,12 @@
   "country": "Cyprus",
   "source": "FCDO / GOV.UK",
   "url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-  "collected_at": "2027-01-01T23:50:46.585171+00:00",
+  "collected_at": "2027-01-02T13:53:39.900573+00:00",
   "collection_status": "ok",
   "source_dates": {
     "published_at": "2013-03-18T15:08:35+00:00",
     "updated_at": "2027-01-01T23:12:01+00:00",
-    "still_current_at": "2027-01-01"
+    "still_current_at": "2027-01-02"
   },
   "official_warnings": [],
   "regional_page_status": "collected",
@@ -23,7 +23,7 @@
       "source_dates": {
         "published_at": "2013-03-18T15:08:35+00:00",
         "updated_at": "2027-01-01T23:12:01+00:00",
-        "still_current_at": "2027-01-01"
+        "still_current_at": "2027-01-02"
       },
       "latest_update": "Information about renewed military strikes, the risk of further escalation in the Middle East and potential travel disruption (‘Warnings and insurance’ page).",
       "warnings": [],
@@ -70,7 +70,7 @@
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security",
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2027-01-01T23:50:45.138177+00:00"
+      "collected_at": "2027-01-02T13:53:39.575770+00:00"
     },
     "safety-and-security": {
       "status": "ok",
@@ -302,7 +302,7 @@
       "linked_pages": {
         "regional-risks": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks"
       },
-      "collected_at": "2027-01-01T23:50:45.889731+00:00"
+      "collected_at": "2027-01-02T13:53:39.736933+00:00"
     },
     "regional-risks": {
       "status": "ok",
@@ -352,7 +352,7 @@
       "linked_pages": {
         "safety-and-security": "https://www.gov.uk/foreign-travel-advice/cyprus/safety-and-security"
       },
-      "collected_at": "2027-01-01T23:50:46.585152+00:00"
+      "collected_at": "2027-01-02T13:53:39.900568+00:00"
     }
   },
   "errors": [],
